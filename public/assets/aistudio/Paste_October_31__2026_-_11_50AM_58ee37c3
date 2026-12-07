@@ -1,0 +1,2448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+content="Appeereo Marketing helps brands grow with SEO, social media marketing, branding, website development and digital advertising.">
+
+<meta name="theme-color" content="#0870D5">
+
+<title>Appeereo Marketing | Make Your Brand Impossible to Ignore</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link
+href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+rel="stylesheet">
+
+<style>
+/* =========================
+GLOBAL STYLES
+========================= */
+
+:root {
+--blue: #0870D5;
+--bright-blue: #278CFF;
+--dark: #10151D;
+--slate: #262C36;
+--light: #F6F8FB;
+--white: #FFFFFF;
+--gray: #687383;
+--border: rgba(16, 21, 29, 0.12);
+--heading: "Space Grotesk", sans-serif;
+--body: "DM Sans", sans-serif;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+scroll-padding-top: 30px;
+}
+
+body {
+font-family: var(--body);
+color: var(--dark);
+background: var(--light);
+overflow-x: hidden;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+button,
+input,
+textarea {
+font: inherit;
+}
+
+button {
+cursor: pointer;
+}
+
+.container {
+width: min(1160px, calc(100% - 40px));
+margin: auto;
+}
+
+h1,
+h2,
+h3 {
+font-family: var(--heading);
+letter-spacing: -0.05em;
+}
+
+.eyebrow {
+display: inline-flex;
+align-items: center;
+gap: 10px;
+color: var(--blue);
+font-size: 12px;
+font-weight: 700;
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+
+.eyebrow::before {
+content: "";
+width: 24px;
+height: 2px;
+background: currentColor;
+}
+
+.button {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 10px;
+padding: 15px 23px;
+border: 1px solid transparent;
+border-radius: 50px;
+font-weight: 700;
+transition: 0.3s ease;
+}
+
+.button-primary {
+color: white;
+background: var(--blue);
+box-shadow: 0 10px 25px rgba(8, 112, 213, 0.2);
+}
+
+.button-primary:hover {
+background: #005FBD;
+transform: translateY(-3px);
+}
+
+.button-outline {
+color: white;
+border-color: rgba(255, 255, 255, 0.35);
+}
+
+.button-outline:hover {
+color: var(--blue);
+background: white;
+}
+
+.section {
+padding: 100px 0;
+}
+
+.section-heading {
+display: flex;
+align-items: end;
+justify-content: space-between;
+gap: 30px;
+margin-bottom: 45px;
+}
+
+.section-heading h2 {
+max-width: 650px;
+margin-top: 15px;
+font-size: clamp(40px, 5vw, 68px);
+line-height: 1.05;
+}
+
+.section-heading p {
+max-width: 370px;
+color: var(--gray);
+line-height: 1.8;
+}
+
+.blue-text {
+color: var(--blue);
+}
+
+/* =========================
+NAVIGATION
+========================= */
+
+header {
+position: absolute;
+z-index: 100;
+top: 0;
+left: 0;
+width: 100%;
+color: white;
+}
+
+nav {
+display: flex;
+align-items: center;
+justify-content: space-between;
+min-height: 85px;
+border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.logo {
+display: flex;
+align-items: center;
+gap: 10px;
+font-family: var(--heading);
+font-size: 25px;
+font-weight: 700;
+letter-spacing: -1.5px;
+}
+
+.logo-icon {
+display: grid;
+place-items: center;
+width: 37px;
+height: 37px;
+border-radius: 11px;
+color: var(--blue);
+background: white;
+font-size: 19px;
+}
+
+.logo small {
+display: block;
+margin-top: -3px;
+font-family: var(--body);
+font-size: 9px;
+letter-spacing: 3px;
+}
+
+.nav-links {
+display: flex;
+align-items: center;
+gap: 28px;
+font-size: 14px;
+color: rgba(255, 255, 255, 0.8);
+}
+
+.nav-links a:hover {
+color: white;
+}
+
+.nav-links .button {
+padding: 12px 19px;
+color: white;
+}
+
+.menu-toggle {
+display: none;
+border: none;
+color: white;
+background: transparent;
+font-size: 28px;
+}
+
+/* =========================
+HERO SECTION
+========================= */
+
+.hero {
+position: relative;
+display: flex;
+align-items: center;
+min-height: 760px;
+padding: 150px 0 90px;
+overflow: hidden;
+color: white;
+background:
+radial-gradient(circle at 80% 40%,
+rgba(8, 112, 213, 0.5),
+transparent 35%),
+linear-gradient(120deg,
+#171C25,
+#262C36 55%,
+#172B43);
+}
+
+.hero::after {
+position: absolute;
+content: "";
+width: 600px;
+height: 600px;
+right: -220px;
+top: 100px;
+border: 1px solid rgba(255, 255, 255, 0.1);
+border-radius: 50%;
+box-shadow:
+0 0 0 60px rgba(255, 255, 255, 0.025),
+0 0 0 120px rgba(255, 255, 255, 0.02);
+pointer-events: none;
+}
+
+.hero-grid {
+position: relative;
+z-index: 1;
+display: grid;
+grid-template-columns: 1.1fr 0.9fr;
+align-items: center;
+gap: 30px;
+}
+
+.hero .eyebrow {
+color: #82C1FF;
+}
+
+.hero h1 {
+margin: 25px 0;
+font-size: clamp(55px, 7vw, 94px);
+line-height: 0.98;
+font-weight: 600;
+}
+
+.hero h1 span {
+color: #6AB4FF;
+}
+
+.hero-description {
+max-width: 520px;
+color: rgba(255, 255, 255, 0.72);
+font-size: 17px;
+line-height: 1.9;
+}
+
+.hero-buttons {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+margin-top: 30px;
+}
+
+.hero-note {
+margin-top: 35px;
+color: rgba(255, 255, 255, 0.65);
+font-size: 13px;
+}
+
+/* Animated visual */
+
+.hero-visual {
+position: relative;
+display: grid;
+place-items: center;
+min-height: 470px;
+}
+
+.orbit {
+position: absolute;
+width: min(100%, 420px);
+aspect-ratio: 1;
+border: 1px solid rgba(255, 255, 255, 0.18);
+border-radius: 50%;
+animation: rotate 30s linear infinite;
+}
+
+.orbit::before,
+.orbit::after {
+position: absolute;
+content: "";
+width: 11px;
+height: 11px;
+border-radius: 50%;
+background: #56AFFF;
+box-shadow: 0 0 25px #278CFF;
+}
+
+.orbit::before {
+top: 15%;
+left: 15%;
+}
+
+.orbit::after {
+right: 10%;
+bottom: 15%;
+}
+
+.orbit-two {
+width: 300px;
+border-style: dashed;
+animation-direction: reverse;
+animation-duration: 25s;
+}
+
+.brand-orb {
+position: relative;
+z-index: 1;
+display: grid;
+place-items: center;
+width: 220px;
+height: 220px;
+border: 1px solid rgba(255, 255, 255, 0.3);
+border-radius: 40% 60% 55% 45%;
+background: linear-gradient(145deg, #1885ED, #0754A7);
+box-shadow:
+inset 0 0 30px rgba(255, 255, 255, 0.2),
+0 30px 90px rgba(0, 0, 0, 0.3);
+animation: morph 8s ease-in-out infinite;
+}
+
+.brand-orb span {
+font-family: var(--heading);
+font-size: 80px;
+font-weight: 700;
+letter-spacing: -12px;
+transform: translateX(-5px);
+}
+
+.floating-card {
+position: absolute;
+z-index: 2;
+display: flex;
+align-items: center;
+gap: 12px;
+padding: 15px;
+border: 1px solid rgba(255, 255, 255, 0.16);
+border-radius: 16px;
+background: rgba(19, 26, 37, 0.85);
+box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+animation: float 5s ease-in-out infinite;
+}
+
+.floating-card.top {
+top: 50px;
+right: -5px;
+}
+
+.floating-card.bottom {
+bottom: 45px;
+left: -5px;
+animation-delay: -2s;
+}
+
+.floating-icon {
+display: grid;
+place-items: center;
+width: 40px;
+height: 40px;
+border-radius: 12px;
+background: var(--blue);
+font-size: 20px;
+}
+
+.floating-card strong {
+display: block;
+font-size: 13px;
+}
+
+.floating-card small {
+display: block;
+margin-top: 5px;
+color: rgba(255, 255, 255, 0.6);
+font-size: 11px;
+}
+
+/* =========================
+CAPABILITIES STRIP
+========================= */
+
+.trust-strip {
+padding: 28px 0;
+background: white;
+border-bottom: 1px solid var(--border);
+}
+
+.trust-inner {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 25px;
+}
+
+.trust-label {
+max-width: 170px;
+color: var(--gray);
+font-size: 12px;
+line-height: 1.6;
+}
+
+.trust-list {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+flex: 1;
+gap: 20px;
+color: #8B94A1;
+font-family: var(--heading);
+font-size: 15px;
+font-weight: 700;
+}
+
+/* =========================
+SERVICES
+========================= */
+
+.services {
+background: var(--light);
+}
+
+.service-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 16px;
+}
+
+.service-card {
+position: relative;
+min-height: 265px;
+padding: 30px;
+border: 1px solid var(--border);
+border-radius: 22px;
+background: white;
+transition: 0.3s ease;
+}
+
+.service-card:hover {
+transform: translateY(-7px);
+border-color: rgba(8, 112, 213, 0.4);
+box-shadow: 0 20px 45px rgba(28, 48, 75, 0.08);
+}
+
+.service-number {
+position: absolute;
+top: 27px;
+right: 27px;
+color: #AEB8C5;
+font-size: 12px;
+}
+
+.service-icon {
+display: grid;
+place-items: center;
+width: 52px;
+height: 52px;
+margin-bottom: 25px;
+border-radius: 15px;
+color: var(--blue);
+background: #EAF4FF;
+font-size: 24px;
+}
+
+.service-card h3 {
+margin-bottom: 12px;
+font-size: 22px;
+}
+
+.service-card p {
+margin-bottom: 20px;
+color: var(--gray);
+font-size: 14px;
+line-height: 1.8;
+}
+
+.service-link {
+color: var(--blue);
+font-size: 13px;
+font-weight: 700;
+}
+
+.service-link span {
+display: inline-block;
+transition: transform 0.2s;
+}
+
+.service-link:hover span {
+transform: translateX(5px);
+}
+
+/* =========================
+ABOUT SECTION
+========================= */
+
+.about {
+position: relative;
+overflow: hidden;
+color: white;
+background: var(--blue);
+}
+
+.about::after {
+position: absolute;
+content: "A";
+right: -20px;
+bottom: -150px;
+color: rgba(255, 255, 255, 0.08);
+font-family: var(--heading);
+font-size: 400px;
+font-weight: 700;
+line-height: 1;
+pointer-events: none;
+}
+
+.about-grid {
+position: relative;
+z-index: 1;
+display: grid;
+grid-template-columns: 0.7fr 1.3fr;
+gap: 50px;
+}
+
+.about .eyebrow {
+color: #C5E4FF;
+}
+
+.about h2 {
+font-size: clamp(45px, 6vw, 78px);
+line-height: 1.05;
+}
+
+.about h2 span {
+color: #B9E0FF;
+}
+
+.about p {
+max-width: 550px;
+margin: 25px 0;
+color: rgba(255, 255, 255, 0.82);
+line-height: 1.9;
+}
+
+.about .button {
+color: var(--dark);
+background: white;
+}
+
+/* =========================
+OUR PROCESS
+========================= */
+
+.process-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 25px;
+}
+
+.process-card {
+padding-top: 25px;
+border-top: 1px solid var(--border);
+}
+
+.process-number {
+display: block;
+margin-bottom: 35px;
+color: var(--blue);
+font-family: var(--heading);
+font-size: 20px;
+font-weight: 700;
+}
+
+.process-card h3 {
+margin-bottom: 15px;
+font-size: 22px;
+}
+
+.process-card p {
+color: var(--gray);
+font-size: 14px;
+line-height: 1.9;
+}
+
+/* =========================
+PORTFOLIO
+========================= */
+
+.portfolio {
+color: white;
+background: #151A22;
+}
+
+.portfolio .eyebrow {
+color: #83C4FF;
+}
+
+.portfolio .section-heading p {
+color: rgba(255, 255, 255, 0.65);
+}
+
+.portfolio-grid {
+display: grid;
+grid-template-columns: 1.15fr 0.85fr;
+gap: 18px;
+}
+
+.portfolio-card {
+position: relative;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+min-height: 380px;
+padding: 30px;
+overflow: hidden;
+border-radius: 24px;
+background: linear-gradient(135deg, #0A64C2, #093D77);
+}
+
+.portfolio-card:nth-child(2) {
+color: var(--dark);
+background: linear-gradient(135deg, #DCEAFF, #A4C9F4);
+}
+
+.portfolio-tag {
+position: relative;
+z-index: 2;
+align-self: flex-start;
+padding: 8px 12px;
+border: 1px solid currentColor;
+border-radius: 30px;
+font-size: 10px;
+letter-spacing: 1px;
+text-transform: uppercase;
+}
+
+.portfolio-card h3 {
+position: relative;
+z-index: 2;
+margin-bottom: 12px;
+font-size: clamp(35px, 4vw, 54px);
+line-height: 1.05;
+}
+
+.portfolio-card p {
+position: relative;
+z-index: 2;
+max-width: 320px;
+font-size: 14px;
+line-height: 1.8;
+opacity: 0.8;
+}
+
+.portfolio-art {
+position: absolute;
+top: 65px;
+right: 25px;
+width: 190px;
+height: 200px;
+opacity: 0.8;
+}
+
+.portfolio-tile {
+position: absolute;
+width: 100px;
+height: 125px;
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 15px;
+background: rgba(255, 255, 255, 0.12);
+transform: rotate(12deg);
+}
+
+.portfolio-tile:nth-child(2) {
+top: 35px;
+left: 40px;
+transform: rotate(-12deg);
+background: rgba(255, 255, 255, 0.25);
+}
+
+.portfolio-tile:nth-child(3) {
+top: 70px;
+left: 80px;
+transform: rotate(8deg);
+}
+
+.portfolio-card:nth-child(2) .portfolio-tile {
+border-color: rgba(16, 21, 29, 0.2);
+background: rgba(255, 255, 255, 0.35);
+}
+
+/* =========================
+CONTACT
+========================= */
+
+.contact {
+background: white;
+}
+
+.contact-box {
+display: grid;
+grid-template-columns: 1fr 0.9fr;
+gap: 50px;
+padding: 55px;
+border-radius: 28px;
+color: white;
+background: var(--slate);
+}
+
+.contact-box .eyebrow {
+color: #82C1FF;
+}
+
+.contact-box h2 {
+margin: 20px 0;
+font-size: clamp(42px, 5vw, 65px);
+line-height: 1.05;
+}
+
+.contact-box h2 span {
+color: #82C1FF;
+}
+
+.contact-box p {
+max-width: 430px;
+color: rgba(255, 255, 255, 0.7);
+line-height: 1.9;
+}
+
+.contact-detail {
+margin-top: 25px;
+color: rgba(255, 255, 255, 0.8);
+font-size: 13px;
+line-height: 1.7;
+}
+
+.contact-form {
+display: grid;
+align-content: center;
+gap: 13px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+width: 100%;
+min-width: 0;
+box-sizing: border-box;
+padding: 15px;
+border: 1px solid rgba(255, 255, 255, 0.17);
+border-radius: 12px;
+outline: none;
+color: white;
+background: rgba(255, 255, 255, 0.06);
+font: inherit;
+font-size: 14px;
+}
+
+.contact-form select {
+min-height: 51px;
+cursor: pointer;
+}
+
+.contact-form select option {
+color: #262C36;
+background: #ffffff;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+color: rgba(255, 255, 255, 0.5);
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+border-color: #64B4FF;
+}
+
+.contact-form textarea {
+min-height: 110px;
+resize: vertical;
+}
+
+.contact-form button {
+width: 100%;
+border: none;
+}
+
+.form-note {
+color: rgba(255, 255, 255, 0.6);
+font-size: 12px;
+line-height: 1.6;
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer {
+padding: 30px 0;
+color: rgba(255, 255, 255, 0.65);
+background: #151A22;
+font-size: 12px;
+}
+
+.footer-inner {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 20px;
+}
+
+.footer-links {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.footer-links a:hover {
+color: white;
+}
+
+/* =========================
+ANIMATIONS
+========================= */
+
+@keyframes rotate {
+to {
+transform: rotate(360deg);
+}
+}
+
+@keyframes float {
+
+0%,
+100% {
+transform: translateY(0);
+}
+
+50% {
+transform: translateY(-12px);
+}
+}
+
+@keyframes morph {
+
+0%,
+100% {
+border-radius: 40% 60% 55% 45%;
+}
+
+50% {
+border-radius: 58% 42% 40% 60%;
+}
+}
+
+.reveal {
+opacity: 0;
+transform: translateY(22px);
+transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* =========================
+RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+.hero-grid {
+grid-template-columns: 1fr;
+}
+
+.hero-visual {
+min-height: 400px;
+}
+
+.hero h1 {
+max-width: 700px;
+}
+
+.service-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.about-grid {
+grid-template-columns: 1fr;
+gap: 30px;
+}
+
+.process-grid {
+grid-template-columns: repeat(2, 1fr);
+row-gap: 35px;
+}
+
+.contact-box {
+grid-template-columns: 1fr;
+padding: 35px;
+}
+
+.section-heading {
+align-items: flex-start;
+flex-direction: column;
+}
+
+.portfolio-grid {
+grid-template-columns: 1fr 1fr;
+}
+}
+
+@media (max-width: 600px) {
+.container {
+width: calc(100% - 32px);
+}
+
+nav {
+min-height: 75px;
+}
+
+.logo {
+font-size: 22px;
+}
+
+.menu-toggle {
+display: block;
+}
+
+.nav-links {
+position: absolute;
+top: 75px;
+left: 16px;
+right: 16px;
+display: none;
+align-items: stretch;
+flex-direction: column;
+gap: 20px;
+padding: 22px;
+border: 1px solid rgba(255, 255, 255, 0.15);
+border-radius: 18px;
+background: #202834;
+}
+
+.nav-links.open {
+display: flex;
+}
+
+.nav-links .button {
+justify-content: center;
+}
+
+.hero {
+min-height: auto;
+padding: 130px 0 65px;
+}
+
+.hero h1 {
+font-size: clamp(48px, 14vw, 72px);
+}
+
+.hero-description {
+font-size: 15px;
+}
+
+.hero-visual {
+min-height: 320px;
+}
+
+.orbit {
+width: 290px;
+}
+
+.orbit-two {
+width: 220px;
+}
+
+.brand-orb {
+width: 160px;
+height: 160px;
+}
+
+.brand-orb span {
+font-size: 60px;
+}
+
+.floating-card {
+padding: 10px;
+}
+
+.floating-card.top {
+top: 10px;
+right: 0;
+}
+
+.floating-card.bottom {
+bottom: 10px;
+left: 0;
+}
+
+.floating-icon {
+width: 32px;
+height: 32px;
+}
+
+.trust-inner {
+align-items: flex-start;
+flex-direction: column;
+}
+
+.trust-list {
+justify-content: flex-start;
+gap: 15px 22px;
+}
+
+.section {
+padding: 75px 0;
+}
+
+.section-heading h2 {
+font-size: 43px;
+}
+
+.service-grid,
+.process-grid,
+.portfolio-grid {
+grid-template-columns: 1fr;
+}
+
+.service-card {
+min-height: 240px;
+}
+
+.about h2 {
+font-size: 48px;
+}
+
+.portfolio-card {
+min-height: 330px;
+padding: 25px;
+}
+
+.portfolio-art {
+opacity: 0.4;
+transform: scale(0.8);
+transform-origin: top right;
+}
+
+.contact-box {
+padding: 28px 20px;
+}
+
+.contact-box h2 {
+font-size: 43px;
+}
+
+.footer-inner {
+align-items: flex-start;
+flex-direction: column;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+*,
+*::before,
+*::after {
+scroll-behavior: auto !important;
+animation: none !important;
+transition: none !important;
+}
+
+.reveal {
+opacity: 1;
+transform: none;
+}
+}
+
+/* =========================
+HERO ENQUIRY POPUP
+========================= */
+
+.hero-buttons .button-primary {
+font: inherit;
+cursor: pointer;
+}
+
+.popup-overlay {
+position: fixed;
+inset: 0;
+z-index: 1000;
+display: grid;
+place-items: center;
+padding: 20px;
+background: rgba(7, 12, 20, 0.76);
+backdrop-filter: blur(8px);
+opacity: 0;
+visibility: hidden;
+transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.popup-overlay.open {
+opacity: 1;
+visibility: visible;
+}
+
+.enquiry-popup {
+position: relative;
+width: min(100%, 520px);
+max-height: min(90vh, 780px);
+overflow-y: auto;
+padding: 36px;
+border: 1px solid rgba(8, 112, 213, 0.15);
+border-radius: 24px;
+background: #FFFFFF;
+color: var(--dark);
+box-shadow: 0 25px 90px rgba(0, 0, 0, 0.35);
+transform: translateY(18px) scale(0.98);
+transition: transform 0.25s ease;
+}
+
+.popup-overlay.open .enquiry-popup {
+transform: translateY(0) scale(1);
+}
+
+.popup-close {
+position: absolute;
+top: 14px;
+right: 16px;
+display: grid;
+place-items: center;
+width: 38px;
+height: 38px;
+border: 0;
+border-radius: 50%;
+color: #4B5563;
+background: #F0F4F8;
+font-size: 25px;
+line-height: 1;
+}
+
+.popup-close:hover {
+color: white;
+background: var(--blue);
+}
+
+.enquiry-popup .eyebrow {
+margin-right: 30px;
+}
+
+.enquiry-popup h2 {
+margin: 15px 0 10px;
+font-size: clamp(32px, 6vw, 44px);
+line-height: 1.05;
+}
+
+.enquiry-popup .popup-description {
+margin-bottom: 22px;
+color: var(--gray);
+font-size: 14px;
+line-height: 1.7;
+}
+
+.popup-form {
+display: grid;
+gap: 12px;
+}
+
+.popup-form input,
+.popup-form select,
+.popup-form textarea {
+width: 100%;
+min-width: 0;
+box-sizing: border-box;
+padding: 14px 15px;
+border: 1px solid #D9E0E8;
+border-radius: 12px;
+outline: none;
+color: var(--dark);
+background: #F9FBFD;
+font: inherit;
+font-size: 14px;
+}
+
+.popup-form select {
+min-height: 48px;
+cursor: pointer;
+}
+
+.popup-form select option {
+color: var(--dark);
+background: #ffffff;
+}
+
+.popup-form input:focus,
+.popup-form select:focus,
+.popup-form textarea:focus {
+border-color: var(--blue);
+box-shadow: 0 0 0 3px rgba(8, 112, 213, 0.12);
+}
+
+.popup-form textarea {
+min-height: 100px;
+resize: vertical;
+}
+
+.popup-form .button {
+width: 100%;
+border: 0;
+}
+
+.popup-form-note {
+color: var(--gray);
+font-size: 12px;
+line-height: 1.5;
+}
+
+body.popup-open {
+overflow: hidden;
+}
+
+@media (max-width: 600px) {
+.enquiry-popup {
+padding: 30px 20px 22px;
+border-radius: 20px;
+}
+
+.popup-overlay {
+padding: 12px;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+.popup-overlay,
+.enquiry-popup {
+transition: none;
+}
+}
+
+
+
+/* =========================
+PAGE-WIDE AMBIENT BACKGROUND
+========================= */
+body {
+background-color: var(--light);
+background-image:
+radial-gradient(ellipse at 12% 18%, rgba(39, 140, 255, 0.10), transparent 32%),
+radial-gradient(ellipse at 88% 72%, rgba(8, 112, 213, 0.08), transparent 30%);
+background-attachment: fixed;
+}
+
+.ambient-canvas {
+position: fixed;
+inset: 0;
+z-index: 5;
+width: 100%;
+height: 100%;
+pointer-events: none;
+opacity: 0.45;
+}
+
+/* Animated cursor glow + trailing ring (desktop / mouse devices) */
+.cursor-glow,
+.cursor-ring {
+position: fixed;
+top: 0;
+left: 0;
+z-index: 2000;
+pointer-events: none;
+border-radius: 50%;
+opacity: 0;
+transform: translate(-50%, -50%);
+will-change: transform;
+}
+
+.cursor-glow {
+width: 9px;
+height: 9px;
+background: #0870D5;
+box-shadow: 0 0 14px 4px rgba(8, 112, 213, 0.35);
+}
+
+.cursor-ring {
+width: 34px;
+height: 34px;
+border: 1.5px solid rgba(8, 112, 213, 0.65);
+transition: width 0.2s ease, height 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+body.cursor-ready .cursor-glow,
+body.cursor-ready .cursor-ring {
+opacity: 1;
+}
+
+body.cursor-hover .cursor-ring {
+width: 52px;
+height: 52px;
+border-color: rgba(8, 112, 213, 0.95);
+background: rgba(8, 112, 213, 0.08);
+}
+
+.cursor-spark {
+position: fixed;
+z-index: 1999;
+width: 6px;
+height: 6px;
+border-radius: 50%;
+background: #278CFF;
+pointer-events: none;
+animation: cursorSpark 650ms ease-out forwards;
+}
+
+@keyframes cursorSpark {
+from {
+opacity: 0.8;
+transform: translate(-50%, -50%) scale(1);
+}
+
+to {
+opacity: 0;
+transform: translate(-50%, -50%) scale(0.1) translateY(-16px);
+}
+}
+
+@media (hover: none),
+(pointer: coarse) {
+
+.cursor-glow,
+.cursor-ring {
+display: none;
+}
+
+.ambient-canvas {
+opacity: 0.22;
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+.ambient-canvas,
+.cursor-glow,
+.cursor-ring,
+.cursor-spark {
+display: none !important;
+}
+}
+</style>
+<!-- Code injected by Five-server -->
+<script async data-id="five-server" data-file="c:\Users\saksh\Desktop\html code 2\index.html" type="application/javascript" src="/fiveserver.js"></script>
+</head>
+
+<body>
+
+<!-- =========================
+NAVIGATION
+========================= -->
+
+<!-- Subtle animated particles across the page -->
+<canvas class="ambient-canvas" id="ambientCanvas" aria-hidden="true"></canvas>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<header>
+<nav class="container" aria-label="Main navigation">
+
+<a href="#home" class="logo">
+<span class="logo-icon">A.</span>
+
+<span>
+appeereo
+<small>MARKETING</small>
+</span>
+</a>
+
+<div class="nav-links" id="navLinks">
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About us</a>
+<a href="#work">Our work</a>
+<a href="#contact" class="button button-primary">
+Let's talk ↗
+</a>
+</div>
+
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+☰
+</button>
+
+</nav>
+</header>
+
+
+<!-- =========================
+HERO SECTION
+========================= -->
+
+<main>
+
+<section class="hero" id="home">
+
+<div class="container hero-grid">
+
+<div class="hero-content reveal">
+
+<span class="eyebrow">
+Creative minds. Measurable growth.
+</span>
+
+<h1>
+Make your brand
+<span>impossible</span>
+to ignore.
+</h1>
+
+<p class="hero-description">
+We turn big ideas into bold digital experiences.
+From smarter SEO to scroll-stopping social content,
+Appeereo helps your brand get seen, remembered, and chosen.
+</p>
+
+<div class="hero-buttons">
+
+<button type="button" class="button button-primary" id="openEnquiryPopup"
+aria-haspopup="dialog">
+Grow with Appeereo ↗
+</button>
+
+<a href="#services" class="button button-outline">
+Explore our services ↓
+</a>
+
+</div>
+
+<p class="hero-note">
+Strategy-led. Creativity-powered. Built around your goals.
+</p>
+
+</div>
+
+
+<!-- Animated brand graphic -->
+
+<div class="hero-visual">
+
+<div class="orbit"></div>
+<div class="orbit orbit-two"></div>
+
+<div class="brand-orb">
+<span>A.</span>
+</div>
+
+<div class="floating-card top">
+<div class="floating-icon">↗</div>
+
+<div>
+<strong>Think bigger.</strong>
+<small>Make moves that matter.</small>
+</div>
+</div>
+
+<div class="floating-card bottom">
+<div class="floating-icon">✳</div>
+
+<div>
+<strong>Ideas in motion</strong>
+<small>Creative + performance</small>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+CAPABILITIES
+========================= -->
+
+<section class="trust-strip">
+
+<div class="container trust-inner">
+
+<p class="trust-label">
+The right mix for brands ready to move forward.
+</p>
+
+<div class="trust-list">
+<span>STRATEGY</span>
+<span>SEO</span>
+<span>SOCIAL</span>
+<span>CREATIVE</span>
+<span>GROWTH</span>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+SERVICES
+========================= -->
+
+<section class="section services" id="services">
+
+<div class="container">
+
+<div class="section-heading reveal">
+
+<div>
+<span class="eyebrow">What we do</span>
+
+<h2>
+Good ideas deserve
+<span class="blue-text">great execution.</span>
+</h2>
+</div>
+
+<p>
+Everything your brand needs to build attention,
+earn trust, and turn digital activity into real momentum.
+</p>
+
+</div>
+
+
+<div class="service-grid">
+
+<article class="service-card reveal">
+<span class="service-number">01 / DISCOVER</span>
+<div class="service-icon">⌕</div>
+
+<h3>SEO & Search Growth</h3>
+
+<p>
+Get found by the people already looking for what you do,
+with useful content and smarter optimisation.
+</p>
+
+<a href="#contact" class="service-link">
+Boost your visibility <span>↗</span>
+</a>
+</article>
+
+
+<article class="service-card reveal">
+<span class="service-number">02 / CONNECT</span>
+<div class="service-icon">✳</div>
+
+<h3>Social Media Marketing</h3>
+
+<p>
+Build a recognisable voice and community with content
+that earns attention in the feed.
+</p>
+
+<a href="#contact" class="service-link">
+Start conversations <span>↗</span>
+</a>
+</article>
+
+
+<article class="service-card reveal">
+<span class="service-number">03 / DEFINE</span>
+<div class="service-icon">◈</div>
+
+<h3>Branding & Design</h3>
+
+<p>
+Create a distinct identity with a clear message,
+cohesive visuals, and a memorable point of view.
+</p>
+
+<a href="#contact" class="service-link">
+Stand out with purpose <span>↗</span>
+</a>
+</article>
+
+
+<article class="service-card reveal">
+<span class="service-number">04 / CONVERT</span>
+<div class="service-icon">↗</div>
+
+<h3>Paid Advertising</h3>
+
+<p>
+Put your offer in front of the right audience
+with thoughtful campaigns and continual testing.
+</p>
+
+<a href="#contact" class="service-link">
+Make every click count <span>↗</span>
+</a>
+</article>
+
+
+<article class="service-card reveal">
+<span class="service-number">05 / BUILD</span>
+<div class="service-icon">⌘</div>
+
+<h3>Website Development</h3>
+
+<p>
+Give your audience a fast, responsive, easy-to-use
+website that turns interest into action.
+</p>
+
+<a href="#contact" class="service-link">
+Build your next step <span>↗</span>
+</a>
+</article>
+
+
+<article class="service-card reveal">
+<span class="service-number">06 / IMPROVE</span>
+<div class="service-icon">⌁</div>
+
+<h3>Content & Strategy</h3>
+
+<p>
+Connect your goals, your audience, and content
+that moves people forward.
+</p>
+
+<a href="#contact" class="service-link">
+Plan with purpose <span>↗</span>
+</a>
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+ABOUT APPEEREO
+========================= -->
+
+<section class="section about" id="about">
+
+<div class="container about-grid">
+
+<div class="reveal">
+<span class="eyebrow">
+The Appeereo approach
+</span>
+</div>
+
+<div class="reveal">
+
+<h2>
+We don't do
+<span>forgettable.</span>
+We do meaningful.
+</h2>
+
+<p>
+The internet is crowded. Your brand shouldn't have to shout
+to be heard. We combine clear thinking, creative execution,
+and data-informed decisions to help your business show up
+with confidence.
+</p>
+
+<a href="#contact" class="button">
+Let's make something matter ↗
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+OUR PROCESS
+========================= -->
+
+<section class="section">
+
+<div class="container">
+
+<div class="section-heading reveal">
+
+<div>
+<span class="eyebrow">How we work</span>
+
+<h2>
+From first thought to
+<span class="blue-text">real traction.</span>
+</h2>
+</div>
+
+<p>
+No mystery process. Just collaborative work,
+clear priorities, and purposeful steps that keep
+your brand moving.
+</p>
+
+</div>
+
+
+<div class="process-grid">
+
+<article class="process-card reveal">
+<span class="process-number">01</span>
+
+<h3>Listen & learn</h3>
+
+<p>
+We get to know your business, audience, challenges,
+and what success looks like to you.
+</p>
+</article>
+
+
+<article class="process-card reveal">
+<span class="process-number">02</span>
+
+<h3>Find the angle</h3>
+
+<p>
+We shape a practical strategy that gives your brand
+clear direction and a reason to stand out.
+</p>
+</article>
+
+
+<article class="process-card reveal">
+<span class="process-number">03</span>
+
+<h3>Create & launch</h3>
+
+<p>
+We bring the plan to life through strong creative,
+thoughtful execution, and focused campaigns.
+</p>
+</article>
+
+
+<article class="process-card reveal">
+<span class="process-number">04</span>
+
+<h3>Measure & refine</h3>
+
+<p>
+We learn from results, improve what matters,
+and keep looking for your next opportunity.
+</p>
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+PORTFOLIO
+========================= -->
+
+<section class="section portfolio" id="work">
+
+<div class="container">
+
+<div class="section-heading reveal">
+
+<div>
+<span class="eyebrow">A little inspiration</span>
+
+<h2>
+Big energy.
+<span style="color:#80C4FF">
+Bigger possibilities.
+</span>
+</h2>
+</div>
+
+<p>
+Your next success story could start here.
+Replace these sample concepts with your actual client projects.
+</p>
+
+</div>
+
+
+<div class="portfolio-grid">
+
+<article class="portfolio-card reveal">
+
+<span class="portfolio-tag">
+Sample concept / Brand identity
+</span>
+
+<div class="portfolio-art" aria-hidden="true">
+<div class="portfolio-tile"></div>
+<div class="portfolio-tile"></div>
+<div class="portfolio-tile"></div>
+</div>
+
+<div>
+<h3>
+Make a mark.
+<br>
+Leave a feeling.
+</h3>
+
+<p>
+A visual world built to help a brand feel
+instantly recognisable.
+</p>
+</div>
+
+</article>
+
+
+<article class="portfolio-card reveal">
+
+<span class="portfolio-tag">
+Sample concept / Digital growth
+</span>
+
+<div class="portfolio-art" aria-hidden="true">
+<div class="portfolio-tile"></div>
+<div class="portfolio-tile"></div>
+<div class="portfolio-tile"></div>
+</div>
+
+<div>
+<h3>
+Less noise.
+<br>
+More impact.
+</h3>
+
+<p>
+A connected digital strategy designed
+around meaningful action.
+</p>
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+CONTACT SECTION
+========================= -->
+
+<section class="section contact" id="contact">
+
+<div class="container">
+
+<div class="contact-box reveal">
+
+<div>
+
+<span class="eyebrow">
+Your next move starts here
+</span>
+
+<h2>
+Got a big idea?
+<br>
+Let's <span>make it happen.</span>
+</h2>
+
+<p>
+Tell us a little about your business and what
+you'd like to achieve. We'll take it from there.
+</p>
+
+<div class="contact-detail">
+↗ Creative thinking, practical strategy,
+and real collaboration.
+</div>
+
+</div>
+
+
+<form class="contact-form" id="contactForm">
+
+<input type="text" name="name" placeholder="Your name" aria-label="Your name" required>
+
+<input type="email" name="email" placeholder="Email address" aria-label="Email address"
+required>
+
+<input type="tel" name="mobile" placeholder="Mobile number" aria-label="Mobile number"
+autocomplete="tel">
+
+<select name="service" aria-label="Which service do you need?" required>
+<option value="" disabled selected>Which service do you need?</option>
+<option value="SEO">SEO</option>
+<option value="Social Media Marketing">Social Media Marketing</option>
+<option value="Website Design & Development">Website Design &amp; Development</option>
+<option value="Paid Ads / PPC">Paid Ads / PPC</option>
+<option value="Content Marketing">Content Marketing</option>
+<option value="Branding & Graphic Design">Branding &amp; Graphic Design</option>
+<option value="Email Marketing">Email Marketing</option>
+<option value="Other">Other</option>
+</select>
+
+<textarea name="message" placeholder="What would you like help with?" aria-label="Your message"
+required></textarea>
+
+<button type="submit" class="button button-primary">
+Start a conversation ↗
+</button>
+
+<p class="form-note" id="formNote">
+Submitting saves your enquiry directly to Google Sheets and opens WhatsApp.
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+
+<!-- Hero CTA enquiry popup -->
+<div class="popup-overlay" id="enquiryPopup" aria-hidden="true">
+<section class="enquiry-popup" role="dialog" aria-modal="true" aria-labelledby="popupTitle"
+aria-describedby="popupDescription">
+<button type="button" class="popup-close" id="closeEnquiryPopup" aria-label="Close enquiry form">×</button>
+
+<span class="eyebrow">Let's build something great</span>
+<h2 id="popupTitle">Tell us about your <span class="blue-text">big idea.</span></h2>
+<p class="popup-description" id="popupDescription">
+Share a few details and let's explore how Appeereo Marketing can help your brand grow.
+</p>
+
+<form class="popup-form" id="popupForm">
+<input type="text" name="name" placeholder="Your name" aria-label="Your name" autocomplete="name"
+required>
+<input type="email" name="email" placeholder="Email address" aria-label="Email address"
+autocomplete="email" required>
+<input type="tel" name="mobile" placeholder="Mobile number" aria-label="Mobile number"
+autocomplete="tel">
+<select name="service" aria-label="Which service do you need?" required>
+<option value="" disabled selected>Which service do you need?</option>
+<option value="SEO">SEO</option>
+<option value="Social Media Marketing">Social Media Marketing</option>
+<option value="Website Design & Development">Website Design &amp; Development</option>
+<option value="Paid Ads / PPC">Paid Ads / PPC</option>
+<option value="Content Marketing">Content Marketing</option>
+<option value="Branding & Graphic Design">Branding &amp; Graphic Design</option>
+<option value="Email Marketing">Email Marketing</option>
+<option value="Other">Other</option>
+</select>
+
+<textarea name="message" placeholder="What would you like help with?" aria-label="Your message"
+required></textarea>
+<button type="submit" class="button button-primary">Send enquiry ↗</button>
+<p class="popup-form-note" id="popupFormNote">
+Submitting saves your enquiry directly to Google Sheets and opens WhatsApp.
+</p>
+</form>
+</section>
+</div>
+
+<!-- =========================
+FOOTER
+========================= -->
+
+<footer>
+
+<div class="container footer-inner">
+
+<a href="#home" class="logo">
+<span class="logo-icon">A.</span>
+
+<span>
+appeereo
+<small>MARKETING</small>
+</span>
+</a>
+
+<p>
+© <span id="year"></span>
+Appeereo Marketing. All rights reserved.
+</p>
+
+<div class="footer-links">
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#work">Our work</a>
+<a href="#contact">Contact</a>
+</div>
+
+</div>
+
+</footer>
+
+
+<!-- =========================
+JAVASCRIPT
+========================= -->
+
+<script>
+
+
+/* Hero enquiry popup */
+const enquiryPopup = document.getElementById("enquiryPopup");
+const openEnquiryPopup = document.getElementById("openEnquiryPopup");
+const closeEnquiryPopup = document.getElementById("closeEnquiryPopup");
+const popupForm = document.getElementById("popupForm");
+let popupPreviousFocus = null;
+
+function openPopup() {
+popupPreviousFocus = document.activeElement;
+enquiryPopup.classList.add("open");
+enquiryPopup.setAttribute("aria-hidden", "false");
+document.body.classList.add("popup-open");
+const firstInput = popupForm.querySelector("input");
+if (firstInput) firstInput.focus();
+}
+
+function closePopup() {
+enquiryPopup.classList.remove("open");
+enquiryPopup.setAttribute("aria-hidden", "true");
+document.body.classList.remove("popup-open");
+if (popupPreviousFocus) popupPreviousFocus.focus();
+}
+
+openEnquiryPopup.addEventListener("click", openPopup);
+closeEnquiryPopup.addEventListener("click", closePopup);
+
+enquiryPopup.addEventListener("click", function (event) {
+if (event.target === enquiryPopup) closePopup();
+});
+
+document.addEventListener("keydown", function (event) {
+if (event.key === "Escape" && enquiryPopup.classList.contains("open")) {
+closePopup();
+}
+});
+
+
+
+/* Mobile navigation */
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+
+const isOpen = navLinks.classList.toggle("open");
+
+menuToggle.setAttribute(
+"aria-expanded",
+String(isOpen)
+);
+
+menuToggle.textContent = isOpen ? "×" : "☰";
+
+});
+
+
+/* Close mobile menu after clicking a link */
+
+navLinks.querySelectorAll("a").forEach(function (link) {
+
+link.addEventListener("click", function () {
+
+navLinks.classList.remove("open");
+
+menuToggle.setAttribute("aria-expanded", "false");
+
+menuToggle.textContent = "☰";
+
+});
+
+});
+
+
+/* Reveal elements while scrolling */
+
+const revealItems = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+const observer = new IntersectionObserver(
+function (entries) {
+
+entries.forEach(function (entry) {
+
+if (entry.isIntersecting) {
+
+entry.target.classList.add("visible");
+
+observer.unobserve(entry.target);
+
+}
+
+});
+
+},
+{
+threshold: 0.12
+}
+);
+
+revealItems.forEach(function (item) {
+
+observer.observe(item);
+
+});
+
+} else {
+
+revealItems.forEach(function (item) {
+
+item.classList.add("visible");
+
+});
+
+}
+
+
+/* Automatic copyright year */
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+
+/* =========================================================
+APPEEREO LEAD CONNECTIONS
+1. Google Sheets: saves live leads directly to Google Sheet
+2. WhatsApp: opens prefilled enquiry conversation
+3. Backup CSV: downloads a local copy
+========================================================= */
+
+const GOOGLE_SHEET_URL = "https://script.google.com/macros/s/AKfycbzS4xucC4aP471j7quEx_OQz6L8IhIDGCIGOISrrqdaeEAJOAvKiMBNoXfzI0zazGMA/exec";
+const WHATSAPP_NUMBER = "918107190955"; // India country code + number
+
+function downloadLeadCSV(lead) {
+const headers = ["Date", "Name", "Email", "Mobile Number", "Service Needed", "Message", "Source"];
+const values = [
+new Date().toLocaleString("en-IN"),
+lead.name,
+lead.email,
+lead.mobile,
+lead.service,
+lead.message,
+lead.source
+];
+const csvCell = value => '"' + String(value ?? "").replace(/"/g, '""') + '"';
+const csv = [headers, values].map(row => row.map(csvCell).join(",")).join("\r\n");
+const blob = new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8;" });
+const url = URL.createObjectURL(blob);
+const link = document.createElement("a");
+link.href = url;
+link.download = "appeereo-enquiry-" + new Date().toISOString().slice(0, 10) + ".csv";
+document.body.appendChild(link);
+link.click();
+link.remove();
+URL.revokeObjectURL(url);
+}
+
+function saveLeadToGoogleSheets(lead) {
+if (!GOOGLE_SHEET_URL) return Promise.resolve(false);
+
+// Create payload matching possible header variations in Google Sheet
+const formData = new FormData();
+formData.append("timestamp", new Date().toLocaleString("en-IN"));
+formData.append("date", new Date().toLocaleString("en-IN"));
+formData.append("name", lead.name);
+formData.append("email", lead.email);
+formData.append("mobile", lead.mobile);
+formData.append("phone", lead.mobile);
+formData.append("service", lead.service);
+formData.append("business", lead.service);
+formData.append("message", lead.message);
+formData.append("source", lead.source);
+
+return fetch(GOOGLE_SHEET_URL, {
+method: "POST",
+mode: "no-cors", // Bypass cross-origin redirect limitation in Apps Script
+body: formData
+}).then(() => true).catch(error => {
+console.error("Google Sheets save error:", error);
+return false;
+});
+}
+
+function handleEnquiry(form, source) {
+if (!form) return;
+
+form.addEventListener("submit", function (event) {
+event.preventDefault();
+if (!form.reportValidity()) return;
+
+const submitBtn = form.querySelector('button[type="submit"]');
+const originalBtnText = submitBtn ? submitBtn.textContent : "";
+if (submitBtn) {
+submitBtn.disabled = true;
+submitBtn.textContent = "Sending...";
+}
+
+const data = new FormData(form);
+const lead = {
+name: String(data.get("name") || "").trim(),
+email: String(data.get("email") || "").trim(),
+mobile: String(data.get("mobile") || "Not provided").trim(),
+service: String(data.get("service") || "Not specified").trim(),
+message: String(data.get("message") || "").trim(),
+source: source === "popup" ? "Popup Modal" : "Contact Section"
+};
+
+const whatsappText = [
+"Hello Appeereo Marketing! I would like to enquire about your services.",
+"",
+"Name: " + lead.name,
+"Email: " + lead.email,
+"Mobile Number: " + lead.mobile,
+"Service Needed: " + lead.service,
+"Enquiry: " + lead.message,
+"",
+"Source: Website " + lead.source
+].join("\n");
+
+// Open WhatsApp immediately from the click event
+const whatsappUrl = "https://wa.me/" + WHATSAPP_NUMBER +
+"?text=" + encodeURIComponent(whatsappText);
+window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
+// Keep a local CSV backup
+downloadLeadCSV(lead);
+
+const noteId = source === "popup" ? "popupFormNote" : "formNote";
+const note = document.getElementById(noteId);
+if (note) {
+note.textContent = "Saving enquiry to Google Sheet...";
+}
+
+// Send to Google Sheets
+saveLeadToGoogleSheets(lead)
+.then(() => {
+if (note) {
+note.textContent = "✓ Saved to Google Sheet & WhatsApp opened!";
+note.style.color = "#10b981";
+}
+form.reset();
+})
+.catch(() => {
+if (note) {
+note.textContent = "WhatsApp opened and local CSV saved.";
+}
+})
+.finally(() => {
+if (submitBtn) {
+submitBtn.disabled = false;
+submitBtn.textContent = originalBtnText;
+}
+});
+});
+}
+
+handleEnquiry(document.getElementById("popupForm"), "popup");
+handleEnquiry(document.getElementById("contactForm"), "contact");
+
+/* Page-wide animated particles and custom cursor */
+(function () {
+const canvas = document.getElementById("ambientCanvas");
+const ctx = canvas && canvas.getContext("2d");
+const glow = document.getElementById("cursorGlow");
+const ring = document.getElementById("cursorRing");
+const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (canvas && ctx && !reducedMotion) {
+let width = 0;
+let height = 0;
+let particles = [];
+const particleCount = Math.min(65, Math.max(28, Math.floor(window.innerWidth / 22)));
+
+function resizeCanvas() {
+const ratio = Math.min(window.devicePixelRatio || 1, 2);
+width = window.innerWidth;
+height = window.innerHeight;
+canvas.width = Math.floor(width * ratio);
+canvas.height = Math.floor(height * ratio);
+ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+particles = Array.from({ length: particleCount }, () => ({
+x: Math.random() * width,
+y: Math.random() * height,
+radius: Math.random() * 1.8 + 0.5,
+vx: (Math.random() - 0.5) * 0.35,
+vy: (Math.random() - 0.5) * 0.35
+}));
+}
+
+function drawParticles() {
+ctx.clearRect(0, 0, width, height);
+for (let i = 0; i < particles.length; i++) {
+const p = particles[i];
+p.x += p.vx;
+p.y += p.vy;
+if (p.x < 0 || p.x > width) p.vx *= -1;
+if (p.y < 0 || p.y > height) p.vy *= -1;
+
+ctx.beginPath();
+ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+ctx.fillStyle = "rgba(8, 112, 213, 0.55)";
+ctx.fill();
+
+for (let j = i + 1; j < particles.length; j++) {
+const q = particles[j];
+const dx = p.x - q.x;
+const dy = p.y - q.y;
+const distance = Math.sqrt(dx * dx + dy * dy);
+if (distance < 115) {
+ctx.beginPath();
+ctx.moveTo(p.x, p.y);
+ctx.lineTo(q.x, q.y);
+ctx.strokeStyle = "rgba(8, 112, 213, " + (0.12 * (1 - distance / 115)) + ")";
+ctx.lineWidth = 0.7;
+ctx.stroke();
+}
+}
+}
+requestAnimationFrame(drawParticles);
+}
+
+resizeCanvas();
+drawParticles();
+window.addEventListener("resize", resizeCanvas);
+}
+
+if (glow && ring && window.matchMedia("(hover: hover) and (pointer: fine)").matches && !reducedMotion) {
+let mouseX = window.innerWidth / 2;
+let mouseY = window.innerHeight / 2;
+let ringX = mouseX;
+let ringY = mouseY;
+
+document.addEventListener("mousemove", function (event) {
+mouseX = event.clientX;
+mouseY = event.clientY;
+glow.style.transform = "translate(" + mouseX + "px, " + mouseY + "px) translate(-50%, -50%)";
+document.body.classList.add("cursor-ready");
+});
+
+function followCursor() {
+ringX += (mouseX - ringX) * 0.16;
+ringY += (mouseY - ringY) * 0.16;
+ring.style.transform = "translate(" + ringX + "px, " + ringY + "px) translate(-50%, -50%)";
+requestAnimationFrame(followCursor);
+}
+followCursor();
+
+document.querySelectorAll("a, button, input, textarea, .service-card, .portfolio-card").forEach(function (item) {
+item.addEventListener("mouseenter", function () { document.body.classList.add("cursor-hover"); });
+item.addEventListener("mouseleave", function () { document.body.classList.remove("cursor-hover"); });
+});
+
+document.addEventListener("click", function (event) {
+const spark = document.createElement("span");
+spark.className = "cursor-spark";
+spark.style.left = event.clientX + "px";
+spark.style.top = event.clientY + "px";
+document.body.appendChild(spark);
+window.setTimeout(function () { spark.remove(); }, 700);
+});
+}
+})();
+
+</script>
+
+</body>
+
+</html>
+

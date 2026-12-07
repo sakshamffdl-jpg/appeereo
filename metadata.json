@@ -1,0 +1,6 @@
+{
+  "name": "Appeereo Marketing",
+  "description": "Appeereo Marketing official agency website with services, about section, interactive hero graphic, sticky navigation, Google Sheets & WhatsApp lead integration, and interactive enquiry modal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

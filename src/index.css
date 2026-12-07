@@ -1,0 +1,210 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --color-brand-blue: #0870D5;
+  --color-brand-bright: #278CFF;
+  --color-brand-dark: #10151D;
+  --color-brand-slate: #262C36;
+  --color-brand-light: #F6F8FB;
+  --color-brand-gray: #687383;
+}
+
+:root {
+  --blue: #0870D5;
+  --bright-blue: #278CFF;
+  --dark: #10151D;
+  --slate: #262C36;
+  --light: #F6F8FB;
+  --white: #FFFFFF;
+  --gray: #687383;
+  --border: rgba(16, 21, 29, 0.12);
+  --heading: "Space Grotesk", sans-serif;
+  --body: "DM Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: var(--body);
+  color: var(--dark);
+  background-color: var(--light);
+  background-image:
+    radial-gradient(ellipse at 12% 18%, rgba(39, 140, 255, 0.10), transparent 32%),
+    radial-gradient(ellipse at 88% 72%, rgba(8, 112, 213, 0.08), transparent 30%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading);
+  letter-spacing: -0.04em;
+}
+
+/* Animations */
+@keyframes rotateOrbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes floatHeroCard {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes morphBrandOrb {
+  0%, 100% {
+    border-radius: 40% 60% 55% 45%;
+  }
+  50% {
+    border-radius: 58% 42% 40% 60%;
+  }
+}
+
+@keyframes orbPulseRing {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(8, 112, 213, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(8, 112, 213, 0);
+  }
+}
+
+.animate-orbit {
+  animation: rotateOrbit 32s linear infinite;
+}
+
+.animate-orbit-reverse {
+  animation: rotateOrbit 24s linear infinite reverse;
+}
+
+.animate-morph {
+  animation: morphBrandOrb 8s ease-in-out infinite;
+}
+
+.animate-float-card-top {
+  animation: floatHeroCard 5s ease-in-out infinite;
+}
+
+.animate-float-card-bottom {
+  animation: floatHeroCard 5s ease-in-out infinite -2.5s;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.5s infinite;
+}
+
+.animate-orb-ripple {
+  animation: orbPulseRing 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom Pointer Animations */
+@keyframes cursorRippleAnim {
+  0% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.2);
+  }
+}
+
+@keyframes cursorParticleAnim {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) translate(var(--tx), var(--ty)) scale(0.2);
+  }
+}
+
+.cursor-new-ripple {
+  position: fixed;
+  z-index: 9997;
+  pointer-events: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid #278CFF;
+  box-shadow: 0 0 12px rgba(39, 140, 255, 0.5);
+  animation: cursorRippleAnim 450ms cubic-bezier(0.1, 0.8, 0.3, 1) forwards;
+}
+
+.cursor-new-spark {
+  position: fixed;
+  z-index: 9997;
+  pointer-events: none;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #64B4FF;
+  box-shadow: 0 0 8px #278CFF;
+  animation: cursorParticleAnim 550ms ease-out forwards;
+}
+
+@keyframes introBar {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-glow-dot,
+  .cursor-follower-ring {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .cursor-glow-dot,
+  .cursor-follower-ring,
+  .cursor-spark-el {
+    display: none !important;
+  }
+}
