@@ -1,0 +1,61 @@
+{
+  "customizer-settings": {
+    "astra-settings": {
+      "site-content-width": 1200,
+      "site-layout": "ast-full-width-layout",
+      "site-sidebar-layout": "no-sidebar",
+      "single-page-sidebar-layout": "no-sidebar",
+      "archive-post-sidebar-layout": "no-sidebar",
+      "single-post-sidebar-layout": "no-sidebar",
+      "single-page-content-layout": "page-builder",
+      "theme-color": "#0B63CE",
+      "link-color": "#0B63CE",
+      "link-h-color": "#084FA6",
+      "text-color": "#0F172A",
+      "headings-color": "#0B1220",
+      "body-font-family": "'Inter', sans-serif",
+      "body-font-weight": "400",
+      "font-size-body": {
+        "desktop": 16,
+        "tablet": 16,
+        "mobile": 15,
+        "desktop-unit": "px",
+        "tablet-unit": "px",
+        "mobile-unit": "px"
+      },
+      "headings-font-family": "'Plus Jakarta Sans', sans-serif",
+      "headings-font-weight": "700",
+      "button-color": "#FFFFFF",
+      "button-h-color": "#FFFFFF",
+      "button-bg-color": "#0B63CE",
+      "button-bg-h-color": "#084FA6",
+      "button-radius": 8,
+      "display-site-title": false,
+      "display-site-tagline": false,
+      "ast-header-custom-logo-width": {
+        "desktop": 150,
+        "tablet": 135,
+        "mobile": 120
+      },
+      "header-main-rt-section": "button",
+      "header-main-rt-section-button-text": "Book a Call",
+      "header-main-rt-section-button-link": "/contact-us/",
+      "footer-sml-layout": "footer-sml-layout-2",
+      "footer-sml-section-1": "custom",
+      "footer-sml-section-1-credit": "Copyright © [current_year] Appeereo Marketing. All rights reserved.",
+      "global-color-palette": {
+        "palette": [
+          "#0B63CE",
+          "#084FA6",
+          "#0B1220",
+          "#475569",
+          "#F5F8FC",
+          "#FFFFFF",
+          "#131C2E",
+          "#E2E8F0",
+          "#EAF3FF"
+        ]
+      }
+    }
+  }
+}

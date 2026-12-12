@@ -1,0 +1,664 @@
+/**
+ * Theme Name:   Appeereo Astra Child
+ * Theme URI:    https://appeereo.com
+ * Description:  Lightweight, modern, SEO-friendly Astra child theme and starter template for Appeereo Digital Marketing Agency. Designed with a clean blue, white, and dark palette and native Gutenberg blocks.
+ * Author:       Appeereo Marketing
+ * Author URI:   https://appeereo.com
+ * Template:     astra
+ * Version:      1.0.0
+ * License:      GNU General Public License v2 or later
+ * License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+ * Text Domain:  appeereo-astra
+ */
+
+:root {
+  /* Astra Global Color Tokens */
+  --ast-global-color-0: #0B63CE;
+  --ast-global-color-1: #084FA6;
+  --ast-global-color-2: #0B1220;
+  --ast-global-color-3: #475569;
+  --ast-global-color-4: #F5F8FC;
+  --ast-global-color-5: #FFFFFF;
+  --ast-global-color-6: #131C2E;
+  --ast-global-color-7: #E2E8F0;
+  --ast-global-color-8: #EAF3FF;
+
+  /* Appeereo Theme Tokens */
+  --ap-blue: #0B63CE;
+  --ap-blue-hover: #084FA6;
+  --ap-sky: #2E8BFF;
+  --ap-sky-soft: #93C5FD;
+  --ap-tint: #EAF3FF;
+  --ap-dark: #0B1220;
+  --ap-dark-surface: #131C2E;
+  --ap-text: #0F172A;
+  --ap-muted: #475569;
+  --ap-light: #F5F8FC;
+  --ap-white: #FFFFFF;
+  --ap-border: #E2E8F0;
+  --ap-radius-sm: 8px;
+  --ap-radius-md: 12px;
+  --ap-radius-lg: 16px;
+  --ap-shadow-sm: 0 4px 16px rgba(11, 18, 32, 0.05);
+  --ap-shadow-md: 0 14px 36px rgba(11, 18, 32, 0.08);
+  --ap-font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ap-font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Base Typography & Smooth Defaults */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--ap-font-body);
+  color: var(--ap-text);
+  background-color: var(--ap-white);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, h6,
+.ast-site-title,
+.entry-title {
+  font-family: var(--ap-font-heading);
+  letter-spacing: -0.025em;
+  color: var(--ap-dark);
+}
+
+/* Astra Header & Navigation Polish */
+.main-header-bar {
+  border-bottom: 1px solid var(--ap-border);
+  transition: box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.ast-header-sticked .main-header-bar,
+.ast-sticky-active .main-header-bar {
+  box-shadow: 0 6px 24px rgba(11, 18, 32, 0.07);
+}
+
+.main-header-menu .menu-link {
+  font-weight: 500;
+  font-size: 0.9375rem;
+  transition: color 0.2s ease;
+}
+
+/* Clean Astra Page Layout Overrides for Full-Width Gutenberg Sections */
+.ap-full-bleed .entry-content > .wp-block-group,
+.page-template-default .ast-page-builder-template .entry-content > .wp-block-group {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Container Utility inside Patterns */
+.ap-container {
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.ap-hero > .ap-container,
+.ap-section > .ap-container,
+.ap-section--compact > .ap-container {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Section Rhythm & Backgrounds */
+.ap-section {
+  padding: 76px 24px;
+}
+
+.ap-section--compact {
+  padding: 28px 24px;
+  border-bottom: 1px solid var(--ap-border);
+  background-color: var(--ap-white);
+}
+
+.ap-section--white {
+  background-color: var(--ap-white);
+}
+
+.ap-section--light {
+  background-color: var(--ap-light);
+}
+
+.ap-section--blue {
+  background: linear-gradient(135deg, #0B63CE 0%, #084FA6 100%);
+  color: var(--ap-white);
+}
+
+.ap-section--blue h2,
+.ap-section--blue h3,
+.ap-section--blue p {
+  color: var(--ap-white);
+}
+
+.ap-section-header {
+  max-width: 680px;
+  margin-bottom: 44px;
+}
+
+.ap-section-header.has-text-align-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ap-muted {
+  color: var(--ap-muted);
+}
+
+.ap-muted--dark {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.ap-list-clean {
+  padding-left: 18px;
+  margin: 14px 0 0;
+  color: var(--ap-muted);
+}
+
+.ap-list-clean li {
+  margin-bottom: 6px;
+}
+
+.ap-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px 28px;
+  font-family: var(--ap-font-heading);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ap-muted);
+}
+
+.ap-card-link {
+  display: inline-block;
+  margin-top: 14px;
+  font-family: var(--ap-font-heading);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--ap-blue);
+  text-decoration: none;
+}
+
+.ap-card-link:hover {
+  color: var(--ap-blue-hover);
+  text-decoration: underline;
+}
+
+.ap-case-body {
+  padding: 24px;
+}
+
+.ap-case-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ap-sky-soft);
+  margin-bottom: 8px;
+}
+
+.ap-quote-card {
+  background-color: var(--ap-white);
+  border: 1px solid var(--ap-border);
+  border-radius: var(--ap-radius-md);
+  padding: 28px;
+  box-shadow: var(--ap-shadow-sm);
+  height: 100%;
+}
+
+.ap-stars {
+  color: #F59E0B;
+  font-size: 1rem;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.ap-contact-box {
+  background-color: var(--ap-dark);
+  color: var(--ap-white);
+  border-radius: var(--ap-radius-lg);
+  padding: 32px;
+  height: 100%;
+}
+
+.ap-contact-box h3,
+.ap-contact-box p,
+.ap-contact-box a {
+  color: var(--ap-white);
+}
+
+/* Eyebrow Pill / Label */
+.ap-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--ap-font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ap-blue);
+  background-color: var(--ap-tint);
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.ap-eyebrow--dark {
+  color: var(--ap-sky-soft);
+  background-color: rgba(46, 139, 255, 0.14);
+  border: 1px solid rgba(46, 139, 255, 0.25);
+}
+
+/* Buttons */
+.ap-btn,
+.wp-block-button__link {
+  font-family: var(--ap-font-heading);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border-radius: var(--ap-radius-sm);
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ap-btn-primary,
+.wp-block-button:not(.is-style-outline) .wp-block-button__link {
+  background-color: var(--ap-blue);
+  color: var(--ap-white);
+  box-shadow: 0 6px 18px rgba(11, 99, 206, 0.22);
+}
+
+.ap-btn-primary:hover,
+.wp-block-button:not(.is-style-outline) .wp-block-button__link:hover {
+  background-color: var(--ap-blue-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(11, 99, 206, 0.28);
+}
+
+.wp-block-button.is-style-outline .wp-block-button__link:hover {
+  transform: translateY(-1px);
+}
+
+/* Hero Section */
+.ap-hero {
+  background: linear-gradient(135deg, #0B1220 0%, #101C33 60%, #13294B 100%);
+  color: var(--ap-white);
+  padding: 72px 24px 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ap-hero h1,
+.ap-hero h2,
+.ap-hero p {
+  color: var(--ap-white);
+}
+
+.ap-hero .ap-hero-sub {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.0625rem;
+  max-width: 540px;
+}
+
+.ap-hero-media {
+  position: relative;
+  border-radius: var(--ap-radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.ap-hero-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.ap-stat-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding-top: 28px;
+  margin-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ap-stat-value {
+  font-family: var(--ap-font-heading);
+  font-size: 1.625rem;
+  font-weight: 700;
+  color: var(--ap-sky-soft);
+  line-height: 1.15;
+}
+
+.ap-stat-label {
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 4px;
+}
+
+/* Minimal Service & Info Cards */
+.ap-card {
+  background-color: var(--ap-white);
+  border: 1px solid var(--ap-border);
+  border-radius: var(--ap-radius-md);
+  padding: 28px;
+  box-shadow: var(--ap-shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  height: 100%;
+}
+
+.ap-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ap-shadow-md);
+  border-color: rgba(11, 99, 206, 0.32);
+}
+
+.ap-icon-badge {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background-color: var(--ap-tint);
+  color: var(--ap-blue);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ap-font-heading);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  margin-bottom: 18px;
+}
+
+/* Dark Section & Case Study Cards */
+.ap-dark-section {
+  background-color: var(--ap-dark);
+  color: var(--ap-white);
+}
+
+.ap-dark-section h2,
+.ap-dark-section h3,
+.ap-dark-section h4 {
+  color: var(--ap-white);
+}
+
+.ap-case-card {
+  background-color: var(--ap-dark-surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--ap-radius-md);
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+  height: 100%;
+}
+
+.ap-case-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(46, 139, 255, 0.45);
+}
+
+.ap-case-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.ap-case-metric {
+  font-family: var(--ap-font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--ap-sky);
+  line-height: 1.1;
+}
+
+/* Process Steps */
+.ap-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--ap-blue);
+  color: var(--ap-white);
+  font-family: var(--ap-font-heading);
+  font-weight: 700;
+  font-size: 0.875rem;
+  margin-bottom: 14px;
+}
+
+/* Latest Posts / Blog Cards */
+.ap-blog-grid .wp-block-latest-posts__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ap-blog-grid .wp-block-latest-posts__list li {
+  background-color: var(--ap-white);
+  border: 1px solid var(--ap-border);
+  border-radius: var(--ap-radius-md);
+  overflow: hidden;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ap-blog-grid .wp-block-latest-posts__list li:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ap-shadow-md);
+}
+
+.ap-blog-grid .wp-block-latest-posts__featured-image {
+  margin: -20px -20px 16px -20px;
+}
+
+.ap-blog-grid .wp-block-latest-posts__featured-image img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.ap-blog-grid .wp-block-latest-posts__post-title {
+  font-family: var(--ap-font-heading);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--ap-dark);
+  text-decoration: none;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.ap-blog-grid .wp-block-latest-posts__post-title:hover {
+  color: var(--ap-blue);
+}
+
+.ap-blog-grid .wp-block-latest-posts__post-date {
+  font-size: 0.8125rem;
+  color: var(--ap-muted);
+  margin-bottom: 8px;
+}
+
+/* Lightweight Contact Form */
+.ap-form-card {
+  background: var(--ap-white);
+  border: 1px solid var(--ap-border);
+  border-radius: var(--ap-radius-lg);
+  padding: 32px;
+  box-shadow: var(--ap-shadow-sm);
+}
+
+.ap-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ap-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ap-form-field--full {
+  grid-column: 1 / -1;
+}
+
+.ap-form-field label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ap-dark);
+}
+
+.ap-form-field input,
+.ap-form-field select,
+.ap-form-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: var(--ap-font-body);
+  font-size: 0.9375rem;
+  color: var(--ap-text);
+  background-color: var(--ap-light);
+  border: 1px solid var(--ap-border);
+  border-radius: var(--ap-radius-sm);
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ap-form-field input:focus,
+.ap-form-field select:focus,
+.ap-form-field textarea:focus {
+  outline: none;
+  background-color: var(--ap-white);
+  border-color: var(--ap-blue);
+  box-shadow: 0 0 0 3px rgba(11, 99, 206, 0.15);
+}
+
+.ap-form-status {
+  margin-top: 14px;
+  padding: 12px 16px;
+  border-radius: var(--ap-radius-sm);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.ap-form-status--success {
+  background-color: #ECFDF5;
+  color: #065F46;
+  border: 1px solid #A7F3D0;
+}
+
+.ap-form-status--error {
+  background-color: #FEF2F2;
+  color: #991B1B;
+  border: 1px solid #FECACA;
+}
+
+/* Simple, Lightweight Scroll Reveal Animation */
+html.ap-reveal-ready .ap-reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.45s ease-out, transform 0.45s ease-out;
+}
+
+html.ap-reveal-ready .ap-reveal.is-visible,
+.editor-styles-wrapper .ap-reveal,
+.block-editor-page .ap-reveal {
+  opacity: 1;
+  transform: none;
+}
+
+/* WordPress Blog Archive & Footer Polish inside Astra */
+.blog .ast-article-post,
+.archive .ast-article-post {
+  background-color: var(--ap-white);
+  border: 1px solid var(--ap-border);
+  border-radius: var(--ap-radius-md);
+  padding: 28px;
+  margin-bottom: 24px;
+  box-shadow: var(--ap-shadow-sm);
+}
+
+.blog .entry-title a,
+.archive .entry-title a {
+  color: var(--ap-dark);
+  text-decoration: none;
+}
+
+.blog .entry-title a:hover,
+.archive .entry-title a:hover {
+  color: var(--ap-blue);
+}
+
+.site-footer,
+.ast-small-footer {
+  background-color: #080E1A;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.site-footer a,
+.ast-small-footer a {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.site-footer a:hover,
+.ast-small-footer a:hover {
+  color: var(--ap-sky-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  html.ap-reveal-ready .ap-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .ap-card:hover,
+  .ap-case-card:hover,
+  .ap-btn-primary:hover {
+    transform: none;
+  }
+}
+
+/* Responsive Breakpoints (Aligned with Astra 921px / 640px) */
+@media (max-width: 921px) {
+  .ap-hero {
+    padding: 48px 24px 56px;
+  }
+  .ap-blog-grid .wp-block-latest-posts__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .ap-hero {
+    padding: 44px 20px 52px;
+  }
+  .ap-section {
+    padding: 56px 20px;
+  }
+  .ap-stat-strip {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .ap-blog-grid .wp-block-latest-posts__list,
+  .ap-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .ap-form-card {
+    padding: 22px;
+  }
+}
