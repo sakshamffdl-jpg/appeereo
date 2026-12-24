@@ -7,53 +7,35 @@ export const FaqSection: React.FC = () => {
 
   const faqs: FaqItem[] = [
     {
-      question: 'What digital marketing services does Appeereo Marketing offer?',
+      question: 'How quickly can Appeereo kick off a new marketing or web project?',
       answer:
-        'Appeereo offers end-to-end digital growth services including Website Development, SEO & Organic Growth, Social Media Marketing, Branding & Design, Graphic Design, Content Creation, and Paid Advertising—tailored to your brand goals.',
+        'Following our initial discovery conversation and strategy alignment, most sprint campaigns and audits kick off within 3 to 5 business days. Full custom website builds typically begin within one week of scope confirmation.',
     },
     {
-      question: 'How does your SEO & Organic Growth strategy help my business rank higher?',
+      question: 'How do you track and report campaign performance?',
       answer:
-        'We combine technical site audits, page-speed optimization, search-intent keyword mapping, and authority content creation so your brand captures high-intent organic search traffic that compounds month over month.',
+        'Transparency is a core pillar at Appeereo. You get direct access to real-time performance dashboards tracking keyword rankings, organic traffic, ROAS, and conversion volumes, accompanied by weekly summaries and monthly strategy reviews.',
     },
     {
-      question: 'What is included in Website Development at Appeereo?',
+      question: 'What makes Appeereo different from traditional marketing agencies?',
       answer:
-        'We design and build fast, mobile-responsive, SEO-ready websites and high-converting landing pages complete with clean UI/UX, analytics tracking, and direct WhatsApp or CRM lead integrations.',
+        'We eliminate bureaucratic account manager runarounds. You work directly with senior growth practitioners, technical developers, and creative directors who execute rapidly, test continuously, and focus strictly on revenue metrics over vanity numbers.',
     },
     {
-      question: 'How do you handle Social Media Management and Content Creation?',
+      question: 'How does your lead capture and WhatsApp integration work?',
       answer:
-        'Our creative team handles content calendars, Reels and short-form video concepts, graphic creatives, persuasive captions, and consistent publishing tailored to platforms like Instagram and LinkedIn.',
+        'When you submit an enquiry through our portal, your details are instantly recorded in our secure Google Sheets database, a local copy is preserved, and a direct WhatsApp conversation is initiated with our leadership team for immediate response.',
     },
     {
-      question: 'Can Appeereo help build or refresh our Branding and Graphic Design?',
+      question: 'Do you offer custom cross-channel packages or standalone services?',
       answer:
-        'Yes. From visual identity systems, colour palettes, and typography to campaign graphics, social templates, and pitch decks, we craft cohesive branding that makes your business impossible to ignore.',
-    },
-    {
-      question: 'How do you manage Paid Advertisements on Google and Meta?',
-      answer:
-        'We structure targeted campaigns across Meta (Instagram & Facebook) and Google Ads with multi-variant creative testing, conversion tracking, and ongoing optimization focused on qualified leads and ROI.',
-    },
-    {
-      question: 'How does your pricing work?',
-      answer:
-        'We offer flexible project-based pricing for websites and branding sprints, as well as monthly retainers for ongoing SEO, social media, content, and paid advertising. During your initial call, we recommend a transparent scope aligned with your budget.',
-    },
-    {
-      question: 'How do we get started with Appeereo Marketing?',
-      answer:
-        'Simply fill out the enquiry form below or message us directly on WhatsApp. After a quick discovery call to align on your goals and timeline, most projects kick off within 3 to 5 business days.',
+        'Both! Many clients begin with a specific pain point—such as an SEO revamp, Paid Ads scale-up, or high-performance website overhaul—before expanding into full-funnel growth management as their returns compound.',
     },
   ];
 
   return (
-    <section
-      id="faq"
-      className="py-14 sm:py-20 lg:py-24 bg-[#F6F8FB] border-t border-[rgba(16,21,29,0.08)] relative scroll-mt-20"
-    >
-      <div className="container mx-auto px-4 sm:px-6 max-w-[920px]">
+    <section id="faq" className="py-14 sm:py-20 lg:py-24 bg-[#F6F8FB] border-t border-[rgba(16,21,29,0.08)] relative">
+      <div className="container mx-auto px-4 sm:px-5 max-w-[920px]">
         {/* Header */}
         <div className="text-center max-w-xl mx-auto mb-9 sm:mb-14">
           <div className="inline-flex items-center gap-2 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-3">
@@ -64,12 +46,12 @@ export const FaqSection: React.FC = () => {
             Everything you need <span className="text-[#0870D5]">to know.</span>
           </h2>
           <p className="text-[#687383] text-sm sm:text-base mt-3">
-            Clear answers on our digital marketing services, pricing, timelines, and how we get started.
+            Clear answers on how we collaborate, measure success, and drive growth.
           </p>
         </div>
 
-        {/* Smooth Accordion List */}
-        <div className="space-y-3.5">
+        {/* Accordion list */}
+        <div className="space-y-4">
           {faqs.map((faq, idx) => {
             const isOpen = openIdx === idx;
             return (
@@ -91,7 +73,7 @@ export const FaqSection: React.FC = () => {
                     {faq.question}
                   </span>
                   <div
-                    className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-transform duration-300 ${
+                    className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-transform duration-200 ${
                       isOpen ? 'rotate-180 bg-[#0870D5] text-white' : 'bg-gray-100 text-[#687383]'
                     }`}
                   >
@@ -99,17 +81,11 @@ export const FaqSection: React.FC = () => {
                   </div>
                 </button>
 
-                <div
-                  className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
-                    isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
-                  }`}
-                >
-                  <div className="overflow-hidden">
-                    <div className="px-4 sm:px-6 pb-4 sm:pb-6 pt-1 text-sm sm:text-base text-[#687383] leading-relaxed border-t border-blue-50/70">
-                      {faq.answer}
-                    </div>
+                {isOpen && (
+                  <div className="px-4 sm:px-6 pb-4 sm:pb-6 pt-0 text-sm sm:text-base text-[#687383] leading-relaxed border-t border-blue-50/50 mt-1">
+                    {faq.answer}
                   </div>
-                </div>
+                )}
               </div>
             );
           })}

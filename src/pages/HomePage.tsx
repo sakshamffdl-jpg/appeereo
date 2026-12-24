@@ -1,9 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Hero } from '../components/Hero.tsx';
-import { AboutSection } from '../components/AboutSection.tsx';
 import { ServicesSection } from '../components/ServicesSection.tsx';
+import { AboutSection } from '../components/AboutSection.tsx';
+import { ProcessSection } from '../components/ProcessSection.tsx';
 import { ReviewsSection } from '../components/ReviewsSection.tsx';
-import { InstagramSection } from '../components/InstagramSection.tsx';
 import { FaqSection } from '../components/FaqSection.tsx';
 import { ContactSection } from '../components/ContactSection.tsx';
 import { FloatingInstagram } from '../components/FloatingInstagram.tsx';
@@ -19,39 +19,36 @@ export const HomePage: React.FC<HomePageProps> = ({
   onSelectServiceForContact,
   preselectedService,
 }) => {
-  const handleHeroCategoryJump = () => {
-    const el = document.getElementById('services');
-    if (el) {
-      const headerOffset = 84;
-      const top = el.getBoundingClientRect().top + window.scrollY - headerOffset;
-      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
-    }
-  };
+  const [activeServiceCategory, setActiveServiceCategory] = useState<'all' | 'search' | 'creative' | 'web'>('all');
 
   return (
     <>
-      {/* 2. Exact Hero Section */}
+      {/* Home Page Hero with Interactive Responsive Orbital Graphic */}
       <Hero
         onOpenEnquiry={() => onOpenEnquiry()}
-        onSelectCategory={handleHeroCategoryJump}
+        onSelectCategory={setActiveServiceCategory}
       />
 
-      {/* 3. About Us Section */}
+      {/* Services Section with visual images and categories */}
+      <ServicesSection
+        onSelectService={onSelectServiceForContact}
+        selectedCategory={activeServiceCategory}
+        onCategoryChange={setActiveServiceCategory}
+      />
+
+      {/* About Section with storytelling narrative */}
       <AboutSection onOpenEnquiry={() => onOpenEnquiry()} />
 
-      {/* 4. Our Services Section */}
-      <ServicesSection onSelectService={onSelectServiceForContact} />
+      {/* Process Section with 4-step workflow */}
+      <ProcessSection />
 
-      {/* 5. Reviews / Testimonials Carousel */}
+      {/* Client Reviews Section */}
       <ReviewsSection />
 
-      {/* 6. Instagram Feed ("Follow Our Creative Journey") */}
-      <InstagramSection />
-
-      {/* 7. FAQ Accordion Section */}
+      {/* FAQ Section */}
       <FaqSection />
 
-      {/* 8. Contact Us Section */}
+      {/* Contact Section synced to Google Sheets and WhatsApp */}
       <ContactSection preselectedService={preselectedService} />
 
       {/* Left-Side Floating Instagram Widget */}

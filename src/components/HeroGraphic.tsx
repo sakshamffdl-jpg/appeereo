@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   ArrowUpRight,
   Search,
@@ -13,6 +14,7 @@ import {
 
 interface HeroGraphicProps {
   onSelectCategory?: (category: 'all' | 'search' | 'creative' | 'web') => void;
+  singlePageMode?: boolean;
 }
 
 interface OrbitalDiscipline {
@@ -96,7 +98,10 @@ const ORBITAL_DISCIPLINES: OrbitalDiscipline[] = [
   },
 ];
 
-export const HeroGraphic: React.FC<HeroGraphicProps> = ({ onSelectCategory }) => {
+export const HeroGraphic: React.FC<HeroGraphicProps> = ({
+  onSelectCategory,
+  singlePageMode = false,
+}) => {
   const stageRef = useRef<HTMLDivElement | null>(null);
   const [activeIndex, setActiveIndex] = useState<number>(0);
   const [isAutoCycling, setIsAutoCycling] = useState<boolean>(true);
@@ -329,14 +334,24 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({ onSelectCategory }) =>
               <small className="block text-[11px] text-white/70 mt-0.5 truncate">
                 {activeDiscipline.metric} · {activeDiscipline.metricDesc}
               </small>
-              <button
-                type="button"
-                onClick={jumpToServiceSection}
-                className="inline-flex items-center gap-1 text-[11px] font-bold text-[#82C1FF] hover:text-white mt-1 transition-colors cursor-pointer"
-              >
-                <span>Explore service</span>
-                <ArrowUpRight className="w-3 h-3" />
-              </button>
+              {singlePageMode ? (
+                <button
+                  type="button"
+                  onClick={jumpToServiceSection}
+                  className="inline-flex items-center gap-1 text-[11px] font-bold text-[#82C1FF] hover:text-white mt-1 transition-colors cursor-pointer"
+                >
+                  <span>Explore service</span>
+                  <ArrowUpRight className="w-3 h-3" />
+                </button>
+              ) : (
+                <Link
+                  to={`/services/${activeDiscipline.slug}`}
+                  className="inline-flex items-center gap-1 text-[11px] font-bold text-[#82C1FF] hover:text-white mt-1 transition-colors"
+                >
+                  <span>Open scope</span>
+                  <ArrowUpRight className="w-3 h-3" />
+                </Link>
+              )}
             </div>
           </div>
 
@@ -387,14 +402,24 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({ onSelectCategory }) =>
               </small>
             </div>
           </div>
-          <button
-            type="button"
-            onClick={jumpToServiceSection}
-            className="shrink-0 w-9 h-9 rounded-lg bg-white/10 hover:bg-[#0870D5] flex items-center justify-center text-[#82C1FF] hover:text-white transition-colors cursor-pointer"
-            aria-label={`View ${activeDiscipline.title} in services`}
-          >
-            <ArrowUpRight className="w-4 h-4" />
-          </button>
+          {singlePageMode ? (
+            <button
+              type="button"
+              onClick={jumpToServiceSection}
+              className="shrink-0 w-9 h-9 rounded-lg bg-white/10 hover:bg-[#0870D5] flex items-center justify-center text-[#82C1FF] hover:text-white transition-colors cursor-pointer"
+              aria-label={`View ${activeDiscipline.title} details`}
+            >
+              <ArrowUpRight className="w-4 h-4" />
+            </button>
+          ) : (
+            <Link
+              to={`/services/${activeDiscipline.slug}`}
+              className="shrink-0 w-9 h-9 rounded-lg bg-white/10 hover:bg-[#0870D5] flex items-center justify-center text-[#82C1FF] hover:text-white transition-colors"
+              aria-label={`View ${activeDiscipline.title} details`}
+            >
+              <ArrowUpRight className="w-4 h-4" />
+            </Link>
+          )}
         </div>
 
         <div className="flex items-center justify-between gap-2.5 p-3 rounded-xl bg-[#131A25]/90 border border-white/15 backdrop-blur-md shadow-lg">
