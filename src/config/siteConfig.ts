@@ -49,8 +49,8 @@ export const SITE_CONFIG = {
     },
     {
       name: 'Instagram',
-      handle: '@appeereo.marketing',
-      url: 'https://www.instagram.com/appeereo.marketing',
+      handle: '@appeereo',
+      url: 'https://www.instagram.com/appeereo/?hl=en',
       isPlaceholder: false,
     },
     {

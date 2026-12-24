@@ -163,12 +163,14 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
   };
 
   const serviceOptions = [
-    'SEO',
-    'Social Media Marketing',
     'Website Development',
-    'Graphic Design & Branding',
-    'Digital Advertising',
-    'Content Marketing',
+    'SEO & Organic Growth',
+    'Social Media Marketing',
+    'Branding & Design',
+    'Graphic Design',
+    'Content Creation',
+    'Paid Advertising',
+    'Custom Growth Strategy',
     'Other',
   ];
 

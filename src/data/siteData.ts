@@ -896,3 +896,223 @@ export const ALL_REVIEWS: CompanyReview[] = [
   },
 ];
 
+export interface LandingServiceCard {
+  id: string;
+  title: string;
+  description: string;
+  iconName: 'Code2' | 'Search' | 'Share2' | 'Sparkles' | 'Palette' | 'PenTool' | 'Target';
+  tag: string;
+  highlights: string[];
+}
+
+export const LANDING_SERVICES: LandingServiceCard[] = [
+  {
+    id: 'website-development',
+    title: 'Website Development',
+    description:
+      'High-speed, mobile-first websites and conversion-focused landing pages engineered for clean UX, SEO readiness, and rapid lead capture.',
+    iconName: 'Code2',
+    tag: 'Web & Conversion',
+    highlights: ['Responsive UI/UX', 'Fast Core Web Vitals', 'Lead Form & CRM Sync'],
+  },
+  {
+    id: 'seo-organic-growth',
+    title: 'SEO & Organic Growth',
+    description:
+      'Technical site optimization, search-intent keyword architecture, and authority content built to rank higher and compound organic traffic.',
+    iconName: 'Search',
+    tag: 'Search Visibility',
+    highlights: ['Technical & On-Page SEO', 'Keyword Strategy', 'Local & Authority Growth'],
+  },
+  {
+    id: 'social-media-marketing',
+    title: 'Social Media Marketing',
+    description:
+      'Platform-native content calendars, Reels strategy, and community management that turn passive scrollers into loyal brand advocates.',
+    iconName: 'Share2',
+    tag: 'Audience & Reach',
+    highlights: ['Instagram & LinkedIn Growth', 'Reels & Short-Form', 'Consistent Brand Voice'],
+  },
+  {
+    id: 'branding-design',
+    title: 'Branding & Design',
+    description:
+      'Cohesive visual identity systems, brand positioning, and design guidelines that make your business unmistakable across every touchpoint.',
+    iconName: 'Sparkles',
+    tag: 'Brand Identity',
+    highlights: ['Visual Identity Systems', 'Brand Strategy & Tone', 'Consistent Guidelines'],
+  },
+  {
+    id: 'graphic-design',
+    title: 'Graphic Design',
+    description:
+      'Scroll-stopping social creatives, campaign visuals, pitch decks, and marketing collateral crafted with precision and visual clarity.',
+    iconName: 'Palette',
+    tag: 'Visual Craft',
+    highlights: ['Ad & Social Creatives', 'Campaign Collateral', 'Decks & Print Assets'],
+  },
+  {
+    id: 'content-creation',
+    title: 'Content Creation',
+    description:
+      'Compelling copywriting, storytelling scripts, and editorial assets designed to educate your audience, earn trust, and drive action.',
+    iconName: 'PenTool',
+    tag: 'Storytelling',
+    highlights: ['Conversion Copywriting', 'Video & Reel Scripts', 'Editorial Storytelling'],
+  },
+  {
+    id: 'paid-advertising',
+    title: 'Paid Advertising',
+    description:
+      'ROI-focused Meta and Google Ads campaigns powered by sharp audience targeting, creative testing, and transparent performance tracking.',
+    iconName: 'Target',
+    tag: 'Performance Ads',
+    highlights: ['Meta & Google Campaigns', 'Creative A/B Testing', 'ROAS Optimization'],
+  },
+];
+
+export interface PlaceholderReviewItem {
+  id: string;
+  customerName: string;
+  roleAndCompany: string;
+  initials: string;
+  rating: number;
+  serviceTag: string;
+  reviewText: string;
+  isPlaceholder: true;
+}
+
+/**
+ * Editable placeholder testimonials — replace these entries with real verified client reviews when ready.
+ */
+export const PLACEHOLDER_REVIEWS: PlaceholderReviewItem[] = [
+  {
+    id: 'placeholder-1',
+    customerName: 'Client Name 01 (Placeholder)',
+    roleAndCompany: 'Founder, Sample Brand Co.',
+    initials: 'C1',
+    rating: 5,
+    serviceTag: 'Website Development & SEO',
+    reviewText:
+      '[Editable Placeholder Review] Add your verified client quote here describing how Appeereo improved website speed, search visibility, and inbound enquiries.',
+    isPlaceholder: true,
+  },
+  {
+    id: 'placeholder-2',
+    customerName: 'Client Name 02 (Placeholder)',
+    roleAndCompany: 'Marketing Lead, Sample Studio',
+    initials: 'C2',
+    rating: 5,
+    serviceTag: 'Social Media & Branding',
+    reviewText:
+      '[Editable Placeholder Review] Add authentic customer feedback highlighting creative consistency, visual branding impact, and social engagement growth.',
+    isPlaceholder: true,
+  },
+  {
+    id: 'placeholder-3',
+    customerName: 'Client Name 03 (Placeholder)',
+    roleAndCompany: 'Director, Sample Commerce',
+    initials: 'C3',
+    rating: 5,
+    serviceTag: 'Paid Advertising',
+    reviewText:
+      '[Editable Placeholder Review] Replace this sample testimonial with verified client results from Google or Meta advertising campaigns.',
+    isPlaceholder: true,
+  },
+  {
+    id: 'placeholder-4',
+    customerName: 'Client Name 04 (Placeholder)',
+    roleAndCompany: 'Co-Founder, Sample Venture',
+    initials: 'C4',
+    rating: 5,
+    serviceTag: 'Content Creation & Graphic Design',
+    reviewText:
+      '[Editable Placeholder Review] Insert real client praise covering campaign creatives, communication speed, and brand storytelling.',
+    isPlaceholder: true,
+  },
+];
+
+export interface InstagramPostItem {
+  id: string;
+  title: string;
+  caption: string;
+  category: string;
+  image: string;
+  alt: string;
+  likes: string;
+  postUrl: string;
+}
+
+/**
+ * Editable Instagram Feed items — update image URLs, captions, and post links with actual @appeereo posts anytime.
+ */
+export const INSTAGRAM_POSTS: InstagramPostItem[] = [
+  {
+    id: 'ig-1',
+    title: 'Brand Identity Systems',
+    caption: 'Crafting cohesive visual identities built to stand out in crowded digital feeds.',
+    category: 'Branding',
+    image:
+      'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80',
+    alt: 'Creative brand identity and color palette design showcase for Appeereo Marketing',
+    likes: 'Creative Showcase',
+    postUrl: 'https://www.instagram.com/appeereo/?hl=en',
+  },
+  {
+    id: 'ig-2',
+    title: 'High-Converting Web UX',
+    caption: 'Speed, clarity, and mobile responsiveness — the foundation of every digital brand.',
+    category: 'Web Design',
+    image:
+      'https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80',
+    alt: 'Modern responsive website interface design on laptop screen',
+    likes: 'Web Craft',
+    postUrl: 'https://www.instagram.com/appeereo/?hl=en',
+  },
+  {
+    id: 'ig-3',
+    title: 'Social Creative Sprints',
+    caption: 'Scroll-stopping Reels, carousels, and campaign visuals engineered for audience recall.',
+    category: 'Social Media',
+    image:
+      'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=80',
+    alt: 'Creative studio video editing and social media Reels production',
+    likes: 'Social Studio',
+    postUrl: 'https://www.instagram.com/appeereo/?hl=en',
+  },
+  {
+    id: 'ig-4',
+    title: 'SEO & Search Strategy',
+    caption: 'Turning high-intent search queries into consistent, compounding organic traffic.',
+    category: 'SEO Growth',
+    image:
+      'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
+    alt: 'Digital marketing analytics dashboard showing organic search growth',
+    likes: 'Search Insights',
+    postUrl: 'https://www.instagram.com/appeereo/?hl=en',
+  },
+  {
+    id: 'ig-5',
+    title: 'Inside the Creative Lab',
+    caption: 'Where creative minds meet digital innovation — strategy sessions at Appeereo.',
+    category: 'Agency Culture',
+    image:
+      'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
+    alt: 'Appeereo Marketing creative agency team collaborating on campaign strategy',
+    likes: 'Behind the Scenes',
+    postUrl: 'https://www.instagram.com/appeereo/?hl=en',
+  },
+  {
+    id: 'ig-6',
+    title: 'Performance Ad Creatives',
+    caption: 'Pairing bold design hooks with measurable paid media testing for sharper ROI.',
+    category: 'Paid Ads',
+    image:
+      'https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=80',
+    alt: 'Performance marketing team reviewing digital advertising results',
+    likes: 'Ad Strategy',
+    postUrl: 'https://www.instagram.com/appeereo/?hl=en',
+  },
+];
+
+

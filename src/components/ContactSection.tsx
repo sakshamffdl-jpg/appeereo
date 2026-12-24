@@ -8,6 +8,7 @@ import {
   CheckCircle2,
   AlertCircle,
   Send,
+  Instagram,
 } from 'lucide-react';
 import { LeadData } from '../types.ts';
 import { WHATSAPP_NUMBER, submitEnquiry } from '../services/leadService.ts';
@@ -183,12 +184,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
   };
 
   const serviceOptions = [
-    'SEO',
-    'Social Media Marketing',
     'Website Development',
-    'Graphic Design & Branding',
-    'Digital Advertising',
-    'Content Marketing',
+    'SEO & Organic Growth',
+    'Social Media Marketing',
+    'Branding & Design',
+    'Graphic Design',
+    'Content Creation',
+    'Paid Advertising',
+    'Custom Growth Strategy',
     'Other',
   ];
 
@@ -280,11 +283,56 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                     </div>
                     <ArrowUpRight className="w-4 h-4 text-white/60 group-hover:text-white transition-colors shrink-0" />
                   </a>
+
+                  {/* Instagram Card */}
+                  {(() => {
+                    const instagram = SITE_CONFIG.socialLinks.find((s) => s.name === 'Instagram');
+                    if (!instagram) return null;
+                    return (
+                      <a
+                        href={instagram.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="p-3.5 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all flex items-center justify-between gap-2 group"
+                      >
+                        <div className="flex items-center gap-3 min-w-0">
+                          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#F58529] via-[#DD2A7B] to-[#8134AF] flex items-center justify-center text-white shrink-0 shadow-sm">
+                            <Instagram className="w-5 h-5" />
+                          </div>
+                          <div className="min-w-0">
+                            <div className="text-xs text-white/60 font-medium truncate">Official Instagram</div>
+                            <div className="text-sm font-semibold text-white truncate">{instagram.handle}</div>
+                          </div>
+                        </div>
+                        <ArrowUpRight className="w-4 h-4 text-white/60 group-hover:text-white transition-colors shrink-0" />
+                      </a>
+                    );
+                  })()}
                 </div>
               </div>
 
-              {/* Response Guarantee */}
-              <div className="pt-4 border-t border-white/10">
+              {/* Social Media Channels & Response Guarantee */}
+              <div className="pt-4 border-t border-white/10 space-y-4">
+                <div>
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-white/50 mb-2.5">
+                    Connect on Social Media
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {SITE_CONFIG.socialLinks.map((social) => (
+                      <a
+                        key={social.name}
+                        href={social.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-[#0870D5] border border-white/10 text-xs font-medium text-white/80 hover:text-white transition-colors"
+                      >
+                        <span>{social.name}</span>
+                        <ArrowUpRight className="w-3 h-3" />
+                      </a>
+                    ))}
+                  </div>
+                </div>
+
                 <div className="flex items-center gap-2.5 text-xs text-white/80">
                   <Clock className="w-4 h-4 text-[#82C1FF] shrink-0" />
                   <span>Guaranteed response within 2 hours during business hours.</span>
@@ -576,7 +624,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                       </span>
                     ) : (
                       <>
-                        <span>Submit Project Enquiry</span>
+                        <span>Let's Work Together</span>
                         <ArrowUpRight className="w-4 h-4" />
                       </>
                     )}
