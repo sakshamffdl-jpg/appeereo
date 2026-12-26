@@ -7,29 +7,29 @@ export const FaqSection: React.FC = () => {
 
   const faqs: FaqItem[] = [
     {
-      question: 'How quickly can Appeereo kick off a new marketing or web project?',
+      question: 'How soon can you start new marketing and/or website work?',
       answer:
-        'Following our initial discovery conversation and strategy alignment, most sprint campaigns and audits kick off within 3 to 5 business days. Full custom website builds typically begin within one week of scope confirmation.',
+        'After initial discussions and strategy definition most marketing and audit work can commence within 3-5 working days. Custom websites generally commence within one week of confirming project scope.',
     },
     {
-      question: 'How do you track and report campaign performance?',
+      question: 'How do you monitor and report on advertising performance?',
       answer:
-        'Transparency is a core pillar at Appeereo. You get direct access to real-time performance dashboards tracking keyword rankings, organic traffic, ROAS, and conversion volumes, accompanied by weekly summaries and monthly strategy reviews.',
+        'We provide online portals where you can view key performance indicators relating to search engine rankings, website visitors and ad returns on advertising expenditure, together with conversions. We also provide regular reports (weekly) and periodic strategy reviews to update you.',
     },
     {
-      question: 'What makes Appeereo different from traditional marketing agencies?',
+      question: 'What distinguishes you from other marketing agencies?',
       answer:
-        'We eliminate bureaucratic account manager runarounds. You work directly with senior growth practitioners, technical developers, and creative directors who execute rapidly, test continuously, and focus strictly on revenue metrics over vanity numbers.',
+        'Unlike other agencies, at Appeereo you work with experienced experts across marketing, technology and creative disciplines. We concentrate on delivering well considered strategies, efficiently implementing them and continuously testing to realise positive business outcomes – avoiding reliance on non-business relevant ‘flashy’ indicators.',
     },
     {
-      question: 'How does your lead capture and WhatsApp integration work?',
+      question: 'How do you collect leads and use WhatsApp?',
       answer:
-        'When you submit an enquiry through our portal, your details are instantly recorded in our secure Google Sheets database, a local copy is preserved, and a direct WhatsApp conversation is initiated with our leadership team for immediate response.',
+        'We log details of customer enquiries in a Google spreadsheet to help to effectively manage leads. Further, a WhatsApp chat can be opened to allow your team to contact prospective clients.',
     },
     {
-      question: 'Do you offer custom cross-channel packages or standalone services?',
+      question: 'Do you provide bundled and/or single service options?',
       answer:
-        'Both! Many clients begin with a specific pain point—such as an SEO revamp, Paid Ads scale-up, or high-performance website overhaul—before expanding into full-funnel growth management as their returns compound.',
+        'Yes – you can select specific services such as SEO enhancement, advertising, social media and website work. Alternatively, you can combine selected services to form an integrated digital business development solution which is personalised to meet your business’ particular needs.',
     },
   ];
 
@@ -40,13 +40,14 @@ export const FaqSection: React.FC = () => {
         <div className="text-center max-w-xl mx-auto mb-9 sm:mb-14">
           <div className="inline-flex items-center gap-2 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-3">
             <HelpCircle className="w-4 h-4" />
-            Frequently Asked Questions
+            FREQUENTLY ASKED QUESTIONS
           </div>
           <h2 className="text-3xl sm:text-5xl font-bold font-['Space_Grotesk'] text-[#10151D] tracking-tight">
             Everything you need <span className="text-[#0870D5]">to know.</span>
           </h2>
           <p className="text-[#687383] text-sm sm:text-base mt-3">
-            Clear answers on how we collaborate, measure success, and drive growth.
+            Information on how we work and how we help to further develop your business using
+            effective digital services.
           </p>
         </div>
 

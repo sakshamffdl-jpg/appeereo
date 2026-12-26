@@ -29,6 +29,18 @@ export interface ServiceItem {
   galleryImages: string[];
   iconName: string;
   ctaText: string;
+  subServices?: {
+    title: string;
+    description: string;
+  }[];
+  processTitle?: string;
+  processDescription?: string;
+  whyTitle?: string;
+  whySubtitle?: string;
+  ctaBanner?: {
+    title: string;
+    description: string;
+  };
   pricingTiers: {
     name: string;
     price: string;

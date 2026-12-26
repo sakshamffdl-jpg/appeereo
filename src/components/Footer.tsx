@@ -30,8 +30,9 @@ export const Footer: React.FC = () => {
             </Link>
 
             <p className="text-white/65 text-xs sm:text-sm leading-relaxed max-w-sm">
-              We help ambitious brands grow through smarter SEO, high-impact social content,
-              bespoke branding, high-speed website development, and targeted advertising.
+              Appeereo is a creative digital marketing agency which helps aspirational brands to
+              grow using expert SEO, innovative social media, brand development, web design,
+              content and advertising services.
             </p>
 
             <div className="pt-2 flex flex-col gap-2 text-white/80">
@@ -90,6 +91,16 @@ export const Footer: React.FC = () => {
                   Contact & Free Audit
                 </Link>
               </li>
+              <li>
+                <Link to="/privacy-policy" className="hover:text-white transition-colors">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link to="/terms-and-conditions" className="hover:text-white transition-colors">
+                  Terms &amp; Conditions
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -119,7 +130,7 @@ export const Footer: React.FC = () => {
               Growth Audit
             </div>
             <p className="text-xs text-white/60 leading-relaxed">
-              Ready to make your brand impossible to ignore? Get your free 30-min strategy review.
+              Ready to make your brand unmissable? Request your free 30 minute strategy analysis.
             </p>
             <Link
               to="/contact"
@@ -149,6 +160,12 @@ export const Footer: React.FC = () => {
             </Link>
             <Link to="/contact" className="hover:text-white transition-colors">
               Contact
+            </Link>
+            <Link to="/privacy-policy" className="hover:text-white transition-colors">
+              Privacy Policy
+            </Link>
+            <Link to="/terms-and-conditions" className="hover:text-white transition-colors">
+              Terms &amp; Conditions
             </Link>
           </div>
         </div>

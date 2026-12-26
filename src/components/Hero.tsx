@@ -40,18 +40,18 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquiry, onSelectCategory }) =
             <div className="lg:col-span-6 xl:col-span-7 space-y-4 sm:space-y-6 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 sm:gap-2.5 text-[#82C1FF] text-[11px] sm:text-xs font-bold tracking-[2px] uppercase">
                 <span className="w-5 sm:w-6 h-[2px] bg-current inline-block" />
-                Creative minds. Measurable growth.
+                Creative Minds. Measurable Growth.
               </div>
 
               <h1 className="text-[32px] sm:text-5xl lg:text-[54px] xl:text-7xl font-bold font-['Space_Grotesk'] leading-[1.08] sm:leading-[1.02] tracking-tight text-white text-balance">
-                Make your brand <br className="hidden sm:inline" />
-                <span className="text-[#6AB4FF]">impossible</span> <br className="hidden sm:inline" />
-                to ignore.
+                Digital marketing <br className="hidden sm:inline" />
+                <span className="text-[#6AB4FF]">done right.</span>
               </h1>
 
               <p className="text-white/80 text-sm sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal">
-                We turn big ideas into bold digital experiences. From smarter SEO to scroll-stopping
-                social content, Appeereo helps your brand get seen, remembered, and chosen.
+                Make your brand impossible to ignore with our strategic digital marketing
+                services. Create compelling content, impactful branding, and performance-driven
+                advertising with Appeereo.
               </p>
 
               <div className="flex flex-row items-center gap-2 sm:gap-3 pt-2 justify-center lg:justify-start">
@@ -75,7 +75,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquiry, onSelectCategory }) =
               </div>
 
               <p className="text-white/60 text-xs sm:text-sm pt-1 sm:pt-3">
-                Strategy-led. Creativity-powered. Built around your goals.
+                Strategy led. Creatively driven. For you.
               </p>
             </div>
 

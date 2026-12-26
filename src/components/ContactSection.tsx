@@ -184,20 +184,20 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
 
   const serviceOptions = [
     'SEO',
-    'Social Media Marketing',
-    'Website Development',
-    'Graphic Design & Branding',
-    'Digital Advertising',
-    'Content Marketing',
+    'Social Media',
+    'Website',
+    'Design & Brand',
+    'Advertising (PPC)',
+    'Content',
     'Other',
   ];
 
   const budgetOptions = [
-    'Flexible / Seeking Consultation',
-    '₹30,000 - ₹60,000 / mo',
-    '₹60,000 - ₹1,20,000 / mo',
-    '₹1,20,000+ / mo (Enterprise Scale)',
-    'One-time Fixed Project',
+    'Flexible / To discuss',
+    'Between ₹30,000 – ₹60,000 per month',
+    'Between ₹60,000 – ₹1,20,000 per month',
+    'Above ₹1,20,000 per month (for large businesses)',
+    'One-off Project',
   ];
 
   return (
@@ -211,17 +211,19 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
               <div className="space-y-4">
                 <div className="inline-flex items-center gap-2.5 text-[#82C1FF] text-xs font-bold tracking-[2px] uppercase">
                   <span className="w-6 h-[2px] bg-current inline-block" />
-                  Your next move starts here
+                  YOUR NEXT STEP
                 </div>
 
                 <h2 className="text-3xl sm:text-5xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight">
-                  Got a big idea? <br />
-                  Let's <span className="text-[#82C1FF]">make it happen.</span>
+                  Have a great idea? <br />
+                  Let’s <span className="text-[#82C1FF]">turn it into reality.</span>
                 </h2>
 
                 <p className="text-white/70 text-sm sm:text-base leading-relaxed">
-                  Tell us a little about your business and what you'd like to achieve. We'll take
-                  it from there with tailored strategy and clear next steps.
+                  If you are seeking a trusted partner to help further develop your business, please
+                  provide some details regarding your brand and business objectives. We will then
+                  take care of the rest and provide suitable strategies and solutions to help you
+                  progress.
                 </p>
 
                 {/* Direct Channel Cards */}
@@ -287,7 +289,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
               <div className="pt-4 border-t border-white/10">
                 <div className="flex items-center gap-2.5 text-xs text-white/80">
                   <Clock className="w-4 h-4 text-[#82C1FF] shrink-0" />
-                  <span>Guaranteed response within 2 hours during business hours.</span>
+                  <span>Within 2 hours (business days only) we will respond to your enquiry.</span>
                 </div>
               </div>
             </div>
@@ -296,10 +298,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
             <div className="lg:col-span-7 bg-[#1C222C] p-4 sm:p-8 rounded-2xl border border-white/10">
               <div className="mb-6">
                 <h3 className="text-xl sm:text-2xl font-bold font-['Space_Grotesk'] text-white">
-                  Send us a message
+                  Message Us
                 </h3>
                 <p className="text-xs sm:text-sm text-white/60 mt-1">
-                  We'll review your goals and get back with actionable strategy.
+                  We will analyse your requirements and provide you with a suitable strategy.
                 </p>
               </div>
 
@@ -473,7 +475,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                   {/* Service Needed dropdown */}
                   <div>
                     <label className="block text-xs font-semibold text-white/80 mb-1.5">
-                      Service Needed *
+                      Service(s) Required *
                     </label>
                     <select
                       name="service"
@@ -507,7 +509,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                   {/* Estimated Budget (optional) */}
                   <div>
                     <label className="block text-xs font-semibold text-white/80 mb-1.5 flex items-center justify-between">
-                      <span>Estimated Budget</span>
+                      <span>Approximate Budget</span>
                       <span className="text-[10px] text-white/40 font-normal">Optional</span>
                     </label>
                     <select
@@ -544,7 +546,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ preselectedServi
                     onChange={handleChange}
                     onBlur={() => handleBlur('message')}
                     rows={4}
-                    placeholder="Tell us about your brand goals, target audience, or requirements..."
+                    placeholder="Please provide details regarding your brand, customers and/or requirements."
                     required
                     className={`w-full px-4 py-3 rounded-xl bg-white/5 border text-white placeholder-white/40 text-base sm:text-sm focus:outline-none transition-all resize-y ${
                       touched.message && errors.message

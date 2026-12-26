@@ -65,16 +65,18 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
           <div>
             <div className="inline-flex items-center gap-2.5 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-3">
               <span className="w-6 h-[2px] bg-current inline-block" />
-              What we do
+              WHAT WE DO
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold font-['Space_Grotesk'] text-[#10151D] leading-[1.08] tracking-tight max-w-2xl">
-              Good ideas deserve <span className="text-[#0870D5]">great execution.</span>
+              Good ideas require <span className="text-[#0870D5]">excellent delivery.</span>
             </h2>
           </div>
-          <div className="space-y-3 max-w-sm">
+          <div className="space-y-3 max-w-md">
             <p className="text-[#687383] text-sm sm:text-base leading-relaxed">
-              Everything your brand needs to build attention, earn trust, and turn digital activity
-              into real momentum.
+              As a multi-disciplined digital marketing agency we support businesses to establish,
+              promote and develop their brands and successfully grow their business. By blending
+              strategy, creativity and technology with data analysis, we provide effective business
+              solutions.
             </p>
             <Link
               to="/services"
@@ -100,7 +102,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                 : 'bg-white text-[#687383] hover:text-[#10151D] border border-gray-200 hover:border-gray-300'
             }`}
           >
-            All Disciplines ({ALL_SERVICES.length})
+            All Services ({ALL_SERVICES.length})
           </button>
           <button
             type="button"
@@ -195,14 +197,19 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                   </p>
 
                   {/* Service Deliverables List */}
-                  <ul className="space-y-2 pt-2 border-t border-gray-100 mb-6">
-                    {service.features.slice(0, 3).map((feature, idx) => (
-                      <li key={idx} className="flex items-center gap-2 text-xs text-[#262C36] font-medium">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#0870D5] shrink-0" />
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
+                  <div className="pt-2 border-t border-gray-100 mb-6">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#687383] mb-2">
+                      Services include:
+                    </div>
+                    <ul className="space-y-2">
+                      {service.features.slice(0, 3).map((feature, idx) => (
+                        <li key={idx} className="flex items-center gap-2 text-xs text-[#262C36] font-medium">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-[#0870D5] shrink-0" />
+                          <span>{feature}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
               </div>
 

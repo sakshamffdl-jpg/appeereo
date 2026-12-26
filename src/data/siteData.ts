@@ -7,20 +7,68 @@ export const ALL_SERVICES: ServiceItem[] = [
     number: '01 / DISCOVER',
     category: 'search',
     categoryLabel: 'Search & Performance',
-    title: 'SEO & Search Growth',
-    tagline: 'Dominate organic search results and turn search intent into recurring revenue.',
+    title: 'Search Engine Optimisation',
+    tagline: 'Improve your website',
     description:
-      'Get found by the people already looking for what you do, with useful content, technical health, and smarter search engine optimisation.',
+      'Enhance your search engine presence and ensure your business reaches the correct people by utilising our expert SEO service. Using specialist techniques, keyword analysis and high-quality content along with smart search engine optimisation we assist businesses to both attract and increase relevant visitors to their sites and boost search engine positions to drive business growth.',
     longDescription:
-      'Our SEO methodology moves beyond superficial keyword stuffing. We engineer search authority from the foundation: solving deep technical crawlability bottlenecks, building topic authority clusters, earning high-trust industry backlinks, and optimizing for high-converting buyer intent.',
+      'Appeereo Marketing offers expert search engine optimisation (SEO) services to help boost your website’s search engine rankings and successfully attract potential customers to your business. Our SEO services utilise both on and off-site techniques and include keyword research and content to enhance your online profile.\n\nWhether you are starting up, operating a small business or are a larger organisation – we assist you to effectively promote your business and further develop your online profile.',
     features: [
-      'Comprehensive Core Web Vitals & Technical Architecture Audit',
-      'High-Intent Keyword Clustering & Semantic Topic Mapping',
-      'Editorial Content Production with Rank-Predictive Optimization',
-      'White-Hat Digital PR, Link Earning & Authority Building',
-      'Google Search Console, GA4 & Rank Tracking Dashboard',
-      'Local Map Pack & Multi-Location SEO Optimization',
+      'Keyword and search analysis',
+      'Technical and website optimisation',
+      'On and off-site SEO',
+      'Local SEO',
+      'Website content',
+      'Performance analysis',
+      'Long-term organic development',
     ],
+    subServices: [
+      {
+        title: 'Technical SEO',
+        description:
+          'We analyse and enhance your website to ensure that search engines can easily recognise and access your site. Our technical SEO services also optimise sites for mobile devices and optimise loading speeds.',
+      },
+      {
+        title: 'Keyword research',
+        description:
+          'We analyse which key terms relate to your business and products and identify high-intent keywords which can effectively attract suitable customers to your website. Our keyword research provides valuable insights relating to searchers’ intentions and appropriate keywords.',
+      },
+      {
+        title: 'On-site SEO',
+        description:
+          'To enhance web pages we optimise titles, headers and links and optimise images – also incorporating suitable keywords. This helps to increase the relevance of web pages and enhance customer experience.',
+      },
+      {
+        title: 'Off-site SEO & links',
+        description:
+          'To enhance your website’s reputation we identify and implement effective ways to obtain ‘backlinks’ and undertake further online initiatives to promote your business. Our off-site SEO services assist to further enhance your website’s search engine profile.',
+      },
+      {
+        title: 'Local SEO',
+        description:
+          'We assist businesses to boost their local search engine profiles by identifying suitable localised keywords and optimising Google Business information. We also ensure that business details are correctly presented across multiple online locations and produce localised information to further enhance local search profiles.',
+      },
+      {
+        title: 'SEO content',
+        description:
+          'We produce and optimise content for websites to address customers’ queries and support your business’ organic development programme.',
+      },
+      {
+        title: 'SEO analysis',
+        description:
+          'We analyse your website to assess how well it is optimised and identify areas for further enhancement. We also track key information to help further improve your site.',
+      },
+    ],
+    processTitle: 'Our Process',
+    processDescription:
+      'Initially, we analyse your website and perform keyword research to formulate an effective SEO programme comprising technical, content and authority enhancement components. Throughout, we analyse and adjust our programme to best meet your business’ needs.',
+    whyTitle: 'Why Appeereo?',
+    whySubtitle: 'Our SEO services include:',
+    ctaBanner: {
+      title: 'Boost your Google presence',
+      description:
+        'Enhance your website to effectively attract suitable customers and further develop your business using our SEO services from Appeereo Marketing.',
+    },
     deliverables: [
       'Full Technical Diagnostic Document (100+ checkpoints)',
       'Quarterly Content Roadmap with Exact Search Intent Prompts',
@@ -28,7 +76,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       'Monthly Real-Time Organic Growth Reporting & Video Walkthrough',
     ],
     metrics: '+310%',
-    metricsLabel: 'Avg. Organic Pipeline Growth',
+    metricsLabel: 'average organic ‘pipeline’ growth',
     image:
       'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
@@ -81,19 +129,29 @@ export const ALL_SERVICES: ServiceItem[] = [
     ],
     faq: [
       {
-        question: 'How long before we see measurable organic growth?',
+        question: 'What is SEO?',
         answer:
-          'While technical fixes often show indexation improvements within 2 to 4 weeks, significant organic keyword jumps and qualified pipeline growth typically materialize within 3 to 6 months as search engines recognize compound domain authority.',
+          'Search Engine Optimisation (SEO) is used to enhance a website’s position within search engine results. This is achieved by optimising websites using a variety of methods including technical enhancements, content and keywords together with enhancing a website’s authority.',
       },
       {
-        question: 'Do you guarantee #1 rankings on Google?',
+        question: 'How long will it take to see results from SEO?',
         answer:
-          'Any agency that guarantees specific #1 rankings is violating Google guidelines. What Appeereo guarantees is best-in-class technical rigor, predictive search volume modeling, and white-hat execution that consistently outperforms competitors.',
+          'As mentioned above, SEO is a long-term exercise. Timescales for seeing positive results will depend on many factors including your website, level of competition and sector along with the specific SEO programme undertaken.',
       },
       {
-        question: 'Do you write the content, or do we have to provide it?',
+        question: 'Do you offer local SEO?',
         answer:
-          'Our in-house editorial team researches, outlines, and crafts publication-ready articles reviewed by subject matter experts. You simply review and approve before publishing.',
+          'Yes. We offer local SEO services to help businesses boost their local search engine profiles and effectively engage customers in specific geographical areas.',
+      },
+      {
+        question: 'Can SEO help to produce new business?',
+        answer:
+          'Yes. Effectively planned SEO programmes can help to attract customers who are actively searching for particular goods and/or services – providing great scope to generate new business enquiries and sales.',
+      },
+      {
+        question: 'Do you undertake SEO analyses?',
+        answer:
+          'Yes. We analyse a range of aspects relating to your website including technical SEO, web pages and content as well as keywords to help identify areas for further enhancement.',
       },
     ],
   },
@@ -104,19 +162,68 @@ export const ALL_SERVICES: ServiceItem[] = [
     category: 'creative',
     categoryLabel: 'Creative & Social',
     title: 'Social Media Marketing',
-    tagline: 'Stop the scroll, spark authentic conversations, and build cult brand loyalty.',
+    tagline: 'Develop your brand',
     description:
-      'Build a recognisable voice and loyal community with thumb-stopping creative that earns organic attention and conversation in the feed.',
+      'Establish a distinctive brand and engage a dedicated following using innovative social media marketing. We produce highly engaging content specifically for key social media platforms which attracts attention and facilitates interaction – supporting businesses to effectively engage with their customers.',
     longDescription:
-      'Social media is no longer about broadcast scheduling; it is about cultural relevance and emotional resonance. We develop end-to-end creative campaigns, short-form reels/TikTok videos, provocative hooks, and community nurture systems that transform passive scrollers into passionate brand advocates.',
+      'Social media allows businesses to engage with customers and establish strong customer relationships. Appeereo Marketing provides expert social media marketing services to help to enhance brand recognition and engage customers effectively – whilst maintaining a cohesive online presence.\n\nWe support businesses to effectively communicate via a variety of social media channels including Instagram and Facebook.',
     features: [
-      'Original Short-Form Video Direction & High-Frequency Editing',
-      'Platform-Native Creative Production (Instagram, LinkedIn, X, YouTube Shorts)',
-      'Community Management, Direct Message Engagement & Sentiment Tracking',
-      'Influencer Collaboration & Co-Created Brand Integrations',
-      'Brand Voice Guidelines & Trend Jacking Playbooks',
-      'Monthly Creative Sprints & Performance Attribution',
+      'Social media programmes',
+      'Instagram and Facebook',
+      'Social media management',
+      'Social media posts and video (reels)',
+      'Social media content organisation',
+      'Customer engagement',
+      'Social media analysis',
+      'Brand related content',
     ],
+    subServices: [
+      {
+        title: 'Social media strategy',
+        description:
+          'Based on your business, customers and marketing aims we devise appropriate social media programmes and identify suitable social media channels to support your marketing efforts.',
+      },
+      {
+        title: 'Instagram',
+        description:
+          'We support businesses to establish and develop their presence on Instagram. Using creative content and optimised profiles we devise strategies to effectively raise brand awareness and engage customers.',
+      },
+      {
+        title: 'Facebook',
+        description:
+          'We assist businesses to effectively establish and develop their presence on Facebook using brand-related content and targeted posts to promote products, services and offers.',
+      },
+      {
+        title: 'Social media management',
+        description:
+          'We manage your social media presence to effectively post and update information, engage with customers and analyse social media performance.',
+      },
+      {
+        title: 'Content',
+        description:
+          'We produce a variety of engaging social media content such as graphics, adverts, video (reels) and brand related material to effectively convey your business’ message.',
+      },
+      {
+        title: 'Calendar & Planning',
+        description:
+          'We devise monthly social media ‘content calendars’ to help to effectively organise posts and co-ordinate them with specific marketing initiatives, offers and business activity.',
+      },
+      {
+        title: 'Analysis',
+        description:
+          'We analyse key information relating to social media posts including reach, engagement and number of views – to assess how effectively posts are performing and to identify areas for further improvement.',
+      },
+    ],
+    processTitle: 'Our Process',
+    processDescription:
+      'After analysing your business, customers, competitors and marketing aims we devise suitable social media programmes and produce appropriate social media content. We then organise posts and analyse performance to continually enhance your social media presence.',
+    whyTitle: 'Why Appeereo?',
+    whySubtitle: 'Our services include:',
+    ctaBanner: {
+      title: 'Engage customers',
+      description:
+        'Effectively engage customers and enhance your business’ online profile using our expert social media marketing services at Appeereo Marketing.',
+    },
     deliverables: [
       'Monthly Content Calendar with Video Scripts & Storyboards',
       'Full Asset Pack (Reels, Carousels, Static Graphics, Stories)',
@@ -124,7 +231,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       'Quarterly Creative Retrospective & Viral Hook Library',
     ],
     metrics: '3.4x',
-    metricsLabel: 'Community Engagement Lift',
+    metricsLabel: 'boost in social media engagement',
     image:
       'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
@@ -177,19 +284,29 @@ export const ALL_SERVICES: ServiceItem[] = [
     ],
     faq: [
       {
-        question: 'Which social platforms do you specialize in?',
+        question: 'What is social media marketing?',
         answer:
-          'We produce bespoke creative tailored for Instagram, LinkedIn, YouTube Shorts, X (Twitter), and TikTok, adapting tone and format to each platform’s unique algorithm.',
+          'Social media marketing is used to promote a business, and to communicate with and engage customers using social media channels such as Instagram and Facebook.',
       },
       {
-        question: 'Can you shoot videos in our location or office?',
+        question: 'Which social media channels do you support?',
         answer:
-          'Yes. We coordinate on-site shooting days, or you can send us raw footage and product samples for our studio to shoot, edit, and color-grade.',
+          'We identify and support the most appropriate social media channels for your business and customers – including both Instagram and Facebook.',
       },
       {
-        question: 'How do you measure social media ROI?',
+        question: 'Do you produce social media posts and video (reels)?',
         answer:
-          'We measure quantitative metrics like qualified referral traffic, link clicks, direct message leads, and engagement rate, as well as qualitative brand sentiment.',
+          'Yes. We produce social media graphics, posts and video (reels) that support your brand.',
+      },
+      {
+        question: 'How frequently should businesses post on social media?',
+        answer:
+          'This will vary depending on your customers, chosen social media channels and marketing programme – however maintaining a regular posting programme and ensuring high-quality posts is important.',
+      },
+      {
+        question: 'Can social media marketing help to develop my business?',
+        answer:
+          'Yes. Effectively utilising social media can help to enhance brand awareness and engage customers – and provide great potential to engage new customers and develop new business.',
       },
     ],
   },
@@ -199,20 +316,68 @@ export const ALL_SERVICES: ServiceItem[] = [
     number: '03 / DEFINE',
     category: 'creative',
     categoryLabel: 'Creative & Social',
-    title: 'Branding & Design',
-    tagline: 'Distinctive visual identities and positioning that make your brand unmistakable.',
+    title: 'Branding',
+    tagline: 'Developing a recognisable brand',
     description:
-      'Create an unmistakable identity with clear messaging, cohesive visual systems, and a memorable point of view that stands the test of time.',
+      'Develop a unique brand with well-defined messaging and a distinctive perspective to help your business to stand out and effectively convey its position. Our branding and design services provide businesses with these vital tools to successfully establish and maintain a strong online presence.',
     longDescription:
-      'A great brand is not just a logo; it is the gut feeling a person gets when they encounter your business. We engineer comprehensive brand worlds: from foundational market positioning and voice guidelines to logo suites, custom typography pairings, packaging, and digital design systems.',
+      'A brand encompasses many aspects relating to a business – both its ‘look’ and ‘feel’. Appeereo Marketing offer a range of branding and design services to help businesses to effectively develop and promote their brand – both online and off.\n\nBrand strategy, logos, brand and style guides — we assist businesses to effectively develop their brands and convey key messages.',
     features: [
-      'Brand Discovery & Strategic Market Differentiation Analysis',
-      'Primary & Secondary Logo Architecture with Scalable Vector Assets',
-      'Color Palette Engineering with Accessibility Contrast Verification',
-      'Typography Hierarchy & Curated Font Licensing Consultation',
-      'Brand Identity Guidelines Bible (50+ page style system)',
-      'Digital & Physical Collateral (Business cards, decks, packaging, merchandise)',
+      'Brand strategy',
+      'Logos',
+      'Brand colours and fonts',
+      'Style guides',
+      'Brand positioning',
+      'Marketing',
+      'Brand re-design and re-branding',
     ],
+    subServices: [
+      {
+        title: 'Brand Strategy',
+        description:
+          'We help to define a business’ brand – including its positioning, key attributes and ideal customer base – to underpin effective marketing practice and enhance brand recognition.',
+      },
+      {
+        title: 'Logo',
+        description:
+          'We produce eye-catching and professional logos which encapsulate a business’ brand and reflect its key attributes.',
+      },
+      {
+        title: 'Brand design',
+        description:
+          'We design brand ‘style’ incorporating appropriate colours, fonts and graphics to produce a recognised brand ‘look’.',
+      },
+      {
+        title: 'Brand style guide',
+        description:
+          'We produce brand style guides detailing how a business’ brand (logo, colours and fonts) should be utilised.',
+      },
+      {
+        title: 'Brand Positioning',
+        description:
+          'We advise on how best to present a business within its sector and how to effectively convey its offering to the appropriate customers.',
+      },
+      {
+        title: 'Marketing',
+        description:
+          'We design a variety of business related marketing items – including presentations, brochures, cards and stationery as well as marketing graphics.',
+      },
+      {
+        title: 'Rebrand / Brand Refresh',
+        description:
+          'We assist businesses to re-design and re-position their brand to reflect new business aims, customer requirements and/or market positioning.',
+      },
+    ],
+    processTitle: 'How we work',
+    processDescription:
+      'Firstly, we analyse a business’ area of operation, customers and aspirations. Then we formulate ideas and design appropriate brand components to support a coherent and effective brand which can be used across a business’ web site and marketing.',
+    whyTitle: 'Why choose us',
+    whySubtitle: 'We offer:',
+    ctaBanner: {
+      title: 'Develop a recognisable brand',
+      description:
+        'Use our services to create a distinctive brand and convey valuable information to help customers recognise and engage with your business.',
+    },
     deliverables: [
       'Comprehensive Brand Guideline Book (PDF & Figma)',
       'Full Vector Asset Suite (SVG, AI, EPS, PNG, WebP)',
@@ -220,7 +385,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       'Social Media Style Kit & Header Templates',
     ],
     metrics: '100%',
-    metricsLabel: 'Custom Bespoke Identity',
+    metricsLabel: 'bespoke brand',
     image:
       'https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
@@ -273,19 +438,29 @@ export const ALL_SERVICES: ServiceItem[] = [
     ],
     faq: [
       {
-        question: 'What is the typical turnaround time for a complete brand identity?',
+        question: 'What is brand identity?',
         answer:
-          'Our Brand Identity Sprint takes approximately 2 to 3 weeks. A Complete Brand System takes 4 to 6 weeks, which includes strategic discovery workshops, multiple moodboard directions, and revisions.',
+          'Brand identity comprises all the visual and verbal components used to represent a business including its logo, colour scheme, fonts and brand ‘voice’.',
       },
       {
-        question: 'How many design concepts do we get to choose from?',
+        question: 'Why is brand important?',
         answer:
-          'We present 3 distinct, fully fleshed-out conceptual directions showcasing the logo in real-world mockups (billboards, packaging, mobile apps) so you can evaluate the complete brand world.',
+          'Businesses use brand to help customers recognise them, convey their ‘personality’ and add credibility to their business. Brands also allow businesses to provide customers with a consistent experience.',
       },
       {
-        question: 'Do we own full copyright and intellectual property?',
+        question: 'Do you produce logos?',
         answer:
-          '100%. Upon final sign-off and payment, all vector source files, intellectual property rights, and design assets are transferred completely to your business.',
+          'Yes. We produce professional logos to represent a business and reflect its brand.',
+      },
+      {
+        question: 'What are brand style guides?',
+        answer:
+          'Brand style guides provide guidance on how to utilise a brand’s logo, colours and fonts.',
+      },
+      {
+        question: 'Can you re-design a brand?',
+        answer:
+          'Yes. We offer brand re-design and re-branding services to assist businesses to re-develop their brands.',
       },
     ],
   },
@@ -295,20 +470,69 @@ export const ALL_SERVICES: ServiceItem[] = [
     number: '04 / CONVERT',
     category: 'search',
     categoryLabel: 'Search & Performance',
-    title: 'Paid Advertising (PPC)',
-    tagline: 'Precision audience targeting and relentless conversion optimization that scales revenue.',
+    title: 'Paid Advertising',
+    tagline: 'Attract suitable customers',
     description:
-      'Put your highest-value offers in front of high-intent buyers with scientific audience targeting, creative testing, and ruthless ROAS management.',
+      'Showcasing your most valuable products and services to suitable, high-intent customers – we utilise market and customer analysis, creative and advertising optimisation together with performance analysis to help businesses effectively reach potential customers and optimise their advertising expenditure.',
     longDescription:
-      'Stop burning marketing budgets on vanity clicks. We run paid advertising with institutional rigor: structured Google Search/Shopping funnels, algorithmic Meta (Instagram/Facebook) multi-variant creative testing, high-ticket B2B LinkedIn campaigns, and attribution modeling that accounts for every dollar spent.',
+      'Whilst simply placing adverts may help to bring customers to your business, at Appeereo Marketing we provide expert paid advertising and performance marketing services to help businesses effectively reach suitable customers and promote their business to generate new business leads and sales opportunities.\n\nAmongst other services, we devise suitable advertising programmes to target relevant customers using Google Ads and Meta Ads and analyse customer responses to optimise advertising effectiveness and drive customers to take desired actions such as making enquiries and purchasing.',
     features: [
-      'High-Intent Google Search, Shopping & Performance Max Campaigns',
-      'Meta Ads (Instagram & Facebook) Dynamic Retargeting & Lookalike Modeling',
-      'B2B LinkedIn ABM (Account-Based Marketing) Lead Generation',
-      'Creative Ad Matrix Testing (Hooks, Formats, Video UGC, Statics)',
-      'Server-Side Tracking, Google Tag Manager & Conversion API Setup',
-      'Weekly ROAS & Customer Acquisition Cost (CAC) Management',
+      'Google Ads',
+      'Facebook and Instagram',
+      'Meta Ads',
+      'PPC',
+      'Keyword and customer analysis',
+      'Lead generation',
+      'Advertising',
+      'Conversion analysis',
     ],
+    subServices: [
+      {
+        title: 'Google Ads',
+        description:
+          'We devise and manage Google Ads to help businesses to effectively reach customers searching for relevant goods and services. Our services include analysing keywords, devising advertising, and optimising advertising programmes.',
+      },
+      {
+        title: 'Meta Ads',
+        description:
+          'We manage advertising programmes on both Facebook and Instagram (via Meta Ads) and devise targeted programmes to promote products, services and brand awareness.',
+      },
+      {
+        title: 'PPC',
+        description:
+          'Our pay-per-click advertising services involve analysing and devising advertising programmes together with setting advertising budgets. We then optimise advertising to effectively achieve your business’ aims.',
+      },
+      {
+        title: 'Social Media Advertising',
+        description:
+          'We devise effective advertising programmes to help businesses to effectively engage suitable customers using interesting advertising and targeted programmes.',
+      },
+      {
+        title: 'Lead generation',
+        description:
+          'We devise advertising programmes to attract suitable customers and prompt them to make business enquiries – using appropriate messages and specially designed landing pages together with suitable actions to encourage customers to respond.',
+      },
+      {
+        title: 'Remarketing',
+        description:
+          'We help businesses to re-engage customers who have previously engaged with their website, advertisements and/or online information by devising appropriate remarketing programmes.',
+      },
+      {
+        title: 'Conversion tracking',
+        description:
+          'We analyse advertising programmes using suitable tracking information to help to recognise areas where we can further enhance advertising effectiveness and drive customers to take desired actions such as making enquiries and purchasing.',
+      },
+    ],
+    processTitle: 'Our Process',
+    processDescription:
+      'Initially, we analyse your business, customers and market to formulate an appropriate advertising programme. We then analyse suitable keywords and customers, devise advertising and implement advertising programmes. Throughout we analyse advertising programmes to recognise areas for further enhancement and ensure that advertising works effectively to further achieve your business’ aims.',
+    whyTitle: 'Why Appeereo?',
+    whySubtitle: 'Our Paid Advertising Services include:',
+    ctaBanner: {
+      title: 'Bring customers to your business',
+      description:
+        'Use our expert paid advertising services to effectively reach suitable customers and promote your business to further support your business’ development.',
+    },
     deliverables: [
       'Custom Analytics & Attribution Dashboard (Looker Studio / Live Link)',
       'Bi-Weekly Creative Refresh Pack (Copy, Visuals, Video Cuts)',
@@ -316,7 +540,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       'Landing Page Conversion Rate Optimization (CRO) Feedback',
     ],
     metrics: '4.2x',
-    metricsLabel: 'Average Return on Ad Spend (ROAS)',
+    metricsLabel: 'average ad Return On Advertising Spend (ROAS)',
     image:
       'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
@@ -369,19 +593,34 @@ export const ALL_SERVICES: ServiceItem[] = [
     ],
     faq: [
       {
-        question: 'Does your fee include the ad spend budget paid to Google and Meta?',
+        question: 'What is paid advertising?',
         answer:
-          'No, the ad spend is paid directly by your business to the advertising platforms (Google, Meta, LinkedIn). Our fee covers campaign strategy, ad creation, targeting, daily optimization, and reporting.',
+          'Paid advertising is used to promote a business, product or service by placing ads on online services such as Google, Facebook and Instagram.',
       },
       {
-        question: 'What is the minimum recommended ad spend?',
+        question: 'What is PPC advertising?',
         answer:
-          'To generate sufficient data for algorithmic optimization, we typically recommend a minimum ad budget of ₹40,000 to ₹75,000 per month depending on your target industry.',
+          'Pay-per-click (PPC) advertising is where businesses pay for customers to click on their ads.',
       },
       {
-        question: 'Who writes and designs the advertisements?',
+        question: 'Do you manage Google Ads?',
         answer:
-          'Appeereo provides full in-house copywriting and graphic/video design for all ads, tailored specifically to hook your target audience.',
+          'Yes. We provide Google Ads services including programme development, keyword analysis, ad creation and programme optimisation.',
+      },
+      {
+        question: 'Do you run Facebook and Instagram advertising?',
+        answer:
+          'Yes. We provide Meta Ads services to help businesses to effectively promote products and services on both Facebook and Instagram.',
+      },
+      {
+        question: 'Can paid advertising help to generate new business?',
+        answer:
+          'Yes. Appropriately targeted paid advertising, combined with suitable advertising messages, landing pages and optimised advertising programmes can help to effectively reach suitable customers and generate new business enquiry and sales opportunities.',
+      },
+      {
+        question: 'How much should I spend on advertising?',
+        answer:
+          'This will depend on a number of factors including your business sector, customers, level of competition and resources – however we can help to determine appropriate expenditure levels to support your advertising programme in line with your business’ needs.',
       },
     ],
   },
@@ -392,19 +631,68 @@ export const ALL_SERVICES: ServiceItem[] = [
     category: 'web',
     categoryLabel: 'Development & Tech',
     title: 'Website Development',
-    tagline: 'Ultra-fast, beautifully responsive websites engineered for authority and conversions.',
+    tagline: 'Developing an effective website',
     description:
-      'Give your audience a fast, responsive, easy-to-use website that turns interest into action.',
+      'Provide your customers with a quick-to-load, easy to use website to further establish and enhance your business’ online presence and convert visitors into customers. Our website services centre around providing excellent user experience, mobile compatibility and effective communication.',
     longDescription:
-      'Your website is the center of your entire digital ecosystem. We build modern, high-converting websites using cutting-edge frameworks like React, Next.js, and Tailwind CSS. Every site we build is optimized for sub-second load times, mobile responsiveness, seamless CRM integrations, and intuitive navigation.',
+      'Apart from being an online ‘front door’ for your business, websites play a key role in supporting business development. Appeereo Marketing provides expert website development services to create contemporary, easy-to-use and search engine optimised websites.\n\nWe develop a wide range of websites including business, WordPress and e-commerce (Shopify) sites and specialised landing pages to effectively present your business and encourage customers to engage with you.',
     features: [
-      'Modern Jamstack & Serverless Architecture (Next.js, React, Tailwind CSS)',
-      'Custom High-Fidelity UI/UX Prototyping in Figma',
-      'Sub-Second Page Speeds & 95+ Google Lighthouse Scores',
-      'Integrated Lead Capture (Google Sheets, WhatsApp, CRM APIs)',
-      'Search Engine Optimization (Semantic HTML5, OpenGraph, JSON-LD)',
-      'Interactive Micro-Animations & Mobile-First Gesture Design',
+      'Contemporary and professional websites',
+      'Responsive websites',
+      'Both WordPress and Shopify websites',
+      'Search engine optimised websites',
+      'Easy-to-use websites',
+      'Business related landing pages',
+      'Customised websites',
+      'Website re-design and support',
     ],
+    subServices: [
+      {
+        title: 'Business websites',
+        description:
+          'We develop business websites to present your brand and services and facilitate customer engagement with your business.',
+      },
+      {
+        title: 'WordPress websites',
+        description:
+          'We develop bespoke WordPress websites to provide businesses with versatile and easy-to-manage websites tailored to their specific needs and brand.',
+      },
+      {
+        title: 'Shopify websites',
+        description:
+          'We develop e-commerce websites to display and sell products and provide customers with an effective online shopping facility.',
+      },
+      {
+        title: 'E-commerce websites',
+        description:
+          'We develop online sites to effectively present products and provide customers with easy-to-use shopping facilities.',
+      },
+      {
+        title: 'Landing pages',
+        description:
+          'We develop specialised landing pages to support a variety of business initiatives including product launches, generating new business and promoting services. Each landing page is developed around a key theme and appropriate action to encourage customers to engage.',
+      },
+      {
+        title: 'Responsive websites',
+        description:
+          'We develop websites to be compatible with computers, tablets and smart phones to ensure customers can effectively engage with your site regardless of the device they use.',
+      },
+      {
+        title: 'Website re-design and support',
+        description:
+          'We enhance existing websites by re-designing and re-organising them, as well as providing continuing website support to maintain a professional and well-functioning online presence for your business.',
+      },
+    ],
+    processTitle: 'Our Process',
+    processDescription:
+      'Understanding your business and customers, we then define a website development plan. Websites are then developed and optimised for different devices and finally tested prior to going live. Throughout, we work to ensure that websites are both attractive and effectively support your business.',
+    whyTitle: 'Why Appeereo?',
+    whySubtitle: 'Our Website Development Services provide:',
+    ctaBanner: {
+      title: 'Develop your business',
+      description:
+        'Establish a professional and easy-to-use website to effectively represent your business with the assistance of Appeereo Marketing.',
+    },
     deliverables: [
       'Complete Production Source Code & Deployment on Cloud Hosting',
       'Custom Figma Prototype with Full Component System',
@@ -412,7 +700,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       '1 Year of Security Updates & Technical Hosting Support',
     ],
     metrics: '< 1.2s',
-    metricsLabel: 'Sub-Second Average Load Time',
+    metricsLabel: 'average load time',
     image:
       'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
@@ -465,19 +753,29 @@ export const ALL_SERVICES: ServiceItem[] = [
     ],
     faq: [
       {
-        question: 'Will our website work seamlessly on mobile phones and tablets?',
+        question: 'Why do I need a business website?',
         answer:
-          'Absolutely. We adopt a strict mobile-first design protocol. Over 65% of your web traffic comes from smartphones, and we test across all major screen sizes and browsers.',
+          'A well-designed business website helps to present your business effectively, establish your business’ reputation and provide customers with convenient access to key business information.',
       },
       {
-        question: 'Do you provide web hosting and domain setup?',
+        question: 'Do you develop WordPress websites?',
         answer:
-          'Yes, we configure superfast cloud deployment (Cloud Run, Vercel, or AWS) with automated SSL security certificates and global CDN caching.',
+          'Yes. We provide WordPress website development services for businesses requiring a versatile and easy to use website.',
       },
       {
-        question: 'Can we easily update text and photos after launch?',
+        question: 'Do you develop Shopify websites?',
         answer:
-          'Yes! We build modular, structured interfaces and can integrate headless content systems so your team can make updates without needing to write code.',
+          'Yes. We develop Shopify websites to help businesses display and sell products.',
+      },
+      {
+        question: 'Will my website work on mobile phones?',
+        answer:
+          'Yes. We ensure websites are ‘responsive’ and will therefore work effectively on both computer and mobile phone devices.',
+      },
+      {
+        question: 'Do you re-design websites?',
+        answer:
+          'Yes. We can enhance existing websites by re-designing and re-organising them as well as optimising them to improve customer engagement.',
       },
     ],
   },
@@ -487,20 +785,69 @@ export const ALL_SERVICES: ServiceItem[] = [
     number: '06 / IMPROVE',
     category: 'web',
     categoryLabel: 'Development & Tech',
-    title: 'Content & Strategy',
-    tagline: 'Connect audience psychology with compounding editorial engines and strategic clarity.',
+    title: 'Content',
+    tagline: 'Effective content to engage customers',
     description:
-      'Connect your goals, your audience, and content that moves people forward.',
+      'Link your business objectives with your customers and effective content to drive progression. Our content services provide well-crafted, informative and search optimised content to effectively convey your brand and support your search engine presence – engaging your customers and driving business progress.',
     longDescription:
-      'Content without distribution is invisible; distribution without compelling content is wasted spend. We build sustainable growth flywheels: conducting deep qualitative customer interviews, synthesizing market opportunities, developing thought-leadership editorial hubs, and architecting retention newsletters that compound over years.',
+      'Content is key to conveying information about businesses and engaging potential customers. Appeereo Marketing offer content production services to assist businesses to produce suitable and brand-related content to support their digital marketing.\n\nWe produce a variety of content including SEO-optimised content, website content, social media content and Video Content – to help turn business ideas into relevant and effective content.',
     features: [
-      'Customer Psychology & Competitor Messaging Analysis',
-      'Quarterly Editorial Calendars & Topic Authority Mapping',
-      'High-Value Thought Leadership Articles, Whitepapers & Case Studies',
-      'Retention Email Sequences & Lifecycle Nurture Workflows',
-      'Content Repurposing Frameworks (1 master asset into 15 micro-assets)',
-      'Executive Ghostwriting & LinkedIn Thought Leadership',
+      'Website content',
+      'Search optimised content',
+      'Blog posts',
+      'Social media posts',
+      'Video and reel ideas and scripts',
+      'Marketing information',
+      'Content strategy',
+      'Consistent brand information',
     ],
+    subServices: [
+      {
+        title: 'Website content',
+        description:
+          'We produce professional content for key areas of a business’ website such as home, about and service pages together with landing pages.',
+      },
+      {
+        title: 'SEO content',
+        description:
+          'We produce search optimised content incorporating suitable keywords and well-structured headings to help improve a business’ search engine presence.',
+      },
+      {
+        title: 'Blog',
+        description:
+          'We produce informative and interesting blog posts to address customer queries and convey relevant business and sector information to support content marketing.',
+      },
+      {
+        title: 'Social media',
+        description:
+          'We devise creative social media posts, promotions and content for use on social media.',
+      },
+      {
+        title: 'Video & Reels',
+        description:
+          'We help to devise ideas and scripts for short videos and social media ‘reels’ for sites such as Instagram and Facebook.',
+      },
+      {
+        title: 'Marketing',
+        description:
+          'We produce compelling marketing information to support business advertising, promotions, products and general business communications.',
+      },
+      {
+        title: 'Content strategy',
+        description:
+          'We devise a well-structured content strategy to co-ordinate content and communication themes, as well as deciding when to publish content – to support business aims.',
+      },
+    ],
+    processTitle: 'How we work',
+    processDescription:
+      'We analyse key aspects of a business including its customers and marketing aims, before researching and formulating suitable content. We then produce and further develop content to ensure it is in line with a business’ brand.',
+    whyTitle: 'Why choose us',
+    whySubtitle: 'We provide:',
+    ctaBanner: {
+      title: 'Turn ideas into effective content',
+      description:
+        'Use our services to effectively convey your business information and engage customers.',
+    },
     deliverables: [
       'Quarterly Market Positioning & Content Strategy Blueprint',
       'Bi-Weekly Long-Form Articles & Newsletter Issues',
@@ -508,7 +855,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       'Audience Engagement & Subscriber Growth Analytics',
     ],
     metrics: '45%',
-    metricsLabel: 'Higher Long-Term Engagement',
+    metricsLabel: 'increased long Term Engagement',
     image:
       'https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80',
     galleryImages: [
@@ -561,19 +908,177 @@ export const ALL_SERVICES: ServiceItem[] = [
     ],
     faq: [
       {
-        question: 'How do you ensure the writing sounds authentically like our brand?',
+        question: 'What is content production?',
         answer:
-          'Before drafting, we build a customized Tone of Voice manual analyzing your existing materials, favorite reference publications, and linguistic dos & don’ts.',
+          'Content production involves producing a variety of information – textual, graphical and video – to both promote businesses and engage customers.',
       },
       {
-        question: 'Do you write for technical or niche B2B industries?',
+        question: 'Do you provide SEO content?',
         answer:
-          'Yes. Our writers conduct rigorous primary research and technical interviews to ensure complex B2B, SaaS, healthcare, and fintech topics are accurate and persuasive.',
+          'Yes. We produce search optimised content for both websites and blogs incorporating suitable keywords.',
       },
       {
-        question: 'Can content marketing replace paid ads?',
+        question: 'Can you produce website content?',
         answer:
-          'Content marketing and paid advertising work best in synergy. Content establishes trust, answers objections, and captures organic search, while paid ads accelerate distribution.',
+          'Yes. We produce website content for a wide range of areas including home, service and about pages together with landing pages.',
+      },
+      {
+        question: 'Do you produce social media content?',
+        answer:
+          'Yes. We devise social media posts, promotional information and short video ideas for use on social media sites.',
+      },
+      {
+        question: 'Why is content marketing important?',
+        answer:
+          'Businesses use content marketing to convey helpful information, demonstrate their knowledge and engage with customers to complement and enhance their marketing practice.',
+      },
+    ],
+  },
+  {
+    id: 'graphic-design',
+    slug: 'graphic-design',
+    number: '07 / DESIGN',
+    category: 'creative',
+    categoryLabel: 'Creative & Visuals',
+    title: 'Graphic Design',
+    tagline: 'Creative and effective brand graphics',
+    description:
+      'Well-designed graphics effectively convey key messages and enhance brand recognition. Appeereo Marketing offer graphic design services to help businesses to effectively convey key messages using attractive and cohesive graphics.',
+    longDescription:
+      'Well-designed graphics effectively convey key messages and enhance brand recognition. Appeereo Marketing offer graphic design services to help businesses to effectively convey key messages using attractive and cohesive graphics.\n\nWe produce a wide range of graphics including social media graphics, advertising graphics, posters, brochures and other graphics to support both brand and marketing activity.',
+    features: [
+      'Professional graphics',
+      'Consistent brand graphics',
+      'Social media graphics',
+      'Online advertising graphics',
+      'Posters, banners & flyers',
+      'Brochures and cards',
+      'Customised marketing graphics',
+      'Online graphics',
+    ],
+    deliverables: [
+      'Social Media Post & Story Graphic Templates',
+      'Ad Campaign Creative Pack (Multi-Format Static & Carousel Assets)',
+      'Print-Ready Posters, Banners, Flyers & Brochures',
+      'Editable Source Files & Brand-Compliant Asset Library',
+    ],
+    subServices: [
+      {
+        title: 'Social media',
+        description:
+          'We design a variety of social media graphics, including posts and stories to support marketing activity on sites such as Instagram and Facebook.',
+      },
+      {
+        title: 'Advertising',
+        description:
+          'We design attractive advertising graphics to support online marketing, special offers, new products and brand promotion.',
+      },
+      {
+        title: 'Posters & Banners',
+        description:
+          'We design professional quality posters and banners for business, event and marketing related purposes.',
+      },
+      {
+        title: 'Brochures & Cards',
+        description:
+          'We design brochures and business cards to effectively convey business, products and service information.',
+      },
+      {
+        title: 'Infographics',
+        description:
+          'We convert information and key points – and even complex information – into easy-to-understand and shareable infographics.',
+      },
+      {
+        title: 'Marketing',
+        description:
+          'We design a range of branded marketing graphics including presentations and online banners to support business marketing activity.',
+      },
+    ],
+    processTitle: 'How we work',
+    processDescription:
+      'After analysing key aspects relating to a business including key messages, customers and brand, we devise creative ideas and select appropriate graphics to produce high-quality graphics which effectively convey key business messages.',
+    whyTitle: 'Why choose us',
+    whySubtitle: 'We deliver:',
+    ctaBanner: {
+      title: 'Make every graphic effective',
+      description:
+        'Effectively convey key business messages using professionally produced graphics provided by Appeereo Marketing.',
+    },
+    metrics: '100%',
+    metricsLabel: 'Brand-Consistent Visuals',
+    image:
+      'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1200&q=80',
+    galleryImages: [
+      'https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=800&q=80',
+    ],
+    iconName: 'Palette',
+    ctaText: 'Elevate your visuals',
+    pricingTiers: [
+      {
+        name: 'Social Graphics Pack',
+        price: '₹20,000',
+        period: '/ month',
+        description: 'Consistent branded visuals for social media posts, stories, and promotions.',
+        highlights: [
+          '15 custom social media graphics & carousels / month',
+          'Story & highlight cover templates',
+          'Brand colour & typography compliance',
+          'Fast 48-hour revision turnaround',
+        ],
+      },
+      {
+        name: 'Campaign Creative Suite',
+        price: '₹40,000',
+        period: '/ month',
+        description: 'Full graphic support for paid ads, social media, and marketing collateral.',
+        isPopular: true,
+        highlights: [
+          '30+ social, ad & banner creatives / month',
+          'Multi-variant ad creative testing formats',
+          'Infographics & pitch deck slide design',
+          'Print-ready brochures, posters & flyers',
+          'Dedicated senior graphic designer',
+        ],
+      },
+      {
+        name: 'Full Brand Collateral',
+        price: '₹65,000',
+        period: '/ project',
+        description: 'Complete custom marketing & print graphic suite for launches and events.',
+        highlights: [
+          'Brochures, business cards & event banners',
+          'Custom packaging & promotional merchandise graphics',
+          'Presentation deck & infographic suite',
+          'Full editable source files included',
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'What is graphic design?',
+        answer:
+          'Graphic design is the production of visual material to convey information and promote businesses – using text, images and graphical components.',
+      },
+      {
+        question: 'Do you design social media graphics?',
+        answer:
+          'Yes. We produce branded graphics for social media sites such as Instagram and Facebook.',
+      },
+      {
+        question: 'Can you design advertising graphics?',
+        answer:
+          'Yes. We design online advertising graphics to support business promotions, products and services as well as brand promotion.',
+      },
+      {
+        question: 'Do you design brochures and cards?',
+        answer:
+          'Yes. We produce professional brochures and cards to convey business, product and service information together with promotional information.',
+      },
+      {
+        question: 'Can you adhere to my brand style?',
+        answer:
+          'Yes. We can produce graphics compliant with a business’ existing brand (for example, its logo, colours and fonts).',
       },
     ],
   },
@@ -806,11 +1311,11 @@ export const ALL_REVIEWS: CompanyReview[] = [
     companyIndustry: 'B2B Enterprise SaaS',
     avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80',
     rating: 5,
-    reviewTitle: '240% inbound demo surge in under 4 months',
+    reviewTitle: '240% increase in demos in <4 months',
     reviewText:
-      'Appeereo delivered what three previous agencies failed to do: they understood our complex product and gave us an unmistakable digital presence. The website performance and semantic SEO clusters they deployed completely transformed our inbound pipeline.',
+      'Appeereo did what three other agencies could not – they understood our complex offering and provided us with a highly visible online presence. They also implemented highly effective website and semantic SEO services which transformed our business’ ability to attract prospective clients.',
     serviceUsed: 'Web Architecture & SEO Growth',
-    outcomeMetric: '+240% Demo Volume',
+    outcomeMetric: '+240% Demos',
     verified: true,
     date: 'Verified Client • October 2026',
   },
@@ -822,9 +1327,9 @@ export const ALL_REVIEWS: CompanyReview[] = [
     companyIndustry: 'D2C Consumer Goods',
     avatar: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80',
     rating: 5,
-    reviewTitle: 'Sustained 4.8x ROAS while scaling spend 350%',
+    reviewTitle: 'Maintained 4.8x ROAS while increasing Ad Spend by 350%',
     reviewText:
-      'Their creative testing engine unlocked paid social profitability for us. We went from being stressed about rising Meta CAC to scaling our budget with total predictability. Their weekly video hooks and landing pages are unmatched.',
+      'Appeereo assisted us to develop a test facility to enhance the profitability of our social media advertising. Their highly effective methods for managing Meta ads, analysing customer acquisition costs and producing weekly social media videos as well as optimising web pages supported us to successfully scale our business.',
     serviceUsed: 'Paid Advertising & Creative Sprints',
     outcomeMetric: '4.8x Meta ROAS',
     verified: true,
@@ -838,11 +1343,11 @@ export const ALL_REVIEWS: CompanyReview[] = [
     companyIndustry: 'FinTech Capital Markets',
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80',
     rating: 5,
-    reviewTitle: 'Closed an oversubscribed Series A post-launch',
+    reviewTitle: 'Closed an oversubscribed Series A following launch',
     reviewText:
-      'The brand identity and lightning-fast web platform Appeereo engineered gave our early-stage team the institutional credibility of a billion-dollar firm. Investors and institutional clients constantly remark on the clarity and polish.',
+      'Appeereo assisted us to establish a strong brand and a professional, quickly accessible website. As a result, we were able to confidently present our business vision and gain the much-needed business authority to do so.',
     serviceUsed: 'Brand Identity & Web Platform',
-    outcomeMetric: '$14M Series A Closed',
+    outcomeMetric: '$14M Series A closed',
     verified: true,
     date: 'Verified Client • August 2026',
   },

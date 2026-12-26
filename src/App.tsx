@@ -23,6 +23,8 @@ import { AboutPage } from './pages/AboutPage.tsx';
 import { WorkPage } from './pages/WorkPage.tsx';
 import { InsightsPage } from './pages/InsightsPage.tsx';
 import { ContactPage } from './pages/ContactPage.tsx';
+import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage.tsx';
+import { TermsPage } from './pages/TermsPage.tsx';
 
 // Dedicated Standalone Landing Page
 import { LandingPage } from './pages/LandingPage.tsx';
@@ -141,6 +143,12 @@ const AppContent: React.FC = () => {
 
                 {/* Dedicated Contact & Free Growth Audit Page */}
                 <Route path="/contact" element={<ContactPage />} />
+
+                {/* Dedicated Privacy Policy Page */}
+                <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+
+                {/* Dedicated Terms & Conditions Page */}
+                <Route path="/terms-and-conditions" element={<TermsPage />} />
 
                 {/* Catch-all Fallback */}
                 <Route path="*" element={<Navigate to="/" replace />} />

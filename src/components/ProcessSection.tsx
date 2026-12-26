@@ -5,34 +5,34 @@ export const ProcessSection: React.FC = () => {
   const steps = [
     {
       number: '01',
-      title: 'Listen & learn',
+      title: 'Listen & Learn',
       description:
-        'We get to know your business, audience, challenges, competitive landscape, and what true commercial success looks like to you.',
-      output: 'Discovery audit & growth baseline',
+        'We learn about your business, customers, industry and definition of business success to inform our approach.',
+      output: 'Discovery & Growth Analysis',
       icon: Headphones,
     },
     {
       number: '02',
-      title: 'Find the angle',
+      title: 'Find the Angle',
       description:
-        'We shape a practical, high-impact strategy that gives your brand clear direction, a distinctive message, and a reason to stand out.',
-      output: 'Quarterly execution roadmap',
+        'We define a focused and effective strategy to provide your brand with clear guidance and a unique ‘hook’ to help you stand out.',
+      output: 'Quarterly Plan',
       icon: Compass,
     },
     {
       number: '03',
-      title: 'Create & launch',
+      title: 'Create & Deliver',
       description:
-        'We bring the blueprint to life through sharp creative, thoughtful development, conversion-first funnels, and precision-targeted campaigns.',
-      output: 'Live campaigns & digital assets',
+        'Using highly creative and well considered approaches we develop and implement effective conversion pathways and precisely targeted advertising to realise your strategy.',
+      output: 'Live Campaigns & Resources',
       icon: Rocket,
     },
     {
       number: '04',
-      title: 'Measure & refine',
+      title: 'Measure & Improve',
       description:
-        'We extract insights from cold, hard data, double down on what works, eliminate friction, and proactively pursue your next scale opportunity.',
-      output: 'Weekly KPI & ROI reports',
+        'We analyse performance information to reinforce successful elements and remove any obstacles. Pro-actively we then seek out further business development opportunities for you.',
+      output: 'Weekly & Monthly Reports (KPI & ROI)',
       icon: LineChart,
     },
   ];
@@ -45,15 +45,15 @@ export const ProcessSection: React.FC = () => {
           <div>
             <div className="inline-flex items-center gap-2.5 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-3">
               <span className="w-6 h-[2px] bg-current inline-block" />
-              How we work
+              HOW WE WORK
             </div>
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold font-['Space_Grotesk'] text-[#10151D] leading-[1.08] tracking-tight max-w-2xl">
-              From first thought to <span className="text-[#0870D5]">real traction.</span>
+              From inspiration <span className="text-[#0870D5]">to action.</span>
             </h2>
           </div>
-          <p className="text-[#687383] text-sm sm:text-base leading-relaxed max-w-sm">
-            No mystery process. Just transparent collaboration, clear priorities, and purposeful
-            milestones that keep your brand moving.
+          <p className="text-[#687383] text-sm sm:text-base leading-relaxed max-w-md">
+            There is no hidden process – we work openly with you to identify key areas and set key
+            stages to effectively drive your brand towards successful business development.
           </p>
         </div>
 

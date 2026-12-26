@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams, Link, Navigate } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -50,6 +50,22 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
   const [isSuccess, setIsSuccess] = useState(false);
+
+  // Sync form service and reset FAQ state when navigating between /services/:slug pages
+  useEffect(() => {
+    if (service) {
+      setOpenFaqIdx(0);
+      setStatusMessage(null);
+      setIsSuccess(false);
+      setErrors({});
+      setTouched({});
+      setFormData((prev) => ({
+        ...prev,
+        service: service.title,
+        source: `Service Page: ${service.title}`,
+      }));
+    }
+  }, [slug, service?.title]);
 
   if (!service) {
     return <Navigate to="/services" replace />;
@@ -191,7 +207,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                 {service.tagline}
               </p>
 
-              <p className="text-white/75 text-sm sm:text-base leading-relaxed max-w-xl">
+              <p className="text-white/75 text-sm sm:text-base leading-relaxed max-w-xl whitespace-pre-line">
                 {service.longDescription}
               </p>
 
@@ -234,17 +250,66 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
         </div>
       </section>
 
-      {/* Core Capabilities & Deliverables Breakdown */}
+      {/* Detailed Sub-Services Grid */}
+      {service.subServices && service.subServices.length > 0 && (
+        <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-14 sm:mb-20">
+          <div className="mb-8 sm:mb-10">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#0870D5] mb-2">
+              Services
+            </div>
+            <h2 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk'] text-[#10151D]">
+              {service.title} Services
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            {service.subServices.map((sub, idx) => (
+              <article
+                key={idx}
+                className="bg-white rounded-2xl p-5 sm:p-6 border border-[rgba(16,21,29,0.12)] shadow-xs hover:border-[#0870D5]/40 hover:shadow-md transition-all space-y-2.5"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <h3 className="text-lg font-bold font-['Space_Grotesk'] text-[#10151D]">
+                    {sub.title}
+                  </h3>
+                  <span className="text-xs font-mono font-bold text-[#0870D5] bg-[#EAF4FF] px-2 py-0.5 rounded-md">
+                    0{idx + 1}
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm text-[#687383] leading-relaxed">
+                  {sub.description}
+                </p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Our Process & Why Appeereo */}
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-14 sm:mb-20">
+        {service.processDescription && (
+          <div className="mb-8 sm:mb-10 rounded-3xl bg-[#10151D] text-white p-6 sm:p-10 border border-white/10 shadow-xl">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#82C1FF] mb-2">
+              Workflow
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white mb-3">
+              {service.processTitle || 'Our Process'}
+            </h2>
+            <p className="text-sm sm:text-base text-white/80 leading-relaxed max-w-3xl">
+              {service.processDescription}
+            </p>
+          </div>
+        )}
+
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10">
-          {/* Capabilities */}
+          {/* Why Appeereo / Capabilities */}
           <div className="bg-white rounded-3xl p-5 sm:p-10 border border-[rgba(16,21,29,0.12)] shadow-sm space-y-5 sm:space-y-6">
             <div>
               <div className="text-xs font-bold uppercase tracking-widest text-[#0870D5] mb-2">
-                Execution Capabilities
+                {service.whyTitle || 'Why Appeereo?'}
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-[#10151D]">
-                What We Execute for You
+                {service.whySubtitle || 'What We Execute for You'}
               </h2>
             </div>
 
@@ -602,6 +667,30 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
           </div>
         </div>
       </section>
+
+      {/* Service CTA Banner */}
+      {service.ctaBanner && (
+        <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-14 sm:mb-16">
+          <div className="rounded-3xl bg-[#0870D5] text-white p-6 sm:p-10 lg:p-12 shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div className="space-y-2 max-w-2xl">
+              <h2 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk'] text-white">
+                {service.ctaBanner.title}
+              </h2>
+              <p className="text-sm sm:text-base text-white/85 leading-relaxed">
+                {service.ctaBanner.description}
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => onOpenEnquiry(service.title)}
+              className="inline-flex items-center justify-center gap-2 min-h-[46px] px-6 py-3 rounded-full bg-white text-[#10151D] hover:bg-[#F6F8FB] font-bold text-xs sm:text-sm transition-all shadow-lg cursor-pointer whitespace-nowrap shrink-0"
+            >
+              <span>Get Started</span>
+              <ArrowUpRight className="w-4 h-4 text-[#0870D5]" />
+            </button>
+          </div>
+        </section>
+      )}
 
       {/* Explore Other Services */}
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px]">

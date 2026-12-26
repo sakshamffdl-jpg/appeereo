@@ -58,8 +58,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
   const navLinks = [
     { name: 'Home', path: '/' },
     { name: 'Services', path: '/services', hasDropdown: true },
-    { name: 'About us', path: '/about' },
-    { name: 'Our work', path: '/work' },
+    { name: 'About Us', path: '/about' },
+    { name: 'Our Work', path: '/work' },
     { name: 'Insights', path: '/insights' },
     { name: 'Contact', path: '/contact' },
   ];

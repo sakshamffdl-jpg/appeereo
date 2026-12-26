@@ -7,10 +7,10 @@ interface AboutSectionProps {
 
 export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => {
   const stats = [
-    { number: '120+', label: 'Brands Scaled', desc: 'Across tech, commerce, & services' },
-    { number: '98%', label: 'Client Retention', desc: 'Long-term strategic partnerships' },
-    { number: '$18M+', label: 'Revenue Generated', desc: 'Direct client pipeline impact' },
-    { number: '4.9★', label: 'Client Satisfaction', desc: 'Verified client campaign score' },
+    { number: '120+', label: 'Brands scaled', desc: 'Across tech, retail and other sectors.' },
+    { number: '98%', label: 'Clients retained', desc: 'Long-term working relationships.' },
+    { number: '$18M+', label: 'Revenue generated', desc: 'Direct impact on client business.' },
+    { number: '4.9★', label: 'Client satisfaction', desc: 'Client campaign rating.' },
   ];
 
   return (
@@ -30,24 +30,26 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
           <div className="lg:col-span-6 space-y-6">
             <div className="inline-flex items-center gap-2.5 text-[#C5E4FF] text-xs font-bold tracking-[2px] uppercase">
               <span className="w-6 h-[2px] bg-current inline-block" />
-              The Appeereo approach
+              THE APPEEREO WAY
             </div>
 
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight">
-              We don't do <br />
-              <span className="text-[#B9E0FF]">forgettable.</span> <br />
-              We do meaningful.
+              We don’t do <span className="text-[#B9E0FF]">‘forgotten’</span> – <br />
+              we do ‘effective’.
             </h2>
 
             <p className="text-white/85 text-base sm:text-lg leading-relaxed font-normal">
-              The internet is crowded. Your brand shouldn't have to shout to be heard. We combine
-              clear strategic thinking, high-voltage creative execution, and data-informed
-              decisions to help your business show up with authority.
+              The online environment is highly competitive and your brand doesn’t need to be ‘louder
+              than the rest’ to be recognised. Appeereo is a digital marketing agency which utilises
+              expert strategy, creative and analytical skills to help businesses effectively establish
+              and develop their online presence and successfully advance their business.
             </p>
 
             <p className="text-white/75 text-sm leading-relaxed">
-              Whether you are an ambitious venture carving out category leadership or an established
-              business modernizing its digital presence, we treat your growth as our own reputation.
+              Whether you are an emerging business aiming to become a market leader or an
+              established company redefining your online approach, we consider your business
+              development to be as important as our own. We aim to provide effective digital
+              solutions and strategies to help you realise valuable business outcomes.
             </p>
 
             <div className="pt-2">
@@ -81,10 +83,10 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
                 />
                 <div>
                   <h4 className="text-xs sm:text-sm font-bold text-white font-['Space_Grotesk']">
-                    Elite Execution & Growth Craft
+                    Expertise &amp; Business Development
                   </h4>
                   <p className="text-[11px] sm:text-xs text-white/75 mt-0.5">
-                    Direct founder involvement on every brand we take on.
+                    Each brand we undertake benefits from direct involvement from our founders.
                   </p>
                 </div>
               </div>
