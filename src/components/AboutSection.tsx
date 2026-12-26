@@ -10,7 +10,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
     { number: '120+', label: 'Brands scaled', desc: 'Across tech, retail and other sectors.' },
     { number: '98%', label: 'Clients retained', desc: 'Long-term working relationships.' },
     { number: '$18M+', label: 'Revenue generated', desc: 'Direct impact on client business.' },
-    { number: '4.9★', label: 'Client satisfaction', desc: 'Client campaign rating.' },
+    { number: '4.9â˜…', label: 'Client satisfaction', desc: 'Client campaign rating.' },
   ];
 
   return (
@@ -34,13 +34,13 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
             </div>
 
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight">
-              We don’t do <span className="text-[#B9E0FF]">‘forgotten’</span> – <br />
-              we do ‘effective’.
+              We donâ€™t do <span className="text-[#B9E0FF]">â€˜forgottenâ€™</span> â€“ <br />
+              we do â€˜effectiveâ€™.
             </h2>
 
             <p className="text-white/85 text-base sm:text-lg leading-relaxed font-normal">
-              The online environment is highly competitive and your brand doesn’t need to be ‘louder
-              than the rest’ to be recognised. Appeereo is a digital marketing agency which utilises
+              The online environment is highly competitive and your brand doesnâ€™t need to be â€˜louder
+              than the restâ€™ to be recognised. Appeereo is a digital marketing agency which utilises
               expert strategy, creative and analytical skills to help businesses effectively establish
               and develop their online presence and successfully advance their business.
             </p>
@@ -68,7 +68,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
           <div className="lg:col-span-6 relative">
             <div className="relative rounded-3xl overflow-hidden border-2 border-white/20 shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80"
+                src="/assets/images/photo-13.jpg"
                 alt="Appeereo Marketing strategy team in collaborative work session"
                 className="w-full h-[240px] sm:h-[380px] lg:h-[420px] object-cover"
                 loading="lazy"
@@ -95,7 +95,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
             {/* Inset Secondary Image Card */}
             <div className="hidden sm:block absolute -top-6 sm:right-4 lg:-right-4 w-40 lg:w-44 rounded-2xl overflow-hidden border-2 border-white/30 shadow-xl">
               <img
-                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80"
+                src="/assets/images/photo-16.jpg"
                 alt="Brand design studio sprint"
                 className="w-full h-28 lg:h-32 object-cover"
                 loading="lazy"

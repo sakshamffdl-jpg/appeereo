@@ -174,7 +174,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
                 to="/services"
                 className="w-full sm:w-auto inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-full font-bold text-white border border-white/40 hover:bg-white/10 transition-all text-sm active:scale-[0.99]"
               >
-                View All Services →
+                View All Services â†’
               </Link>
             </div>
           </div>
@@ -216,7 +216,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
 
           <div className="lg:col-span-5 rounded-2xl overflow-hidden border border-[rgba(16,21,29,0.1)] h-[240px] sm:h-[340px] relative">
             <img
-              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80"
+              src="/assets/images/photo-13.jpg"
               alt="Appeereo Marketing digital strategy collaboration"
               className="w-full h-full object-cover"
               loading="lazy"
@@ -363,7 +363,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
             business deserves the opportunity to grow.
           </p>
           <p className="text-[#82C1FF] text-xs sm:text-sm font-bold tracking-wide">
-            Appeereo – Where Creative Minds Meet Digital Innovation.
+            Appeereo â€“ Where Creative Minds Meet Digital Innovation.
           </p>
           <div className="pt-2">
             <button

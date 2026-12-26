@@ -35,7 +35,7 @@ export const SITE_CONFIG = {
     isConfigured: true,
     // Embed map coordinate query for safe responsive display
     mapEmbedUrl:
-      'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113911.23237197072!2d75.7196024467554!3d26.885141695420956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396c4adf4c57e281%3A0xce1c63a0cf22e09!2sJaipur%2C%20Rajasthan!5e0!3m2!1sen!2sin!4v1709299400000!5m2!1sen!2sin',
+      'https://maps.google.com/maps?q=Jaipur,Rajasthan,India&t=&z=12&ie=UTF8&iwloc=&output=embed',
     directMapUrl: 'https://maps.google.com/?q=Jaipur+Rajasthan+India',
   },
 
