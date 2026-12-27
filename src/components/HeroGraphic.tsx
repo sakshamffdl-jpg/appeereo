@@ -188,7 +188,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
   };
 
   return (
-    <div className="w-full max-w-[292px] sm:max-w-[430px] md:max-w-[450px] lg:max-w-[440px] xl:max-w-[490px] mx-auto sm:my-3 lg:my-0">
+    <div className="w-full max-w-[272px] sm:max-w-[430px] md:max-w-[450px] lg:max-w-[440px] xl:max-w-[490px] mx-auto sm:my-3 lg:my-0">
       {/* Interactive 3D Perspective Stage */}
       <div
         ref={stageRef}

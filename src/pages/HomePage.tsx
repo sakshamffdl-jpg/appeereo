@@ -6,7 +6,6 @@ import { ProcessSection } from '../components/ProcessSection.tsx';
 import { ReviewsSection } from '../components/ReviewsSection.tsx';
 import { FaqSection } from '../components/FaqSection.tsx';
 import { ContactSection } from '../components/ContactSection.tsx';
-import { FloatingInstagram } from '../components/FloatingInstagram.tsx';
 
 interface HomePageProps {
   onOpenEnquiry: (serviceName?: string) => void;
@@ -50,9 +49,6 @@ export const HomePage: React.FC<HomePageProps> = ({
 
       {/* Contact Section synced to Google Sheets and WhatsApp */}
       <ContactSection preselectedService={preselectedService} />
-
-      {/* Left-Side Floating Instagram Widget */}
-      <FloatingInstagram />
     </>
   );
 };

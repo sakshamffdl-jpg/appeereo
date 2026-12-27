@@ -174,7 +174,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
                 to="/services"
                 className="w-full sm:w-auto inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 rounded-full font-bold text-white border border-white/40 hover:bg-white/10 transition-all text-sm active:scale-[0.99]"
               >
-                View All Services â†’
+                View All Services →
               </Link>
             </div>
           </div>
@@ -363,7 +363,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
             business deserves the opportunity to grow.
           </p>
           <p className="text-[#82C1FF] text-xs sm:text-sm font-bold tracking-wide">
-            Appeereo â€“ Where Creative Minds Meet Digital Innovation.
+            Appeereo – Where Creative Minds Meet Digital Innovation.
           </p>
           <div className="pt-2">
             <button

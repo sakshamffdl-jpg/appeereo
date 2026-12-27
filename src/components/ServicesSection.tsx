@@ -89,7 +89,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
         </div>
 
         {/* Category Navigation Bar (Horizontally scrollable on mobile) */}
-        <div className="flex items-center overflow-x-auto no-scrollbar scroll-smooth gap-2 sm:gap-3 mb-10 pb-2 -mx-5 px-5 sm:mx-0 sm:px-0 sm:flex-wrap border-b border-[rgba(16,21,29,0.08)]">
+        <div className="flex items-center overflow-x-auto no-scrollbar scroll-smooth gap-2 sm:gap-3 mb-10 pb-2 -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap border-b border-[rgba(16,21,29,0.08)]">
           <span className="text-xs font-bold uppercase tracking-wider text-[#687383] mr-1 shrink-0 hidden sm:inline">
             Categories:
           </span>

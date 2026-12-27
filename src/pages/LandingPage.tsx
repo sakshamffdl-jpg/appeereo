@@ -7,7 +7,6 @@ import { LandingReviewsSection } from '../components/landing/LandingReviewsSecti
 import { InstagramSection } from '../components/InstagramSection.tsx';
 import { LandingFaqSection } from '../components/landing/LandingFaqSection.tsx';
 import { LandingContactSection } from '../components/landing/LandingContactSection.tsx';
-import { FloatingInstagram } from '../components/FloatingInstagram.tsx';
 
 interface LandingPageProps {
   onOpenEnquiry: (serviceName?: string) => void;
@@ -59,9 +58,6 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         {/* 8. Contact Us Section */}
         <LandingContactSection preselectedService={preselectedService} />
       </main>
-
-      {/* Left-Side Floating Instagram Widget */}
-      <FloatingInstagram />
     </>
   );
 };

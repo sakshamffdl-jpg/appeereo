@@ -59,12 +59,12 @@ export const LandingNavbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
         </a>
 
         {/* Center: Sleek "Main Website" Pill Button */}
-        <div className="flex items-center justify-center">
+        <div className="flex items-center justify-center min-w-0">
           <a
             href="https://appeereo.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center px-3 sm:px-5 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-xs font-medium text-white/90 hover:text-white bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 hover:border-white/30 backdrop-blur-sm transition-all whitespace-nowrap"
+            className="inline-flex items-center justify-center px-2.5 sm:px-5 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-xs font-medium text-white/90 hover:text-white bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 hover:border-white/30 backdrop-blur-sm transition-all whitespace-nowrap"
           >
             Main Website
           </a>
@@ -75,7 +75,7 @@ export const LandingNavbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
           <button
             type="button"
             onClick={onOpenEnquiry}
-            className="inline-flex items-center justify-center gap-1.5 px-3.5 sm:px-6 py-2 sm:py-2.5 rounded-full text-[11px] sm:text-xs font-bold text-white bg-gradient-to-r from-[#0870D5] to-[#278CFF] hover:brightness-110 hover:-translate-y-0.5 active:scale-[0.98] transition-all shadow-[0_0_24px_rgba(39,140,255,0.4)] whitespace-nowrap cursor-pointer"
+            className="inline-flex items-center justify-center gap-1 sm:gap-1.5 px-3 sm:px-6 py-1.5 sm:py-2.5 rounded-full text-[11px] sm:text-xs font-bold text-white bg-gradient-to-r from-[#0870D5] to-[#278CFF] hover:brightness-110 hover:-translate-y-0.5 active:scale-[0.98] transition-all shadow-[0_0_24px_rgba(39,140,255,0.4)] whitespace-nowrap cursor-pointer"
           >
             <span>Let's Talk</span>
             <ArrowRight className="w-3.5 h-3.5 shrink-0" />

@@ -54,7 +54,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquiry, onSelectCategory }) =
                 advertising with Appeereo.
               </p>
 
-              <div className="flex flex-row items-center gap-2 sm:gap-3 pt-2 justify-center lg:justify-start">
+              <div className="flex flex-wrap items-center gap-2 sm:gap-3 pt-2 justify-center lg:justify-start">
                 <button
                   type="button"
                   onClick={onOpenEnquiry}

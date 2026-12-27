@@ -10,7 +10,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
     { number: '120+', label: 'Brands scaled', desc: 'Across tech, retail and other sectors.' },
     { number: '98%', label: 'Clients retained', desc: 'Long-term working relationships.' },
     { number: '$18M+', label: 'Revenue generated', desc: 'Direct impact on client business.' },
-    { number: '4.9â˜…', label: 'Client satisfaction', desc: 'Client campaign rating.' },
+    { number: '4.9★', label: 'Client satisfaction', desc: 'Client campaign rating.' },
   ];
 
   return (
@@ -34,13 +34,14 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
             </div>
 
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight">
-              We donâ€™t do <span className="text-[#B9E0FF]">â€˜forgottenâ€™</span> â€“ <br />
-              we do â€˜effectiveâ€™.
+              We don’t do <span className="text-[#B9E0FF]">‘forgotten’</span> –{' '}
+              <br className="hidden sm:inline" />
+              we do ‘effective’.
             </h2>
 
             <p className="text-white/85 text-base sm:text-lg leading-relaxed font-normal">
-              The online environment is highly competitive and your brand doesnâ€™t need to be â€˜louder
-              than the restâ€™ to be recognised. Appeereo is a digital marketing agency which utilises
+              The online environment is highly competitive and your brand doesn’t need to be ‘louder
+              than the rest’ to be recognised. Appeereo is a digital marketing agency which utilises
               expert strategy, creative and analytical skills to help businesses effectively establish
               and develop their online presence and successfully advance their business.
             </p>

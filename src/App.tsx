@@ -14,6 +14,8 @@ import { ScrollToTop } from './components/ScrollToTop.tsx';
 import { IntroSplash } from './components/IntroSplash.tsx';
 import { MobileBottomBar } from './components/MobileBottomBar.tsx';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp.tsx';
+import { FloatingInstagram } from './components/FloatingInstagram.tsx';
+import { ScrollProgressBar } from './components/ScrollProgressBar.tsx';
 
 // Main Website Page Views
 import { HomePage } from './pages/HomePage.tsx';
@@ -37,9 +39,9 @@ const AppContent: React.FC = () => {
   const [preselectedService, setPreselectedService] = useState<string>('');
   const hasAutoOpenedRef = useRef(false);
 
-  // Auto-open popup enquiry form ONLY on the standalone /landing-page route
+  // Auto-open popup enquiry form once on the main website (never on /landing-page or /contact)
   useEffect(() => {
-    if (!isLandingPage || hasAutoOpenedRef.current) {
+    if (isLandingPage || location.pathname === '/contact' || hasAutoOpenedRef.current) {
       return;
     }
 
@@ -51,7 +53,7 @@ const AppContent: React.FC = () => {
     }, 1100);
 
     return () => window.clearTimeout(timer);
-  }, [isLandingPage]);
+  }, [isLandingPage, location.pathname]);
 
   const handleOpenEnquiry = (serviceName?: string) => {
     hasAutoOpenedRef.current = true;
@@ -78,6 +80,9 @@ const AppContent: React.FC = () => {
 
       {/* Website starting splash animation (0.5 sec) */}
       <IntroSplash />
+
+      {/* Top Scroll Progress Line (moves forward on scroll down, backward on scroll up) */}
+      <ScrollProgressBar />
 
       <div className="relative min-h-screen overflow-x-clip bg-[#F6F8FB] text-[#10151D] font-['DM_Sans'] antialiased selection:bg-[#0870D5] selection:text-white flex flex-col justify-between">
         {/* Interactive Ambient Particle Network */}
@@ -174,6 +179,9 @@ const AppContent: React.FC = () => {
 
         {/* Floating WhatsApp Quick Action Button (Desktop) */}
         <FloatingWhatsApp />
+
+        {/* Left-Side Floating Instagram Widget (All Pages) */}
+        <FloatingInstagram />
       </div>
     </>
   );

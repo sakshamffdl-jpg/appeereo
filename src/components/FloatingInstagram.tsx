@@ -11,11 +11,11 @@ export const FloatingInstagram: React.FC = () => {
   const instagramHandle = instagram?.handle || '@appeereo';
 
   return (
-    <div className="fixed bottom-16 left-3 sm:bottom-6 sm:left-6 z-40 flex flex-col items-start gap-2.5">
+    <div className="fixed bottom-20 left-3 sm:bottom-6 sm:left-6 z-40 flex flex-col items-start gap-2.5">
       {/* Expandable Instagram Profile Widget Card */}
       {isOpen && (
         <div
-          className="w-[290px] sm:w-[310px] rounded-2xl bg-[#151D28]/95 backdrop-blur-xl border border-white/15 shadow-2xl overflow-hidden text-white animate-in fade-in slide-in-from-bottom-4 duration-200"
+          className="w-[calc(100vw-24px)] max-w-[300px] sm:w-[310px] rounded-2xl bg-[#151D28]/95 backdrop-blur-xl border border-white/15 shadow-2xl overflow-hidden text-white animate-in fade-in slide-in-from-bottom-4 duration-200"
           role="dialog"
           aria-label="Appeereo Marketing Instagram Widget"
         >

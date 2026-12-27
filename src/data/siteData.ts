@@ -12,7 +12,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     description:
       'Enhance your search engine presence and ensure your business reaches the correct people by utilising our expert SEO service. Using specialist techniques, keyword analysis and high-quality content along with smart search engine optimisation we assist businesses to both attract and increase relevant visitors to their sites and boost search engine positions to drive business growth.',
     longDescription:
-      'Appeereo Marketing offers expert search engine optimisation (SEO) services to help boost your websiteâ€™s search engine rankings and successfully attract potential customers to your business. Our SEO services utilise both on and off-site techniques and include keyword research and content to enhance your online profile.\n\nWhether you are starting up, operating a small business or are a larger organisation â€“ we assist you to effectively promote your business and further develop your online profile.',
+      'Appeereo Marketing offers expert search engine optimisation (SEO) services to help boost your website’s search engine rankings and successfully attract potential customers to your business. Our SEO services utilise both on and off-site techniques and include keyword research and content to enhance your online profile.\n\nWhether you are starting up, operating a small business or are a larger organisation – we assist you to effectively promote your business and further develop your online profile.',
     features: [
       'Keyword and search analysis',
       'Technical and website optimisation',
@@ -31,17 +31,17 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'Keyword research',
         description:
-          'We analyse which key terms relate to your business and products and identify high-intent keywords which can effectively attract suitable customers to your website. Our keyword research provides valuable insights relating to searchersâ€™ intentions and appropriate keywords.',
+          'We analyse which key terms relate to your business and products and identify high-intent keywords which can effectively attract suitable customers to your website. Our keyword research provides valuable insights relating to searchers’ intentions and appropriate keywords.',
       },
       {
         title: 'On-site SEO',
         description:
-          'To enhance web pages we optimise titles, headers and links and optimise images â€“ also incorporating suitable keywords. This helps to increase the relevance of web pages and enhance customer experience.',
+          'To enhance web pages we optimise titles, headers and links and optimise images – also incorporating suitable keywords. This helps to increase the relevance of web pages and enhance customer experience.',
       },
       {
         title: 'Off-site SEO & links',
         description:
-          'To enhance your websiteâ€™s reputation we identify and implement effective ways to obtain â€˜backlinksâ€™ and undertake further online initiatives to promote your business. Our off-site SEO services assist to further enhance your websiteâ€™s search engine profile.',
+          'To enhance your website’s reputation we identify and implement effective ways to obtain ‘backlinks’ and undertake further online initiatives to promote your business. Our off-site SEO services assist to further enhance your website’s search engine profile.',
       },
       {
         title: 'Local SEO',
@@ -51,7 +51,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'SEO content',
         description:
-          'We produce and optimise content for websites to address customersâ€™ queries and support your businessâ€™ organic development programme.',
+          'We produce and optimise content for websites to address customers’ queries and support your business’ organic development programme.',
       },
       {
         title: 'SEO analysis',
@@ -61,7 +61,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     ],
     processTitle: 'Our Process',
     processDescription:
-      'Initially, we analyse your website and perform keyword research to formulate an effective SEO programme comprising technical, content and authority enhancement components. Throughout, we analyse and adjust our programme to best meet your businessâ€™ needs.',
+      'Initially, we analyse your website and perform keyword research to formulate an effective SEO programme comprising technical, content and authority enhancement components. Throughout, we analyse and adjust our programme to best meet your business’ needs.',
     whyTitle: 'Why Appeereo?',
     whySubtitle: 'Our SEO services include:',
     ctaBanner: {
@@ -76,7 +76,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       'Monthly Real-Time Organic Growth Reporting & Video Walkthrough',
     ],
     metrics: '+310%',
-    metricsLabel: 'average organic â€˜pipelineâ€™ growth',
+    metricsLabel: 'average organic ‘pipeline’ growth',
     image:
       '/assets/images/photo-22.jpg',
     galleryImages: [
@@ -88,7 +88,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     pricingTiers: [
       {
         name: 'SEO Foundation',
-        price: 'â‚¹35,000',
+        price: '₹35,000',
         period: '/ month',
         description: 'Ideal for local businesses and emerging brands aiming to secure category rank.',
         highlights: [
@@ -101,7 +101,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Growth Engine',
-        price: 'â‚¹65,000',
+        price: '₹65,000',
         period: '/ month',
         description: 'Designed for scaling companies wanting aggressive organic market share capture.',
         isPopular: true,
@@ -115,7 +115,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Enterprise Dominance',
-        price: 'â‚¹1,20,000',
+        price: '₹1,20,000',
         period: '/ month',
         description: 'Full-spectrum programmatic SEO and international multi-lingual growth.',
         highlights: [
@@ -131,7 +131,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'What is SEO?',
         answer:
-          'Search Engine Optimisation (SEO) is used to enhance a websiteâ€™s position within search engine results. This is achieved by optimising websites using a variety of methods including technical enhancements, content and keywords together with enhancing a websiteâ€™s authority.',
+          'Search Engine Optimisation (SEO) is used to enhance a website’s position within search engine results. This is achieved by optimising websites using a variety of methods including technical enhancements, content and keywords together with enhancing a website’s authority.',
       },
       {
         question: 'How long will it take to see results from SEO?',
@@ -146,7 +146,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'Can SEO help to produce new business?',
         answer:
-          'Yes. Effectively planned SEO programmes can help to attract customers who are actively searching for particular goods and/or services â€“ providing great scope to generate new business enquiries and sales.',
+          'Yes. Effectively planned SEO programmes can help to attract customers who are actively searching for particular goods and/or services – providing great scope to generate new business enquiries and sales.',
       },
       {
         question: 'Do you undertake SEO analyses?',
@@ -164,9 +164,9 @@ export const ALL_SERVICES: ServiceItem[] = [
     title: 'Social Media Marketing',
     tagline: 'Develop your brand',
     description:
-      'Establish a distinctive brand and engage a dedicated following using innovative social media marketing. We produce highly engaging content specifically for key social media platforms which attracts attention and facilitates interaction â€“ supporting businesses to effectively engage with their customers.',
+      'Establish a distinctive brand and engage a dedicated following using innovative social media marketing. We produce highly engaging content specifically for key social media platforms which attracts attention and facilitates interaction – supporting businesses to effectively engage with their customers.',
     longDescription:
-      'Social media allows businesses to engage with customers and establish strong customer relationships. Appeereo Marketing provides expert social media marketing services to help to enhance brand recognition and engage customers effectively â€“ whilst maintaining a cohesive online presence.\n\nWe support businesses to effectively communicate via a variety of social media channels including Instagram and Facebook.',
+      'Social media allows businesses to engage with customers and establish strong customer relationships. Appeereo Marketing provides expert social media marketing services to help to enhance brand recognition and engage customers effectively – whilst maintaining a cohesive online presence.\n\nWe support businesses to effectively communicate via a variety of social media channels including Instagram and Facebook.',
     features: [
       'Social media programmes',
       'Instagram and Facebook',
@@ -201,17 +201,17 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'Content',
         description:
-          'We produce a variety of engaging social media content such as graphics, adverts, video (reels) and brand related material to effectively convey your businessâ€™ message.',
+          'We produce a variety of engaging social media content such as graphics, adverts, video (reels) and brand related material to effectively convey your business’ message.',
       },
       {
         title: 'Calendar & Planning',
         description:
-          'We devise monthly social media â€˜content calendarsâ€™ to help to effectively organise posts and co-ordinate them with specific marketing initiatives, offers and business activity.',
+          'We devise monthly social media ‘content calendars’ to help to effectively organise posts and co-ordinate them with specific marketing initiatives, offers and business activity.',
       },
       {
         title: 'Analysis',
         description:
-          'We analyse key information relating to social media posts including reach, engagement and number of views â€“ to assess how effectively posts are performing and to identify areas for further improvement.',
+          'We analyse key information relating to social media posts including reach, engagement and number of views – to assess how effectively posts are performing and to identify areas for further improvement.',
       },
     ],
     processTitle: 'Our Process',
@@ -222,7 +222,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     ctaBanner: {
       title: 'Engage customers',
       description:
-        'Effectively engage customers and enhance your businessâ€™ online profile using our expert social media marketing services at Appeereo Marketing.',
+        'Effectively engage customers and enhance your business’ online profile using our expert social media marketing services at Appeereo Marketing.',
     },
     deliverables: [
       'Monthly Content Calendar with Video Scripts & Storyboards',
@@ -243,7 +243,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     pricingTiers: [
       {
         name: 'Brand Pulse',
-        price: 'â‚¹30,000',
+        price: '₹30,000',
         period: '/ month',
         description: 'Consistent, aesthetic presence for modern brands establishing trust.',
         highlights: [
@@ -256,7 +256,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Viral Catalyst',
-        price: 'â‚¹55,000',
+        price: '₹55,000',
         period: '/ month',
         description: 'High-frequency creative engine designed for rapid audience acquisition.',
         isPopular: true,
@@ -270,7 +270,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Full Studio',
-        price: 'â‚¹95,000',
+        price: '₹95,000',
         period: '/ month',
         description: 'Complete bespoke studio takeover with on-location shoot direction.',
         highlights: [
@@ -291,7 +291,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'Which social media channels do you support?',
         answer:
-          'We identify and support the most appropriate social media channels for your business and customers â€“ including both Instagram and Facebook.',
+          'We identify and support the most appropriate social media channels for your business and customers – including both Instagram and Facebook.',
       },
       {
         question: 'Do you produce social media posts and video (reels)?',
@@ -301,12 +301,12 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'How frequently should businesses post on social media?',
         answer:
-          'This will vary depending on your customers, chosen social media channels and marketing programme â€“ however maintaining a regular posting programme and ensuring high-quality posts is important.',
+          'This will vary depending on your customers, chosen social media channels and marketing programme – however maintaining a regular posting programme and ensuring high-quality posts is important.',
       },
       {
         question: 'Can social media marketing help to develop my business?',
         answer:
-          'Yes. Effectively utilising social media can help to enhance brand awareness and engage customers â€“ and provide great potential to engage new customers and develop new business.',
+          'Yes. Effectively utilising social media can help to enhance brand awareness and engage customers – and provide great potential to engage new customers and develop new business.',
       },
     ],
   },
@@ -321,7 +321,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     description:
       'Develop a unique brand with well-defined messaging and a distinctive perspective to help your business to stand out and effectively convey its position. Our branding and design services provide businesses with these vital tools to successfully establish and maintain a strong online presence.',
     longDescription:
-      'A brand encompasses many aspects relating to a business â€“ both its â€˜lookâ€™ and â€˜feelâ€™. Appeereo Marketing offer a range of branding and design services to help businesses to effectively develop and promote their brand â€“ both online and off.\n\nBrand strategy, logos, brand and style guides â€” we assist businesses to effectively develop their brands and convey key messages.',
+      'A brand encompasses many aspects relating to a business – both its ‘look’ and ‘feel’. Appeereo Marketing offer a range of branding and design services to help businesses to effectively develop and promote their brand – both online and off.\n\nBrand strategy, logos, brand and style guides — we assist businesses to effectively develop their brands and convey key messages.',
     features: [
       'Brand strategy',
       'Logos',
@@ -335,22 +335,22 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'Brand Strategy',
         description:
-          'We help to define a businessâ€™ brand â€“ including its positioning, key attributes and ideal customer base â€“ to underpin effective marketing practice and enhance brand recognition.',
+          'We help to define a business’ brand – including its positioning, key attributes and ideal customer base – to underpin effective marketing practice and enhance brand recognition.',
       },
       {
         title: 'Logo',
         description:
-          'We produce eye-catching and professional logos which encapsulate a businessâ€™ brand and reflect its key attributes.',
+          'We produce eye-catching and professional logos which encapsulate a business’ brand and reflect its key attributes.',
       },
       {
         title: 'Brand design',
         description:
-          'We design brand â€˜styleâ€™ incorporating appropriate colours, fonts and graphics to produce a recognised brand â€˜lookâ€™.',
+          'We design brand ‘style’ incorporating appropriate colours, fonts and graphics to produce a recognised brand ‘look’.',
       },
       {
         title: 'Brand style guide',
         description:
-          'We produce brand style guides detailing how a businessâ€™ brand (logo, colours and fonts) should be utilised.',
+          'We produce brand style guides detailing how a business’ brand (logo, colours and fonts) should be utilised.',
       },
       {
         title: 'Brand Positioning',
@@ -360,7 +360,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'Marketing',
         description:
-          'We design a variety of business related marketing items â€“ including presentations, brochures, cards and stationery as well as marketing graphics.',
+          'We design a variety of business related marketing items – including presentations, brochures, cards and stationery as well as marketing graphics.',
       },
       {
         title: 'Rebrand / Brand Refresh',
@@ -370,7 +370,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     ],
     processTitle: 'How we work',
     processDescription:
-      'Firstly, we analyse a businessâ€™ area of operation, customers and aspirations. Then we formulate ideas and design appropriate brand components to support a coherent and effective brand which can be used across a businessâ€™ web site and marketing.',
+      'Firstly, we analyse a business’ area of operation, customers and aspirations. Then we formulate ideas and design appropriate brand components to support a coherent and effective brand which can be used across a business’ web site and marketing.',
     whyTitle: 'Why choose us',
     whySubtitle: 'We offer:',
     ctaBanner: {
@@ -397,7 +397,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     pricingTiers: [
       {
         name: 'Brand Identity Sprint',
-        price: 'â‚¹50,000',
+        price: '₹50,000',
         period: 'one-time',
         description: 'For early-stage companies and rebrands needing foundational excellence.',
         highlights: [
@@ -410,7 +410,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Complete Brand System',
-        price: 'â‚¹95,000',
+        price: '₹95,000',
         period: 'one-time',
         description: 'Full-spectrum visual and verbal identity for companies ready to lead.',
         isPopular: true,
@@ -424,7 +424,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Enterprise World',
-        price: 'â‚¹1,60,000',
+        price: '₹1,60,000',
         period: 'one-time',
         description: 'Multi-sub-brand architecture, global IP guidelines, and 3D asset creation.',
         highlights: [
@@ -440,12 +440,12 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'What is brand identity?',
         answer:
-          'Brand identity comprises all the visual and verbal components used to represent a business including its logo, colour scheme, fonts and brand â€˜voiceâ€™.',
+          'Brand identity comprises all the visual and verbal components used to represent a business including its logo, colour scheme, fonts and brand ‘voice’.',
       },
       {
         question: 'Why is brand important?',
         answer:
-          'Businesses use brand to help customers recognise them, convey their â€˜personalityâ€™ and add credibility to their business. Brands also allow businesses to provide customers with a consistent experience.',
+          'Businesses use brand to help customers recognise them, convey their ‘personality’ and add credibility to their business. Brands also allow businesses to provide customers with a consistent experience.',
       },
       {
         question: 'Do you produce logos?',
@@ -455,7 +455,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'What are brand style guides?',
         answer:
-          'Brand style guides provide guidance on how to utilise a brandâ€™s logo, colours and fonts.',
+          'Brand style guides provide guidance on how to utilise a brand’s logo, colours and fonts.',
       },
       {
         question: 'Can you re-design a brand?',
@@ -473,7 +473,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     title: 'Paid Advertising',
     tagline: 'Attract suitable customers',
     description:
-      'Showcasing your most valuable products and services to suitable, high-intent customers â€“ we utilise market and customer analysis, creative and advertising optimisation together with performance analysis to help businesses effectively reach potential customers and optimise their advertising expenditure.',
+      'Showcasing your most valuable products and services to suitable, high-intent customers – we utilise market and customer analysis, creative and advertising optimisation together with performance analysis to help businesses effectively reach potential customers and optimise their advertising expenditure.',
     longDescription:
       'Whilst simply placing adverts may help to bring customers to your business, at Appeereo Marketing we provide expert paid advertising and performance marketing services to help businesses effectively reach suitable customers and promote their business to generate new business leads and sales opportunities.\n\nAmongst other services, we devise suitable advertising programmes to target relevant customers using Google Ads and Meta Ads and analyse customer responses to optimise advertising effectiveness and drive customers to take desired actions such as making enquiries and purchasing.',
     features: [
@@ -500,7 +500,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'PPC',
         description:
-          'Our pay-per-click advertising services involve analysing and devising advertising programmes together with setting advertising budgets. We then optimise advertising to effectively achieve your businessâ€™ aims.',
+          'Our pay-per-click advertising services involve analysing and devising advertising programmes together with setting advertising budgets. We then optimise advertising to effectively achieve your business’ aims.',
       },
       {
         title: 'Social Media Advertising',
@@ -510,7 +510,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'Lead generation',
         description:
-          'We devise advertising programmes to attract suitable customers and prompt them to make business enquiries â€“ using appropriate messages and specially designed landing pages together with suitable actions to encourage customers to respond.',
+          'We devise advertising programmes to attract suitable customers and prompt them to make business enquiries – using appropriate messages and specially designed landing pages together with suitable actions to encourage customers to respond.',
       },
       {
         title: 'Remarketing',
@@ -525,13 +525,13 @@ export const ALL_SERVICES: ServiceItem[] = [
     ],
     processTitle: 'Our Process',
     processDescription:
-      'Initially, we analyse your business, customers and market to formulate an appropriate advertising programme. We then analyse suitable keywords and customers, devise advertising and implement advertising programmes. Throughout we analyse advertising programmes to recognise areas for further enhancement and ensure that advertising works effectively to further achieve your businessâ€™ aims.',
+      'Initially, we analyse your business, customers and market to formulate an appropriate advertising programme. We then analyse suitable keywords and customers, devise advertising and implement advertising programmes. Throughout we analyse advertising programmes to recognise areas for further enhancement and ensure that advertising works effectively to further achieve your business’ aims.',
     whyTitle: 'Why Appeereo?',
     whySubtitle: 'Our Paid Advertising Services include:',
     ctaBanner: {
       title: 'Bring customers to your business',
       description:
-        'Use our expert paid advertising services to effectively reach suitable customers and promote your business to further support your businessâ€™ development.',
+        'Use our expert paid advertising services to effectively reach suitable customers and promote your business to further support your business’ development.',
     },
     deliverables: [
       'Custom Analytics & Attribution Dashboard (Looker Studio / Live Link)',
@@ -552,9 +552,9 @@ export const ALL_SERVICES: ServiceItem[] = [
     pricingTiers: [
       {
         name: 'Starter Scale',
-        price: 'â‚¹35,000',
+        price: '₹35,000',
         period: '/ month',
-        description: 'For ad spends up to â‚¹2,00,000 / month across 1-2 primary channels.',
+        description: 'For ad spends up to ₹2,00,000 / month across 1-2 primary channels.',
         highlights: [
           'Single or dual channel management (Google or Meta)',
           'Up to 4 custom ad creatives produced monthly',
@@ -565,9 +565,9 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Growth Performance',
-        price: 'â‚¹60,000',
+        price: '₹60,000',
         period: '/ month',
-        description: 'For ad spends up to â‚¹6,00,000 / month requiring rapid creative iteration.',
+        description: 'For ad spends up to ₹6,00,000 / month requiring rapid creative iteration.',
         isPopular: true,
         highlights: [
           'Omnichannel strategy (Google Search + Shopping + Meta + Remarketing)',
@@ -579,9 +579,9 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Enterprise Scale',
-        price: 'â‚¹1,10,000',
+        price: '₹1,10,000',
         period: '/ month',
-        description: 'For ad spends exceeding â‚¹6,00,000 / month or multi-country expansion.',
+        description: 'For ad spends exceeding ₹6,00,000 / month or multi-country expansion.',
         highlights: [
           'Full-funnel attribution across Google, Meta, LinkedIn, and YouTube',
           'Unlimited ad testing cycles & dedicated motion designer',
@@ -620,7 +620,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'How much should I spend on advertising?',
         answer:
-          'This will depend on a number of factors including your business sector, customers, level of competition and resources â€“ however we can help to determine appropriate expenditure levels to support your advertising programme in line with your businessâ€™ needs.',
+          'This will depend on a number of factors including your business sector, customers, level of competition and resources – however we can help to determine appropriate expenditure levels to support your advertising programme in line with your business’ needs.',
       },
     ],
   },
@@ -633,9 +633,9 @@ export const ALL_SERVICES: ServiceItem[] = [
     title: 'Website Development',
     tagline: 'Developing an effective website',
     description:
-      'Provide your customers with a quick-to-load, easy to use website to further establish and enhance your businessâ€™ online presence and convert visitors into customers. Our website services centre around providing excellent user experience, mobile compatibility and effective communication.',
+      'Provide your customers with a quick-to-load, easy to use website to further establish and enhance your business’ online presence and convert visitors into customers. Our website services centre around providing excellent user experience, mobile compatibility and effective communication.',
     longDescription:
-      'Apart from being an online â€˜front doorâ€™ for your business, websites play a key role in supporting business development. Appeereo Marketing provides expert website development services to create contemporary, easy-to-use and search engine optimised websites.\n\nWe develop a wide range of websites including business, WordPress and e-commerce (Shopify) sites and specialised landing pages to effectively present your business and encourage customers to engage with you.',
+      'Apart from being an online ‘front door’ for your business, websites play a key role in supporting business development. Appeereo Marketing provides expert website development services to create contemporary, easy-to-use and search engine optimised websites.\n\nWe develop a wide range of websites including business, WordPress and e-commerce (Shopify) sites and specialised landing pages to effectively present your business and encourage customers to engage with you.',
     features: [
       'Contemporary and professional websites',
       'Responsive websites',
@@ -712,7 +712,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     pricingTiers: [
       {
         name: 'Growth Landing Page',
-        price: 'â‚¹40,000',
+        price: '₹40,000',
         period: 'one-time',
         description: 'Single-page high-converting direct response website with lead funnels.',
         highlights: [
@@ -725,7 +725,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Full Corporate Site',
-        price: 'â‚¹85,000',
+        price: '₹85,000',
         period: 'one-time',
         description: 'Multi-page comprehensive agency/company website with dedicated service hubs.',
         isPopular: true,
@@ -739,7 +739,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Custom Web Platform',
-        price: 'â‚¹1,50,000+',
+        price: '₹1,50,000+',
         period: 'one-time',
         description: 'Bespoke web application with user portals, dynamic APIs, or e-commerce.',
         highlights: [
@@ -755,7 +755,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'Why do I need a business website?',
         answer:
-          'A well-designed business website helps to present your business effectively, establish your businessâ€™ reputation and provide customers with convenient access to key business information.',
+          'A well-designed business website helps to present your business effectively, establish your business’ reputation and provide customers with convenient access to key business information.',
       },
       {
         question: 'Do you develop WordPress websites?',
@@ -770,7 +770,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'Will my website work on mobile phones?',
         answer:
-          'Yes. We ensure websites are â€˜responsiveâ€™ and will therefore work effectively on both computer and mobile phone devices.',
+          'Yes. We ensure websites are ‘responsive’ and will therefore work effectively on both computer and mobile phone devices.',
       },
       {
         question: 'Do you re-design websites?',
@@ -788,9 +788,9 @@ export const ALL_SERVICES: ServiceItem[] = [
     title: 'Content',
     tagline: 'Effective content to engage customers',
     description:
-      'Link your business objectives with your customers and effective content to drive progression. Our content services provide well-crafted, informative and search optimised content to effectively convey your brand and support your search engine presence â€“ engaging your customers and driving business progress.',
+      'Link your business objectives with your customers and effective content to drive progression. Our content services provide well-crafted, informative and search optimised content to effectively convey your brand and support your search engine presence – engaging your customers and driving business progress.',
     longDescription:
-      'Content is key to conveying information about businesses and engaging potential customers. Appeereo Marketing offer content production services to assist businesses to produce suitable and brand-related content to support their digital marketing.\n\nWe produce a variety of content including SEO-optimised content, website content, social media content and Video Content â€“ to help turn business ideas into relevant and effective content.',
+      'Content is key to conveying information about businesses and engaging potential customers. Appeereo Marketing offer content production services to assist businesses to produce suitable and brand-related content to support their digital marketing.\n\nWe produce a variety of content including SEO-optimised content, website content, social media content and Video Content – to help turn business ideas into relevant and effective content.',
     features: [
       'Website content',
       'Search optimised content',
@@ -805,12 +805,12 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'Website content',
         description:
-          'We produce professional content for key areas of a businessâ€™ website such as home, about and service pages together with landing pages.',
+          'We produce professional content for key areas of a business’ website such as home, about and service pages together with landing pages.',
       },
       {
         title: 'SEO content',
         description:
-          'We produce search optimised content incorporating suitable keywords and well-structured headings to help improve a businessâ€™ search engine presence.',
+          'We produce search optimised content incorporating suitable keywords and well-structured headings to help improve a business’ search engine presence.',
       },
       {
         title: 'Blog',
@@ -825,7 +825,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'Video & Reels',
         description:
-          'We help to devise ideas and scripts for short videos and social media â€˜reelsâ€™ for sites such as Instagram and Facebook.',
+          'We help to devise ideas and scripts for short videos and social media ‘reels’ for sites such as Instagram and Facebook.',
       },
       {
         title: 'Marketing',
@@ -835,12 +835,12 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'Content strategy',
         description:
-          'We devise a well-structured content strategy to co-ordinate content and communication themes, as well as deciding when to publish content â€“ to support business aims.',
+          'We devise a well-structured content strategy to co-ordinate content and communication themes, as well as deciding when to publish content – to support business aims.',
       },
     ],
     processTitle: 'How we work',
     processDescription:
-      'We analyse key aspects of a business including its customers and marketing aims, before researching and formulating suitable content. We then produce and further develop content to ensure it is in line with a businessâ€™ brand.',
+      'We analyse key aspects of a business including its customers and marketing aims, before researching and formulating suitable content. We then produce and further develop content to ensure it is in line with a business’ brand.',
     whyTitle: 'Why choose us',
     whySubtitle: 'We provide:',
     ctaBanner: {
@@ -867,7 +867,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     pricingTiers: [
       {
         name: 'Editorial Starter',
-        price: 'â‚¹30,000',
+        price: '₹30,000',
         period: '/ month',
         description: 'Foundational content engine for blogs and newsletters.',
         highlights: [
@@ -880,7 +880,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Authority Engine',
-        price: 'â‚¹55,000',
+        price: '₹55,000',
         period: '/ month',
         description: 'Comprehensive multi-channel thought leadership for executive teams.',
         isPopular: true,
@@ -894,7 +894,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Media House',
-        price: 'â‚¹90,000',
+        price: '₹90,000',
         period: '/ month',
         description: 'Full-service brand publication takeover with podcast/video show notes.',
         highlights: [
@@ -910,7 +910,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'What is content production?',
         answer:
-          'Content production involves producing a variety of information â€“ textual, graphical and video â€“ to both promote businesses and engage customers.',
+          'Content production involves producing a variety of information – textual, graphical and video – to both promote businesses and engage customers.',
       },
       {
         question: 'Do you provide SEO content?',
@@ -986,7 +986,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         title: 'Infographics',
         description:
-          'We convert information and key points â€“ and even complex information â€“ into easy-to-understand and shareable infographics.',
+          'We convert information and key points – and even complex information – into easy-to-understand and shareable infographics.',
       },
       {
         title: 'Marketing',
@@ -1017,7 +1017,7 @@ export const ALL_SERVICES: ServiceItem[] = [
     pricingTiers: [
       {
         name: 'Social Graphics Pack',
-        price: 'â‚¹20,000',
+        price: '₹20,000',
         period: '/ month',
         description: 'Consistent branded visuals for social media posts, stories, and promotions.',
         highlights: [
@@ -1029,7 +1029,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Campaign Creative Suite',
-        price: 'â‚¹40,000',
+        price: '₹40,000',
         period: '/ month',
         description: 'Full graphic support for paid ads, social media, and marketing collateral.',
         isPopular: true,
@@ -1043,7 +1043,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       },
       {
         name: 'Full Brand Collateral',
-        price: 'â‚¹65,000',
+        price: '₹65,000',
         period: '/ project',
         description: 'Complete custom marketing & print graphic suite for launches and events.',
         highlights: [
@@ -1058,7 +1058,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'What is graphic design?',
         answer:
-          'Graphic design is the production of visual material to convey information and promote businesses â€“ using text, images and graphical components.',
+          'Graphic design is the production of visual material to convey information and promote businesses – using text, images and graphical components.',
       },
       {
         question: 'Do you design social media graphics?',
@@ -1078,7 +1078,7 @@ export const ALL_SERVICES: ServiceItem[] = [
       {
         question: 'Can you adhere to my brand style?',
         answer:
-          'Yes. We can produce graphics compliant with a businessâ€™ existing brand (for example, its logo, colours and fonts).',
+          'Yes. We can produce graphics compliant with a business’ existing brand (for example, its logo, colours and fonts).',
       },
     ],
   },
@@ -1297,7 +1297,7 @@ export const ALL_ARTICLES: ArticleItem[] = [
       'Studies across millions of e-commerce and B2B sessions have consistently confirmed: every additional second of page load time reduces conversion rates by an average of 7% to 12%.',
       'Bloated legacy CMS platforms loaded down with dozens of conflicting third-party plugins cripple the browser main thread and frustrate mobile users.',
       'By adopting modern React, Next.js, and lightweight utility-first styling with Tailwind CSS, we build web experiences that render in under 1.2 seconds across cellular connections worldwide.',
-      'Speed is not just an engineering metric; it is an act of respect for your customerâ€™s attention, directly rewarding you with higher rankings, better engagement, and superior sales conversions.',
+      'Speed is not just an engineering metric; it is an act of respect for your customer’s attention, directly rewarding you with higher rankings, better engagement, and superior sales conversions.',
     ],
   },
 ];
@@ -1313,11 +1313,11 @@ export const ALL_REVIEWS: CompanyReview[] = [
     rating: 5,
     reviewTitle: '240% increase in demos in <4 months',
     reviewText:
-      'Appeereo did what three other agencies could not â€“ they understood our complex offering and provided us with a highly visible online presence. They also implemented highly effective website and semantic SEO services which transformed our businessâ€™ ability to attract prospective clients.',
+      'Appeereo did what three other agencies could not – they understood our complex offering and provided us with a highly visible online presence. They also implemented highly effective website and semantic SEO services which transformed our business’ ability to attract prospective clients.',
     serviceUsed: 'Web Architecture & SEO Growth',
     outcomeMetric: '+240% Demos',
     verified: true,
-    date: 'Verified Client â€¢ October 2026',
+    date: 'Verified Client • October 2026',
   },
   {
     id: 'rev-2',
@@ -1333,7 +1333,7 @@ export const ALL_REVIEWS: CompanyReview[] = [
     serviceUsed: 'Paid Advertising & Creative Sprints',
     outcomeMetric: '4.8x Meta ROAS',
     verified: true,
-    date: 'Verified Client â€¢ September 2026',
+    date: 'Verified Client • September 2026',
   },
   {
     id: 'rev-3',
@@ -1349,7 +1349,7 @@ export const ALL_REVIEWS: CompanyReview[] = [
     serviceUsed: 'Brand Identity & Web Platform',
     outcomeMetric: '$14M Series A closed',
     verified: true,
-    date: 'Verified Client â€¢ August 2026',
+    date: 'Verified Client • August 2026',
   },
   {
     id: 'rev-4',
@@ -1365,7 +1365,7 @@ export const ALL_REVIEWS: CompanyReview[] = [
     serviceUsed: 'Brand System & Packaging Design',
     outcomeMetric: '94% Brand Recall',
     verified: true,
-    date: 'Verified Client â€¢ October 2026',
+    date: 'Verified Client • October 2026',
   },
   {
     id: 'rev-5',
@@ -1377,11 +1377,11 @@ export const ALL_REVIEWS: CompanyReview[] = [
     rating: 5,
     reviewTitle: 'Top 3 Google rankings for 22 primary keywords',
     reviewText:
-      'Appeereoâ€™s technical SEO and editorial authority mapping are light years ahead. They solved deep crawlability bottlenecks and built content hubs that made organic search our #1 revenue driver within 5 months.',
+      'Appeereo’s technical SEO and editorial authority mapping are light years ahead. They solved deep crawlability bottlenecks and built content hubs that made organic search our #1 revenue driver within 5 months.',
     serviceUsed: 'Technical SEO & Content Strategy',
     outcomeMetric: '#1 Revenue Channel',
     verified: true,
-    date: 'Verified Client â€¢ July 2026',
+    date: 'Verified Client • July 2026',
   },
   {
     id: 'rev-6',
@@ -1397,7 +1397,7 @@ export const ALL_REVIEWS: CompanyReview[] = [
     serviceUsed: 'Social Media & Conversion Funnels',
     outcomeMetric: '3.4x Community Growth',
     verified: true,
-    date: 'Verified Client â€¢ September 2026',
+    date: 'Verified Client • September 2026',
   },
 ];
 
@@ -1488,7 +1488,7 @@ export interface PlaceholderReviewItem {
 }
 
 /**
- * Editable placeholder testimonials â€” replace these entries with real verified client reviews when ready.
+ * Editable placeholder testimonials — replace these entries with real verified client reviews when ready.
  */
 export const PLACEHOLDER_REVIEWS: PlaceholderReviewItem[] = [
   {
@@ -1549,7 +1549,7 @@ export interface InstagramPostItem {
 }
 
 /**
- * Editable Instagram Feed items â€” update image URLs, captions, and post links with actual @appeereo posts anytime.
+ * Editable Instagram Feed items — update image URLs, captions, and post links with actual @appeereo posts anytime.
  */
 export const INSTAGRAM_POSTS: InstagramPostItem[] = [
   {
@@ -1566,7 +1566,7 @@ export const INSTAGRAM_POSTS: InstagramPostItem[] = [
   {
     id: 'ig-2',
     title: 'High-Converting Web UX',
-    caption: 'Speed, clarity, and mobile responsiveness â€” the foundation of every digital brand.',
+    caption: 'Speed, clarity, and mobile responsiveness — the foundation of every digital brand.',
     category: 'Web Design',
     image:
       '/assets/images/photo-21.jpg',
@@ -1599,7 +1599,7 @@ export const INSTAGRAM_POSTS: InstagramPostItem[] = [
   {
     id: 'ig-5',
     title: 'Inside the Creative Lab',
-    caption: 'Where creative minds meet digital innovation â€” strategy sessions at Appeereo.',
+    caption: 'Where creative minds meet digital innovation — strategy sessions at Appeereo.',
     category: 'Agency Culture',
     image:
       '/assets/images/photo-14.jpg',
