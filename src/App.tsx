@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, Suspense, lazy } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { AmbientCanvas } from './components/AmbientCanvas.tsx';
 import { CustomCursor } from './components/CustomCursor.tsx';
@@ -17,19 +17,37 @@ import { FloatingWhatsApp } from './components/FloatingWhatsApp.tsx';
 import { FloatingInstagram } from './components/FloatingInstagram.tsx';
 import { ScrollProgressBar } from './components/ScrollProgressBar.tsx';
 
-// Main Website Page Views
+// Main Website Page Views (HomePage eager; secondary routes code-split for fast mobile load)
 import { HomePage } from './pages/HomePage.tsx';
-import { ServicesIndexPage } from './pages/ServicesIndexPage.tsx';
-import { ServiceDetailPage } from './pages/ServiceDetailPage.tsx';
-import { AboutPage } from './pages/AboutPage.tsx';
-import { WorkPage } from './pages/WorkPage.tsx';
-import { InsightsPage } from './pages/InsightsPage.tsx';
-import { ContactPage } from './pages/ContactPage.tsx';
-import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage.tsx';
-import { TermsPage } from './pages/TermsPage.tsx';
+const ServicesIndexPage = lazy(() =>
+  import('./pages/ServicesIndexPage.tsx').then((m) => ({ default: m.ServicesIndexPage }))
+);
+const ServiceDetailPage = lazy(() =>
+  import('./pages/ServiceDetailPage.tsx').then((m) => ({ default: m.ServiceDetailPage }))
+);
+const AboutPage = lazy(() =>
+  import('./pages/AboutPage.tsx').then((m) => ({ default: m.AboutPage }))
+);
+const WorkPage = lazy(() =>
+  import('./pages/WorkPage.tsx').then((m) => ({ default: m.WorkPage }))
+);
+const InsightsPage = lazy(() =>
+  import('./pages/InsightsPage.tsx').then((m) => ({ default: m.InsightsPage }))
+);
+const ContactPage = lazy(() =>
+  import('./pages/ContactPage.tsx').then((m) => ({ default: m.ContactPage }))
+);
+const PrivacyPolicyPage = lazy(() =>
+  import('./pages/PrivacyPolicyPage.tsx').then((m) => ({ default: m.PrivacyPolicyPage }))
+);
+const TermsPage = lazy(() =>
+  import('./pages/TermsPage.tsx').then((m) => ({ default: m.TermsPage }))
+);
 
 // Dedicated Standalone Landing Page
-import { LandingPage } from './pages/LandingPage.tsx';
+const LandingPage = lazy(() =>
+  import('./pages/LandingPage.tsx').then((m) => ({ default: m.LandingPage }))
+);
 
 const AppContent: React.FC = () => {
   const location = useLocation();
@@ -93,11 +111,13 @@ const AppContent: React.FC = () => {
 
         {isLandingPage ? (
           /* Standalone Landing Page (/landing-page) — Own Header, No Footer */
-          <LandingPage
-            onOpenEnquiry={handleOpenEnquiry}
-            onSelectServiceForContact={handleSelectServiceForContact}
-            preselectedService={preselectedService}
-          />
+          <Suspense fallback={<div className="min-h-screen bg-[#10151D]" />}>
+            <LandingPage
+              onOpenEnquiry={handleOpenEnquiry}
+              onSelectServiceForContact={handleSelectServiceForContact}
+              preselectedService={preselectedService}
+            />
+          </Suspense>
         ) : (
           /* Main Website (appeereo.com / and all subpages) */
           <>
@@ -106,7 +126,8 @@ const AppContent: React.FC = () => {
 
             {/* Multi-Page Routes */}
             <main className="flex-1">
-              <Routes>
+              <Suspense fallback={<div className="min-h-screen bg-[#F6F8FB]" />}>
+                <Routes>
                 {/* Main Website Home Page */}
                 <Route
                   path="/"
@@ -158,6 +179,7 @@ const AppContent: React.FC = () => {
                 {/* Catch-all Fallback */}
                 <Route path="*" element={<Navigate to="/" replace />} />
               </Routes>
+              </Suspense>
             </main>
 
             {/* Main Website Footer */}

@@ -60,10 +60,10 @@ export const InstagramSection: React.FC = () => {
 
               {/* Top Category & Instagram Icon */}
               <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2 z-10">
-                <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-black/55 backdrop-blur-md text-white border border-white/15">
+                <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-black/75 text-white border border-white/15">
                   {post.category}
                 </span>
-                <span className="w-7 h-7 rounded-full bg-black/50 backdrop-blur-md flex items-center justify-center text-white border border-white/15 group-hover:bg-[#DD2A7B] transition-colors">
+                <span className="w-7 h-7 rounded-full bg-black/75 flex items-center justify-center text-white border border-white/15 group-hover:bg-[#DD2A7B] transition-colors">
                   <Instagram className="w-3.5 h-3.5" />
                 </span>
               </div>

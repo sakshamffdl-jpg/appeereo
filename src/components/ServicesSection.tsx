@@ -158,12 +158,12 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                   <div className="absolute inset-0 bg-gradient-to-t from-[#10151D] via-transparent to-black/20" />
 
                   {/* Category Pill Tag */}
-                  <span className="absolute top-3.5 left-3.5 px-3 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-black/60 text-white backdrop-blur-md border border-white/10">
+                  <span className="absolute top-3.5 left-3.5 px-3 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-black/75 text-white border border-white/10">
                     {service.categoryLabel}
                   </span>
 
                   {/* Service Number */}
-                  <span className="absolute top-3.5 right-3.5 text-xs font-bold text-white/90 bg-[#0870D5]/80 backdrop-blur-md px-2.5 py-1 rounded-md font-mono">
+                  <span className="absolute top-3.5 right-3.5 text-xs font-bold text-white/95 bg-[#0870D5]/90 px-2.5 py-1 rounded-md font-mono">
                     {service.number}
                   </span>
 

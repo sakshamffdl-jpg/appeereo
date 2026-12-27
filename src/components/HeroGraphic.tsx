@@ -147,6 +147,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
   };
 
   const handlePointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (e.pointerType !== 'mouse') return;
     if (
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -283,7 +284,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
                 className={`absolute z-20 min-w-[40px] min-h-[40px] px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-full flex items-center justify-center gap-1 sm:gap-1.5 text-[10px] sm:text-xs font-bold transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#82C1FF] ${
                   isSelected
                     ? 'bg-[#0870D5] text-white border border-[#82C1FF] shadow-[0_0_24px_rgba(39,140,255,0.65)] scale-105 sm:scale-110'
-                    : 'bg-[#131B26]/90 text-white/80 border border-white/20 hover:bg-[#1B283A] hover:text-white hover:border-[#6AB4FF]/60 backdrop-blur-md'
+                    : 'bg-[#131B26]/95 text-white/85 border border-white/20 hover:bg-[#1B283A] hover:text-white hover:border-[#6AB4FF]/60'
                 }`}
               >
                 <Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
@@ -388,7 +389,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
 
       {/* Mobile Interactive Deck (Zero overlap on <640px) */}
       <div className="grid grid-cols-1 gap-2.5 mt-4 sm:hidden">
-        <div className="flex items-center justify-between gap-2.5 p-3 rounded-xl bg-[#131A25]/90 border border-white/15 backdrop-blur-md shadow-lg">
+        <div className="flex items-center justify-between gap-2.5 p-3 rounded-xl bg-[#131A25]/95 border border-white/15 shadow-lg">
           <div className="flex items-center gap-2.5 min-w-0">
             <div className="w-9 h-9 rounded-lg bg-[#0870D5] flex items-center justify-center text-white shrink-0">
               <ActiveIcon className="w-4 h-4" />
@@ -422,7 +423,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
           )}
         </div>
 
-        <div className="flex items-center justify-between gap-2.5 p-3 rounded-xl bg-[#131A25]/90 border border-white/15 backdrop-blur-md shadow-lg">
+        <div className="flex items-center justify-between gap-2.5 p-3 rounded-xl bg-[#131A25]/95 border border-white/15 shadow-lg">
           <button
             type="button"
             onClick={() => setIsAutoCycling((v) => !v)}
