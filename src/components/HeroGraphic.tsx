@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import {
   ArrowUpRight,
   Search,
@@ -102,6 +102,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
   onSelectCategory,
   singlePageMode = false,
 }) => {
+  const navigate = useNavigate();
   const stageRef = useRef<HTMLDivElement | null>(null);
   const [activeIndex, setActiveIndex] = useState<number>(0);
   const [isAutoCycling, setIsAutoCycling] = useState<boolean>(true);
@@ -270,6 +271,11 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
                 onClick={() => {
                   handleSelectDiscipline(idx);
                   setIsAutoCycling(false);
+                  if (singlePageMode) {
+                    jumpToServiceSection();
+                  } else {
+                    navigate(`/services/${item.slug}`);
+                  }
                 }}
                 onMouseEnter={() => {
                   if (tilt.active) handleSelectDiscipline(idx);
