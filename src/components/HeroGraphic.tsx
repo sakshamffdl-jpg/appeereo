@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import {
   ArrowUpRight,
   Search,
@@ -38,7 +38,7 @@ const ORBITAL_DISCIPLINES: OrbitalDiscipline[] = [
     metricDesc: 'Avg. organic pipeline lift',
     category: 'search',
     slug: 'seo',
-    angleDeg: -60,
+    angleDeg: -90,
     icon: Search,
   },
   {
@@ -49,7 +49,7 @@ const ORBITAL_DISCIPLINES: OrbitalDiscipline[] = [
     metricDesc: 'Community engagement lift',
     category: 'creative',
     slug: 'social-media',
-    angleDeg: 0,
+    angleDeg: -30,
     icon: Share2,
   },
   {
@@ -60,7 +60,7 @@ const ORBITAL_DISCIPLINES: OrbitalDiscipline[] = [
     metricDesc: 'Bespoke visual identity',
     category: 'creative',
     slug: 'branding',
-    angleDeg: 60,
+    angleDeg: 30,
     icon: Palette,
   },
   {
@@ -71,7 +71,7 @@ const ORBITAL_DISCIPLINES: OrbitalDiscipline[] = [
     metricDesc: 'Average return on ad spend',
     category: 'search',
     slug: 'paid-advertising',
-    angleDeg: 120,
+    angleDeg: 90,
     icon: Target,
   },
   {
@@ -82,7 +82,7 @@ const ORBITAL_DISCIPLINES: OrbitalDiscipline[] = [
     metricDesc: 'Sub-second load velocity',
     category: 'web',
     slug: 'website-development',
-    angleDeg: 180,
+    angleDeg: 150,
     icon: Code2,
   },
   {
@@ -93,7 +93,7 @@ const ORBITAL_DISCIPLINES: OrbitalDiscipline[] = [
     metricDesc: 'Long-term retention lift',
     category: 'web',
     slug: 'content-strategy',
-    angleDeg: 240,
+    angleDeg: 210,
     icon: Zap,
   },
 ];
@@ -102,7 +102,6 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
   onSelectCategory,
   singlePageMode = false,
 }) => {
-  const navigate = useNavigate();
   const stageRef = useRef<HTMLDivElement | null>(null);
   const [activeIndex, setActiveIndex] = useState<number>(0);
   const [isAutoCycling, setIsAutoCycling] = useState<boolean>(true);
@@ -263,39 +262,59 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
             // 42% radius matches the 84% outer ring perfectly across all screen sizes
             const leftPct = 50 + 42 * Math.cos(rad);
             const topPct = 50 + 42 * Math.sin(rad);
+            const nodeStyle = {
+              left: `${leftPct}%`,
+              top: `${topPct}%`,
+              transform: 'translate(-50%, -50%) translateZ(40px)',
+            };
+            const nodeClass = `absolute z-40 min-w-[40px] min-h-[40px] px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-full flex items-center justify-center gap-1 sm:gap-1.5 text-[10px] sm:text-xs font-bold transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#82C1FF] ${
+              isSelected
+                ? 'bg-[#0870D5] text-white border border-[#82C1FF] shadow-[0_0_24px_rgba(39,140,255,0.65)] scale-105 sm:scale-110'
+                : 'bg-[#131B26]/95 text-white/85 border border-white/20 hover:bg-[#1B283A] hover:text-white hover:border-[#6AB4FF]/60'
+            }`;
+
+            if (singlePageMode) {
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => {
+                    handleSelectDiscipline(idx);
+                    setIsAutoCycling(false);
+                    jumpToServiceSection();
+                  }}
+                  onMouseEnter={() => {
+                    if (tilt.active) handleSelectDiscipline(idx);
+                  }}
+                  aria-label={`${item.title} (${item.metric})`}
+                  aria-pressed={isSelected}
+                  style={nodeStyle}
+                  className={nodeClass}
+                >
+                  <Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
+                  <span className="whitespace-nowrap">{item.shortLabel}</span>
+                </button>
+              );
+            }
 
             return (
-              <button
+              <Link
                 key={item.id}
-                type="button"
+                to={`/services/${item.slug}`}
                 onClick={() => {
                   handleSelectDiscipline(idx);
                   setIsAutoCycling(false);
-                  if (singlePageMode) {
-                    jumpToServiceSection();
-                  } else {
-                    navigate(`/services/${item.slug}`);
-                  }
                 }}
                 onMouseEnter={() => {
                   if (tilt.active) handleSelectDiscipline(idx);
                 }}
-                aria-label={`${item.title} (${item.metric})`}
-                aria-pressed={isSelected}
-                style={{
-                  left: `${leftPct}%`,
-                  top: `${topPct}%`,
-                  transform: 'translate(-50%, -50%) translateZ(24px)',
-                }}
-                className={`absolute z-20 min-w-[40px] min-h-[40px] px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-full flex items-center justify-center gap-1 sm:gap-1.5 text-[10px] sm:text-xs font-bold transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#82C1FF] ${
-                  isSelected
-                    ? 'bg-[#0870D5] text-white border border-[#82C1FF] shadow-[0_0_24px_rgba(39,140,255,0.65)] scale-105 sm:scale-110'
-                    : 'bg-[#131B26]/95 text-white/85 border border-white/20 hover:bg-[#1B283A] hover:text-white hover:border-[#6AB4FF]/60'
-                }`}
+                aria-label={`Open ${item.title} page`}
+                style={nodeStyle}
+                className={nodeClass}
               >
                 <Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
                 <span className="whitespace-nowrap">{item.shortLabel}</span>
-              </button>
+              </Link>
             );
           })}
 
@@ -326,8 +345,8 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
 
           {/* Desktop/Tablet Floating Card Top-Right (Hidden on <640px to prevent overlap) */}
           <div
-            className="hidden sm:flex absolute -top-1 -right-2 lg:-right-4 z-30 items-center gap-3 p-3.5 rounded-2xl bg-[#131A25]/92 border border-white/20 backdrop-blur-md shadow-2xl animate-float-card-top max-w-[235px]"
-            style={{ transform: 'translateZ(48px)' }}
+            className="hidden sm:flex absolute -top-4 -right-4 lg:-right-6 z-30 items-center gap-3 p-3.5 rounded-2xl bg-[#131A25]/92 border border-white/20 backdrop-blur-md shadow-2xl animate-float-card-top max-w-[215px]"
+            style={{ transform: 'translateZ(24px)' }}
           >
             <div className="w-9 h-9 rounded-xl bg-[#0870D5] flex items-center justify-center text-white shrink-0 shadow-sm">
               <ActiveIcon className="w-4 h-4" />
@@ -364,8 +383,8 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
 
           {/* Desktop/Tablet Floating Card Bottom-Left (Hidden on <640px to prevent overlap) */}
           <div
-            className="hidden sm:flex absolute -bottom-1 -left-2 lg:-left-4 z-30 items-center gap-3 p-3.5 rounded-2xl bg-[#131A25]/92 border border-white/20 backdrop-blur-md shadow-2xl animate-float-card-bottom max-w-[240px]"
-            style={{ transform: 'translateZ(48px)' }}
+            className="hidden sm:flex absolute -bottom-4 -left-4 lg:-left-6 z-30 items-center gap-3 p-3.5 rounded-2xl bg-[#131A25]/92 border border-white/20 backdrop-blur-md shadow-2xl animate-float-card-bottom max-w-[220px]"
+            style={{ transform: 'translateZ(24px)' }}
           >
             <button
               type="button"
