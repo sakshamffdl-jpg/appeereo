@@ -19,7 +19,7 @@ export const InstagramSection: React.FC = () => {
               <span>Instagram Feed · {instagramHandle}</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-['Space_Grotesk'] text-[#10151D] leading-[1.08] tracking-tight">
-              Follow Our <span className="text-[#0870D5]">Creative Journey</span>
+              Follow Our <span className="text-[#DC2626]">Creative Journey</span>
             </h2>
             <p className="text-[#687383] text-sm sm:text-base mt-3 max-w-xl">
               Explore our latest branding showcases, marketing tips, campaign visuals, and behind-the-scenes studio work.
@@ -70,7 +70,7 @@ export const InstagramSection: React.FC = () => {
 
               {/* Post Caption Content */}
               <div className="relative z-10 p-3.5 sm:p-5 space-y-1.5 text-white">
-                <h3 className="text-sm sm:text-base font-bold font-['Space_Grotesk'] leading-snug group-hover:text-[#82C1FF] transition-colors">
+                <h3 className="text-sm sm:text-base font-bold font-['Space_Grotesk'] leading-snug group-hover:text-[#FCA5A5] transition-colors">
                   {post.title}
                 </h3>
                 <p className="text-[11px] sm:text-xs text-white/80 line-clamp-2 leading-relaxed">
@@ -81,7 +81,7 @@ export const InstagramSection: React.FC = () => {
                     <Heart className="w-3 h-3 text-[#DD2A7B] fill-[#DD2A7B]" />
                     {post.likes}
                   </span>
-                  <span className="inline-flex items-center gap-0.5 text-[#82C1FF]">
+                  <span className="inline-flex items-center gap-0.5 text-[#FCA5A5]">
                     View Post <ArrowUpRight className="w-3 h-3" />
                   </span>
                 </div>

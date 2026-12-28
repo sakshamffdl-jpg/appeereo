@@ -100,7 +100,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
       {/* Top Breadcrumb */}
       <div className="container mx-auto px-4 sm:px-5 max-w-[1180px] pt-4 sm:pt-6 mb-5 sm:mb-8">
         <div className="flex items-center gap-2 text-xs font-semibold text-[#687383]">
-          <Link to="/" className="hover:text-[#0870D5] transition-colors">
+          <Link to="/" className="hover:text-[#DC2626] transition-colors">
             Home
           </Link>
           <span>/</span>
@@ -110,7 +110,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
 
       {/* Hero Manifesto */}
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-12 sm:mb-16">
-        <div className="rounded-3xl bg-[#0870D5] text-white p-6 sm:p-12 lg:p-14 relative overflow-hidden shadow-2xl">
+        <div className="rounded-3xl bg-[#DC2626] text-white p-6 sm:p-12 lg:p-14 relative overflow-hidden shadow-2xl">
           <span
             className="hidden sm:block absolute -right-8 -bottom-24 text-[360px] font-black font-['Space_Grotesk'] text-white/5 pointer-events-none select-none leading-none"
             aria-hidden="true"
@@ -125,7 +125,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
                 alt="Appeereo Official Monogram"
                 className="w-10 h-10 sm:w-12 sm:h-12 object-contain shrink-0 drop-shadow-[0_4px_16px_rgba(255,255,255,0.35)]"
               />
-              <div className="inline-flex items-center gap-2.5 text-[#C5E4FF] text-xs font-bold tracking-[2px] uppercase">
+              <div className="inline-flex items-center gap-2.5 text-[#FECACA] text-xs font-bold tracking-[2px] uppercase">
                 <span className="w-4 h-[2px] bg-current inline-block" />
                 About Appeereo Marketing
               </div>
@@ -133,7 +133,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
 
             <h1 className="text-[28px] sm:text-5xl lg:text-6xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight">
               Where Creative Minds Meet{' '}
-              <span className="text-[#B9E0FF]">Digital Innovation</span>
+              <span className="text-[#FECACA]">Digital Innovation</span>
             </h1>
 
             <div className="space-y-4 text-white/90 text-sm sm:text-base leading-relaxed">
@@ -168,7 +168,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[48px] px-8 py-3.5 rounded-full font-bold text-[#10151D] bg-white hover:bg-[#F6F8FB] hover:shadow-xl hover:-translate-y-0.5 transition-all cursor-pointer text-sm active:scale-[0.99]"
               >
                 <span>Start a Conversation</span>
-                <ArrowUpRight className="w-4 h-4 text-[#0870D5]" />
+                <ArrowUpRight className="w-4 h-4 text-[#DC2626]" />
               </button>
               <Link
                 to="/services"
@@ -185,7 +185,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-12 sm:mb-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white rounded-3xl p-6 sm:p-10 lg:p-12 border border-[rgba(16,21,29,0.12)] shadow-sm">
           <div className="lg:col-span-7 space-y-4">
-            <div className="inline-flex items-center gap-2 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase">
+            <div className="inline-flex items-center gap-2 text-[#DC2626] text-xs font-bold tracking-[2px] uppercase">
               <Compass className="w-4 h-4" />
               <span>Methodology</span>
             </div>
@@ -228,7 +228,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
       {/* What We Do */}
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-12 sm:mb-16">
         <div className="max-w-2xl mb-8 sm:mb-12">
-          <div className="text-xs font-bold uppercase tracking-widest text-[#0870D5] mb-2">
+          <div className="text-xs font-bold uppercase tracking-widest text-[#DC2626] mb-2">
             Capabilities
           </div>
           <h2 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -247,22 +247,22 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
               <Link
                 key={item.title}
                 to={`/services/${item.slug}`}
-                className="group bg-white rounded-2xl p-6 border border-[rgba(16,21,29,0.12)] shadow-xs hover:-translate-y-1 hover:border-[#0870D5]/50 hover:shadow-lg transition-all flex flex-col justify-between space-y-4"
+                className="group bg-white rounded-2xl p-6 border border-[rgba(16,21,29,0.12)] shadow-xs hover:-translate-y-1 hover:border-[#DC2626]/50 hover:shadow-lg transition-all flex flex-col justify-between space-y-4"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
-                    <div className="w-11 h-11 rounded-xl bg-[#EAF4FF] text-[#0870D5] flex items-center justify-center group-hover:bg-[#0870D5] group-hover:text-white transition-colors">
+                    <div className="w-11 h-11 rounded-xl bg-[#FEF2F2] text-[#DC2626] flex items-center justify-center group-hover:bg-[#DC2626] group-hover:text-white transition-colors">
                       <Icon className="w-5 h-5" />
                     </div>
-                    <span className="text-xs font-mono font-bold text-[#0870D5]">{item.num}</span>
+                    <span className="text-xs font-mono font-bold text-[#DC2626]">{item.num}</span>
                   </div>
-                  <h3 className="text-lg sm:text-xl font-bold font-['Space_Grotesk'] text-[#10151D] group-hover:text-[#0870D5] transition-colors">
+                  <h3 className="text-lg sm:text-xl font-bold font-['Space_Grotesk'] text-[#10151D] group-hover:text-[#DC2626] transition-colors">
                     {item.num} {item.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-[#687383] leading-relaxed">{item.desc}</p>
                 </div>
 
-                <div className="pt-3 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#0870D5]">
+                <div className="pt-3 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#DC2626]">
                   <span>Explore Service</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </div>
@@ -276,7 +276,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-12 sm:mb-16">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="rounded-3xl bg-white p-6 sm:p-9 border border-[rgba(16,21,29,0.12)] shadow-sm space-y-3">
-            <div className="w-11 h-11 rounded-xl bg-[#EAF4FF] text-[#0870D5] flex items-center justify-center">
+            <div className="w-11 h-11 rounded-xl bg-[#FEF2F2] text-[#DC2626] flex items-center justify-center">
               <Target className="w-5 h-5" />
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -292,7 +292,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
           </div>
 
           <div className="rounded-3xl bg-white p-6 sm:p-9 border border-[rgba(16,21,29,0.12)] shadow-sm space-y-3">
-            <div className="w-11 h-11 rounded-xl bg-[#EAF4FF] text-[#0870D5] flex items-center justify-center">
+            <div className="w-11 h-11 rounded-xl bg-[#FEF2F2] text-[#DC2626] flex items-center justify-center">
               <Sparkles className="w-5 h-5" />
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -312,7 +312,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
       {/* Why Choose Appeereo? */}
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-12 sm:mb-16">
         <div className="max-w-3xl mb-8 sm:mb-10 space-y-2">
-          <div className="text-xs font-bold uppercase tracking-widest text-[#0870D5]">
+          <div className="text-xs font-bold uppercase tracking-widest text-[#DC2626]">
             Our Difference
           </div>
           <h2 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -332,9 +332,9 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
             return (
               <div
                 key={item.title}
-                className="p-5 sm:p-6 rounded-2xl bg-white border border-[rgba(16,21,29,0.12)] shadow-xs hover:-translate-y-1 hover:border-[#0870D5]/50 transition-all space-y-3"
+                className="p-5 sm:p-6 rounded-2xl bg-white border border-[rgba(16,21,29,0.12)] shadow-xs hover:-translate-y-1 hover:border-[#DC2626]/50 transition-all space-y-3"
               >
-                <div className="w-10 h-10 rounded-xl bg-[#EAF4FF] text-[#0870D5] flex items-center justify-center">
+                <div className="w-10 h-10 rounded-xl bg-[#FEF2F2] text-[#DC2626] flex items-center justify-center">
                   <Icon className="w-5 h-5" />
                 </div>
                 <h3 className="text-base font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -362,14 +362,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenEnquiry }) => {
             Your ideas deserve the right strategy, your brand deserves the right identity, and your
             business deserves the opportunity to grow.
           </p>
-          <p className="text-[#82C1FF] text-xs sm:text-sm font-bold tracking-wide">
+          <p className="text-[#FCA5A5] text-xs sm:text-sm font-bold tracking-wide">
             Appeereo – Where Creative Minds Meet Digital Innovation.
           </p>
           <div className="pt-2">
             <button
               type="button"
               onClick={() => onOpenEnquiry('About Page CTA')}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-bold text-white bg-[#0870D5] hover:bg-[#005FBD] transition-all shadow-md shadow-[#0870D5]/25 cursor-pointer text-sm active:scale-[0.99]"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] transition-all shadow-md shadow-[#DC2626]/25 cursor-pointer text-sm active:scale-[0.99]"
             >
               <span>Schedule Discovery Call</span>
               <ArrowUpRight className="w-4 h-4" />

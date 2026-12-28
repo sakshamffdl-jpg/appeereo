@@ -38,12 +38,12 @@ export const FaqSection: React.FC = () => {
       <div className="container mx-auto px-4 sm:px-5 max-w-[920px]">
         {/* Header */}
         <div className="text-center max-w-xl mx-auto mb-9 sm:mb-14">
-          <div className="inline-flex items-center gap-2 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-3">
+          <div className="inline-flex items-center gap-2 text-[#DC2626] text-xs font-bold tracking-[2px] uppercase mb-3">
             <HelpCircle className="w-4 h-4" />
             FREQUENTLY ASKED QUESTIONS
           </div>
           <h2 className="text-3xl sm:text-5xl font-bold font-['Space_Grotesk'] text-[#10151D] tracking-tight">
-            Everything you need <span className="text-[#0870D5]">to know.</span>
+            Everything you need <span className="text-[#DC2626]">to know.</span>
           </h2>
           <p className="text-[#687383] text-sm sm:text-base mt-3">
             Information on how we work and how we help to further develop your business using
@@ -60,7 +60,7 @@ export const FaqSection: React.FC = () => {
                 key={idx}
                 className={`rounded-2xl border transition-all duration-200 overflow-hidden ${
                   isOpen
-                    ? 'border-[#0870D5] bg-[#F9FBFE] shadow-sm'
+                    ? 'border-[#DC2626] bg-[#FFF8F8] shadow-sm'
                     : 'border-[rgba(16,21,29,0.12)] bg-white hover:border-gray-300'
                 }`}
               >
@@ -75,7 +75,7 @@ export const FaqSection: React.FC = () => {
                   </span>
                   <div
                     className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-transform duration-200 ${
-                      isOpen ? 'rotate-180 bg-[#0870D5] text-white' : 'bg-gray-100 text-[#687383]'
+                      isOpen ? 'rotate-180 bg-[#DC2626] text-white' : 'bg-gray-100 text-[#687383]'
                     }`}
                   >
                     <ChevronDown className="w-4 h-4" />
@@ -83,7 +83,7 @@ export const FaqSection: React.FC = () => {
                 </button>
 
                 {isOpen && (
-                  <div className="px-4 sm:px-6 pb-4 sm:pb-6 pt-0 text-sm sm:text-base text-[#687383] leading-relaxed border-t border-blue-50/50 mt-1">
+                  <div className="px-4 sm:px-6 pb-4 sm:pb-6 pt-0 text-sm sm:text-base text-[#687383] leading-relaxed border-t border-red-50/50 mt-1">
                     {faq.answer}
                   </div>
                 )}

@@ -45,14 +45,14 @@ export const LandingNavbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
           <img
             src="/assets/aistudio/logo-white-transparent.png"
             alt="Appeereo Marketing Logo"
-            className="h-7 w-7 sm:h-8 sm:w-8 object-contain group-hover:scale-105 transition-transform shrink-0 drop-shadow-[0_2px_10px_rgba(39,140,255,0.45)]"
+            className="h-7 w-7 sm:h-8 sm:w-8 object-contain group-hover:scale-105 transition-transform shrink-0 drop-shadow-[0_2px_10px_rgba(239, 68, 68,0.45)]"
           />
           <span className="flex items-center gap-1.5 sm:gap-2">
             <span className="tracking-tight text-sm sm:text-lg font-bold font-['Space_Grotesk'] text-white whitespace-nowrap">
               Appeereo <span className="hidden sm:inline">Marketing</span>
             </span>
             <span
-              className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#278CFF] shadow-[0_0_8px_#278CFF] inline-block shrink-0"
+              className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#EF4444] shadow-[0_0_8px_#EF4444] inline-block shrink-0"
               aria-hidden="true"
             />
           </span>
@@ -75,7 +75,7 @@ export const LandingNavbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
           <button
             type="button"
             onClick={onOpenEnquiry}
-            className="inline-flex items-center justify-center gap-1 sm:gap-1.5 px-3 sm:px-6 py-1.5 sm:py-2.5 rounded-full text-[11px] sm:text-xs font-bold text-white bg-gradient-to-r from-[#0870D5] to-[#278CFF] hover:brightness-110 hover:-translate-y-0.5 active:scale-[0.98] transition-all shadow-[0_0_24px_rgba(39,140,255,0.4)] whitespace-nowrap cursor-pointer"
+            className="inline-flex items-center justify-center gap-1 sm:gap-1.5 px-3 sm:px-6 py-1.5 sm:py-2.5 rounded-full text-[11px] sm:text-xs font-bold text-white bg-gradient-to-r from-[#DC2626] to-[#EF4444] hover:brightness-110 hover:-translate-y-0.5 active:scale-[0.98] transition-all shadow-[0_0_24px_rgba(239, 68, 68,0.4)] whitespace-nowrap cursor-pointer"
           >
             <span>Let's Talk</span>
             <ArrowRight className="w-3.5 h-3.5 shrink-0" />

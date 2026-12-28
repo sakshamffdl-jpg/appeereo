@@ -169,11 +169,11 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
       {/* Top Breadcrumb & Back Link */}
       <div className="container mx-auto px-4 sm:px-5 max-w-[1180px] pt-4 sm:pt-6 mb-5 sm:mb-8">
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-semibold text-[#687383]">
-          <Link to="/" className="hover:text-[#0870D5] transition-colors">
+          <Link to="/" className="hover:text-[#DC2626] transition-colors">
             Home
           </Link>
           <span>/</span>
-          <Link to="/services" className="hover:text-[#0870D5] transition-colors">
+          <Link to="/services" className="hover:text-[#DC2626] transition-colors">
             Services
           </Link>
           <span>/</span>
@@ -186,14 +186,14 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
         <div className="rounded-3xl bg-[#10151D] text-white p-5 sm:p-14 border border-white/10 shadow-2xl relative overflow-hidden">
           {/* Subtle background glow */}
           <div
-            className="absolute top-0 right-0 w-96 h-96 bg-[#0870D5]/20 rounded-full blur-3xl pointer-events-none"
+            className="absolute top-0 right-0 w-96 h-96 bg-[#DC2626]/20 rounded-full blur-3xl pointer-events-none"
             aria-hidden="true"
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-10 items-center relative z-10">
             <div className="lg:col-span-7 space-y-4 sm:space-y-6">
               <div className="flex flex-wrap items-center gap-3">
-                <span className="px-3 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-white/10 text-[#82C1FF] border border-white/15">
+                <span className="px-3 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-white/10 text-[#FCA5A5] border border-white/15">
                   {service.categoryLabel}
                 </span>
                 <span className="text-xs font-mono text-white/60">{service.number}</span>
@@ -203,7 +203,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                 {service.title}
               </h1>
 
-              <p className="text-base sm:text-xl text-[#82C1FF] font-medium leading-relaxed">
+              <p className="text-base sm:text-xl text-[#FCA5A5] font-medium leading-relaxed">
                 {service.tagline}
               </p>
 
@@ -215,7 +215,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                 <button
                   type="button"
                   onClick={() => onOpenEnquiry(service.title)}
-                  className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-bold text-white bg-[#0870D5] hover:bg-[#005FBD] transition-all shadow-md shadow-[#0870D5]/25 cursor-pointer text-sm active:scale-[0.99]"
+                  className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] transition-all shadow-md shadow-[#DC2626]/25 cursor-pointer text-sm active:scale-[0.99]"
                 >
                   <span>Inquire for {service.title}</span>
                   <ArrowUpRight className="w-4 h-4" />
@@ -240,7 +240,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                       {service.metrics}
                     </div>
                   </div>
-                  <span className="text-[11px] sm:text-xs font-semibold text-[#82C1FF] max-w-[130px] text-right">
+                  <span className="text-[11px] sm:text-xs font-semibold text-[#FCA5A5] max-w-[130px] text-right">
                     {service.metricsLabel}
                   </span>
                 </div>
@@ -254,7 +254,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
       {service.subServices && service.subServices.length > 0 && (
         <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-14 sm:mb-20">
           <div className="mb-8 sm:mb-10">
-            <div className="text-xs font-bold uppercase tracking-widest text-[#0870D5] mb-2">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#DC2626] mb-2">
               Services
             </div>
             <h2 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -266,13 +266,13 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
             {service.subServices.map((sub, idx) => (
               <article
                 key={idx}
-                className="bg-white rounded-2xl p-5 sm:p-6 border border-[rgba(16,21,29,0.12)] shadow-xs hover:border-[#0870D5]/40 hover:shadow-md transition-all space-y-2.5"
+                className="bg-white rounded-2xl p-5 sm:p-6 border border-[rgba(16,21,29,0.12)] shadow-xs hover:border-[#DC2626]/40 hover:shadow-md transition-all space-y-2.5"
               >
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="text-lg font-bold font-['Space_Grotesk'] text-[#10151D]">
                     {sub.title}
                   </h3>
-                  <span className="text-xs font-mono font-bold text-[#0870D5] bg-[#EAF4FF] px-2 py-0.5 rounded-md">
+                  <span className="text-xs font-mono font-bold text-[#DC2626] bg-[#FEF2F2] px-2 py-0.5 rounded-md">
                     0{idx + 1}
                   </span>
                 </div>
@@ -289,7 +289,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-14 sm:mb-20">
         {service.processDescription && (
           <div className="mb-8 sm:mb-10 rounded-3xl bg-[#10151D] text-white p-6 sm:p-10 border border-white/10 shadow-xl">
-            <div className="text-xs font-bold uppercase tracking-widest text-[#82C1FF] mb-2">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#FCA5A5] mb-2">
               Workflow
             </div>
             <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white mb-3">
@@ -305,7 +305,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
           {/* Why Appeereo / Capabilities */}
           <div className="bg-white rounded-3xl p-5 sm:p-10 border border-[rgba(16,21,29,0.12)] shadow-sm space-y-5 sm:space-y-6">
             <div>
-              <div className="text-xs font-bold uppercase tracking-widest text-[#0870D5] mb-2">
+              <div className="text-xs font-bold uppercase tracking-widest text-[#DC2626] mb-2">
                 {service.whyTitle || 'Why Appeereo?'}
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -316,7 +316,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
             <div className="space-y-3.5">
               {service.features.map((feature, idx) => (
                 <div key={idx} className="flex items-start gap-3 p-3 rounded-xl bg-[#F6F8FB]">
-                  <CheckCircle2 className="w-5 h-5 text-[#0870D5] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="w-5 h-5 text-[#DC2626] shrink-0 mt-0.5" />
                   <span className="text-sm font-medium text-[#262C36] leading-relaxed">
                     {feature}
                   </span>
@@ -329,7 +329,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
           <div className="bg-white rounded-3xl p-5 sm:p-10 border border-[rgba(16,21,29,0.12)] shadow-sm space-y-5 sm:space-y-6 flex flex-col justify-between">
             <div className="space-y-6">
               <div>
-                <div className="text-xs font-bold uppercase tracking-widest text-[#0870D5] mb-2">
+                <div className="text-xs font-bold uppercase tracking-widest text-[#DC2626] mb-2">
                   Accountability & Assets
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -341,9 +341,9 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                 {service.deliverables.map((deliv, idx) => (
                   <div
                     key={idx}
-                    className="flex items-start gap-3 p-3.5 rounded-xl border border-blue-100 bg-blue-50/40"
+                    className="flex items-start gap-3 p-3.5 rounded-xl border border-red-100 bg-red-50/40"
                   >
-                    <Layers className="w-5 h-5 text-[#0870D5] shrink-0 mt-0.5" />
+                    <Layers className="w-5 h-5 text-[#DC2626] shrink-0 mt-0.5" />
                     <span className="text-sm font-semibold text-[#10151D] leading-relaxed">
                       {deliv}
                     </span>
@@ -372,7 +372,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
       {/* Pricing & Packages Section */}
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-14 sm:mb-20">
         <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-12">
-          <div className="text-xs font-bold uppercase tracking-widest text-[#0870D5] mb-2">
+          <div className="text-xs font-bold uppercase tracking-widest text-[#DC2626] mb-2">
             Investment Structure
           </div>
           <h2 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -389,13 +389,13 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
               key={idx}
               className={`rounded-3xl p-5 md:p-5 lg:p-8 flex flex-col justify-between transition-all duration-300 ${
                 tier.isPopular
-                  ? 'bg-[#10151D] text-white shadow-2xl border-2 border-[#0870D5] relative scale-100 lg:-translate-y-2'
+                  ? 'bg-[#10151D] text-white shadow-2xl border-2 border-[#DC2626] relative scale-100 lg:-translate-y-2'
                   : 'bg-white text-[#10151D] border border-[rgba(16,21,29,0.12)] shadow-sm'
               }`}
             >
               <div>
                 {tier.isPopular && (
-                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#0870D5] text-white mb-4">
+                  <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#DC2626] text-white mb-4">
                     <Sparkles className="w-3 h-3 text-amber-300" />
                     Recommended Choice
                   </div>
@@ -419,7 +419,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                 <div className="space-y-3 mb-8">
                   <div
                     className={`text-xs font-bold uppercase tracking-wider ${
-                      tier.isPopular ? 'text-[#82C1FF]' : 'text-[#0870D5]'
+                      tier.isPopular ? 'text-[#FCA5A5]' : 'text-[#DC2626]'
                     }`}
                   >
                     Included In This Tier:
@@ -428,7 +428,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                     <div key={hIdx} className="flex items-start gap-2.5 text-xs">
                       <CheckCircle2
                         className={`w-4 h-4 shrink-0 mt-0.5 ${
-                          tier.isPopular ? 'text-[#82C1FF]' : 'text-[#0870D5]'
+                          tier.isPopular ? 'text-[#FCA5A5]' : 'text-[#DC2626]'
                         }`}
                       />
                       <span className={tier.isPopular ? 'text-white/85' : 'text-[#262C36]'}>
@@ -444,8 +444,8 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                 onClick={() => onOpenEnquiry(`${service.title} (${tier.name} Tier)`)}
                 className={`w-full py-3.5 px-5 rounded-full font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all cursor-pointer shadow-md ${
                   tier.isPopular
-                    ? 'bg-[#0870D5] hover:bg-[#005FBD] text-white shadow-[#0870D5]/30'
-                    : 'bg-[#F6F8FB] hover:bg-[#0870D5] text-[#0870D5] hover:text-white border border-gray-200'
+                    ? 'bg-[#DC2626] hover:bg-[#B91C1C] text-white shadow-[#DC2626]/30'
+                    : 'bg-[#F6F8FB] hover:bg-[#DC2626] text-[#DC2626] hover:text-white border border-gray-200'
                 }`}
               >
                 <span>Select {tier.name}</span>
@@ -462,7 +462,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
           {/* FAQ Accordion */}
           <div className="lg:col-span-6 space-y-5 sm:space-y-6">
             <div>
-              <div className="inline-flex items-center gap-2 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-2">
+              <div className="inline-flex items-center gap-2 text-[#DC2626] text-xs font-bold tracking-[2px] uppercase mb-2">
                 <HelpCircle className="w-4 h-4" />
                 Frequently Asked
               </div>
@@ -489,7 +489,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                       </span>
                       <ChevronDown
                         className={`w-4 h-4 text-gray-500 shrink-0 transition-transform ${
-                          isOpen ? 'rotate-180 text-[#0870D5]' : ''
+                          isOpen ? 'rotate-180 text-[#DC2626]' : ''
                         }`}
                       />
                     </button>
@@ -518,7 +518,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                 className={`mb-4 p-3.5 rounded-xl text-xs flex items-center gap-2 border ${
                   isSuccess
                     ? 'bg-emerald-500/20 border-emerald-500/40 text-emerald-300'
-                    : 'bg-blue-500/20 border-blue-500/40 text-blue-200'
+                    : 'bg-red-500/20 border-red-500/40 text-red-200'
                 }`}
               >
                 <span>{statusMessage}</span>
@@ -547,7 +547,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                         ? 'border-rose-400 focus:border-rose-400'
                         : touched.name && !errors.name
                         ? 'border-emerald-400'
-                        : 'border-white/15 focus:border-[#64B4FF]'
+                        : 'border-white/15 focus:border-[#F87171]'
                     }`}
                   />
                   {touched.name && errors.name && (
@@ -573,7 +573,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                         ? 'border-rose-400 focus:border-rose-400'
                         : touched.email && !errors.email
                         ? 'border-emerald-400'
-                        : 'border-white/15 focus:border-[#64B4FF]'
+                        : 'border-white/15 focus:border-[#F87171]'
                     }`}
                   />
                   {touched.email && errors.email && (
@@ -607,7 +607,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                       ? 'border-rose-400 focus:border-rose-400'
                       : touched.mobile && !errors.mobile
                       ? 'border-emerald-400'
-                      : 'border-white/15 focus:border-[#64B4FF]'
+                      : 'border-white/15 focus:border-[#F87171]'
                   }`}
                 />
                 {touched.mobile && errors.mobile && (
@@ -638,7 +638,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
                       ? 'border-rose-400 focus:border-rose-400'
                       : touched.message && !errors.message
                       ? 'border-emerald-400'
-                      : 'border-white/15 focus:border-[#64B4FF]'
+                      : 'border-white/15 focus:border-[#F87171]'
                   }`}
                 />
                 {touched.message && errors.message && (
@@ -652,7 +652,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full sm:w-auto px-7 py-3 rounded-xl font-bold text-white bg-[#0870D5] hover:bg-[#005FBD] disabled:opacity-60 transition-all shadow-md shadow-[#0870D5]/25 flex items-center justify-center gap-2 cursor-pointer text-sm active:scale-[0.99]"
+                className="w-full sm:w-auto px-7 py-3 rounded-xl font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] disabled:opacity-60 transition-all shadow-md shadow-[#DC2626]/25 flex items-center justify-center gap-2 cursor-pointer text-sm active:scale-[0.99]"
               >
                 {isSubmitting ? (
                   <span>Saving to Database...</span>
@@ -671,7 +671,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
       {/* Service CTA Banner */}
       {service.ctaBanner && (
         <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-14 sm:mb-16">
-          <div className="rounded-3xl bg-[#0870D5] text-white p-6 sm:p-10 lg:p-12 shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="rounded-3xl bg-[#DC2626] text-white p-6 sm:p-10 lg:p-12 shadow-xl flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="space-y-2 max-w-2xl">
               <h2 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk'] text-white">
                 {service.ctaBanner.title}
@@ -686,7 +686,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
               className="inline-flex items-center justify-center gap-2 min-h-[46px] px-6 py-3 rounded-full bg-white text-[#10151D] hover:bg-[#F6F8FB] font-bold text-xs sm:text-sm transition-all shadow-lg cursor-pointer whitespace-nowrap shrink-0"
             >
               <span>Get Started</span>
-              <ArrowUpRight className="w-4 h-4 text-[#0870D5]" />
+              <ArrowUpRight className="w-4 h-4 text-[#DC2626]" />
             </button>
           </div>
         </section>
@@ -701,7 +701,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
             </h3>
             <Link
               to="/services"
-              className="text-xs sm:text-sm font-bold text-[#0870D5] hover:underline flex items-center gap-1 self-start sm:self-auto"
+              className="text-xs sm:text-sm font-bold text-[#DC2626] hover:underline flex items-center gap-1 self-start sm:self-auto"
             >
               <span>View All Services</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -713,18 +713,18 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({ onOpenEnqu
               <Link
                 key={other.id}
                 to={`/services/${other.slug}`}
-                className="group bg-white p-6 rounded-2xl border border-[rgba(16,21,29,0.12)] hover:-translate-y-1 hover:border-[#0870D5]/50 transition-all flex flex-col justify-between"
+                className="group bg-white p-6 rounded-2xl border border-[rgba(16,21,29,0.12)] hover:-translate-y-1 hover:border-[#DC2626]/50 transition-all flex flex-col justify-between"
               >
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#0870D5]">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#DC2626]">
                     {other.number}
                   </span>
-                  <h4 className="text-lg font-bold font-['Space_Grotesk'] text-[#10151D] group-hover:text-[#0870D5] transition-colors mt-1 mb-2">
+                  <h4 className="text-lg font-bold font-['Space_Grotesk'] text-[#10151D] group-hover:text-[#DC2626] transition-colors mt-1 mb-2">
                     {other.title}
                   </h4>
                   <p className="text-xs text-[#687383] line-clamp-2">{other.description}</p>
                 </div>
-                <div className="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#0870D5]">
+                <div className="mt-4 pt-3 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-[#DC2626]">
                   <span>View Details</span>
                   <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </div>

@@ -150,12 +150,12 @@ export const CustomCursor: React.FC = () => {
         <div
           className={`transition-all duration-200 ease-out flex items-center justify-center ${
             hoverType === 'input'
-              ? 'w-1 h-5 bg-[#278CFF] rounded-full shadow-[0_0_10px_#0870D5]'
+              ? 'w-1 h-5 bg-[#EF4444] rounded-full shadow-[0_0_10px_#DC2626]'
               : hoverType === 'button'
-              ? 'w-3.5 h-3.5 bg-gradient-to-br from-[#278CFF] to-[#0870D5] rounded-full scale-125 shadow-[0_0_14px_4px_rgba(39,140,255,0.7)]'
+              ? 'w-3.5 h-3.5 bg-gradient-to-br from-[#EF4444] to-[#DC2626] rounded-full scale-125 shadow-[0_0_14px_4px_rgba(239, 68, 68,0.7)]'
               : hoverType === 'card'
-              ? 'w-2.5 h-2.5 bg-white rounded-full shadow-[0_0_12px_#278CFF]'
-              : 'w-2 h-2 bg-[#278CFF] rounded-full shadow-[0_0_10px_#0870D5]'
+              ? 'w-2.5 h-2.5 bg-white rounded-full shadow-[0_0_12px_#EF4444]'
+              : 'w-2 h-2 bg-[#EF4444] rounded-full shadow-[0_0_10px_#DC2626]'
           } ${isMouseDown ? 'scale-75' : ''}`}
         >
           {/* Micro arrow indicator when hovering buttons */}
@@ -179,19 +179,19 @@ export const CustomCursor: React.FC = () => {
         <div
           className={`rounded-full transition-all duration-300 ease-out border backdrop-blur-[0.5px] ${
             hoverType === 'button'
-              ? 'w-14 h-14 border-[#278CFF] bg-[#0870D5]/15 shadow-[0_0_24px_rgba(8,112,213,0.35)] scale-110'
+              ? 'w-14 h-14 border-[#EF4444] bg-[#DC2626]/15 shadow-[0_0_24px_rgba(220, 38, 38,0.35)] scale-110'
               : hoverType === 'card'
               ? 'w-16 h-16 border-white/60 bg-white/10 shadow-[0_0_20px_rgba(255,255,255,0.2)]'
               : hoverType === 'input'
-              ? 'w-9 h-9 border-[#278CFF]/40 bg-transparent'
-              : 'w-9 h-9 border-[#0870D5]/60 bg-[#0870D5]/5 shadow-[0_0_12px_rgba(8,112,213,0.2)]'
+              ? 'w-9 h-9 border-[#EF4444]/40 bg-transparent'
+              : 'w-9 h-9 border-[#DC2626]/60 bg-[#DC2626]/5 shadow-[0_0_12px_rgba(220, 38, 38,0.2)]'
           } ${isMouseDown ? 'scale-90 opacity-80' : ''}`}
         >
           {/* Subtle micro crosshair ticks */}
-          <span className="absolute -top-1 left-1/2 -translate-x-1/2 w-0.5 h-1 bg-[#278CFF]/50 rounded-full" />
-          <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-0.5 h-1 bg-[#278CFF]/50 rounded-full" />
-          <span className="absolute top-1/2 -left-1 -translate-y-1/2 w-1 h-0.5 bg-[#278CFF]/50 rounded-full" />
-          <span className="absolute top-1/2 -right-1 -translate-y-1/2 w-1 h-0.5 bg-[#278CFF]/50 rounded-full" />
+          <span className="absolute -top-1 left-1/2 -translate-x-1/2 w-0.5 h-1 bg-[#EF4444]/50 rounded-full" />
+          <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-0.5 h-1 bg-[#EF4444]/50 rounded-full" />
+          <span className="absolute top-1/2 -left-1 -translate-y-1/2 w-1 h-0.5 bg-[#EF4444]/50 rounded-full" />
+          <span className="absolute top-1/2 -right-1 -translate-y-1/2 w-1 h-0.5 bg-[#EF4444]/50 rounded-full" />
         </div>
       </div>
     </>

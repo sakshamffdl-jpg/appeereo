@@ -215,7 +215,7 @@ export const ContactPage: React.FC = () => {
       {/* Top Breadcrumb */}
       <div className="container mx-auto px-4 sm:px-5 max-w-[1180px] pt-4 sm:pt-6 mb-5 sm:mb-8">
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-[#687383]">
-          <Link to="/" className="hover:text-[#0870D5] transition-colors">
+          <Link to="/" className="hover:text-[#DC2626] transition-colors">
             Home
           </Link>
           <span aria-hidden="true">/</span>
@@ -225,13 +225,13 @@ export const ContactPage: React.FC = () => {
 
       {/* Header */}
       <section className="container mx-auto px-4 sm:px-5 max-w-3xl mb-10 sm:mb-14 text-center">
-        <div className="inline-flex items-center gap-2 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-3 sm:mb-4">
+        <div className="inline-flex items-center gap-2 text-[#DC2626] text-xs font-bold tracking-[2px] uppercase mb-3 sm:mb-4">
           <span className="w-4 h-[2px] bg-current inline-block" />
           Direct Agency Connection
         </div>
         <h1 className="text-3xl sm:text-6xl font-bold font-['Space_Grotesk'] text-[#10151D] tracking-tight leading-[1.06]">
           Let's Engineer Your <br className="hidden sm:inline" />
-          <span className="text-[#0870D5]">Next Growth Chapter.</span>
+          <span className="text-[#DC2626]">Next Growth Chapter.</span>
         </h1>
         <p className="text-[#687383] text-sm sm:text-lg mt-4 sm:mt-5 leading-relaxed">
           Have a question or ready to scale your brand? Complete the project enquiry form below.
@@ -246,13 +246,13 @@ export const ContactPage: React.FC = () => {
             {/* Left Column: Direct Communication Hub */}
             <div className="lg:col-span-5 flex flex-col justify-between space-y-6 sm:space-y-8">
               <div className="space-y-4">
-                <div className="inline-flex items-center gap-2 text-[#82C1FF] text-xs font-bold tracking-[2px] uppercase">
+                <div className="inline-flex items-center gap-2 text-[#FCA5A5] text-xs font-bold tracking-[2px] uppercase">
                   Fast Track Communications
                 </div>
 
                 <h2 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk'] leading-tight">
                   Reach Out Directly. <br />
-                  <span className="text-[#82C1FF]">We respond within 2 hours.</span>
+                  <span className="text-[#FCA5A5]">We respond within 2 hours.</span>
                 </h2>
 
                 <p className="text-white/70 text-sm leading-relaxed">
@@ -289,7 +289,7 @@ export const ContactPage: React.FC = () => {
                     className="p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all flex items-center justify-between gap-2 group"
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      <div className="w-10 h-10 rounded-xl bg-[#0870D5] flex items-center justify-center text-white shrink-0 shadow-sm">
+                      <div className="w-10 h-10 rounded-xl bg-[#DC2626] flex items-center justify-center text-white shrink-0 shadow-sm">
                         <Phone className="w-5 h-5" />
                       </div>
                       <div className="min-w-0">
@@ -306,7 +306,7 @@ export const ContactPage: React.FC = () => {
                     className="p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all flex items-center justify-between gap-2 group"
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      <div className="w-10 h-10 rounded-xl bg-[#278CFF] flex items-center justify-center text-white shrink-0 shadow-sm">
+                      <div className="w-10 h-10 rounded-xl bg-[#EF4444] flex items-center justify-center text-white shrink-0 shadow-sm">
                         <Mail className="w-5 h-5" />
                       </div>
                       <div className="min-w-0">
@@ -322,7 +322,7 @@ export const ContactPage: React.FC = () => {
               {/* Guarantees & Studio Info */}
               <div className="space-y-4 pt-4 border-t border-white/10">
                 <div className="flex items-center gap-2.5 text-xs text-white/80">
-                  <Clock className="w-4 h-4 text-[#82C1FF] shrink-0" />
+                  <Clock className="w-4 h-4 text-[#FCA5A5] shrink-0" />
                   <span>2-Hour Initial Review SLA during business hours (Mon-Sat, 9AM-8PM IST).</span>
                 </div>
 
@@ -330,10 +330,10 @@ export const ContactPage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setShowSheetsGuide(!showSheetsGuide)}
-                  className="w-full text-left p-3 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors flex items-center justify-between text-xs text-[#82C1FF] font-medium cursor-pointer"
+                  className="w-full text-left p-3 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors flex items-center justify-between text-xs text-[#FCA5A5] font-medium cursor-pointer"
                 >
                   <span className="flex items-center gap-2">
-                    <Code2 className="w-4 h-4 text-[#82C1FF]" />
+                    <Code2 className="w-4 h-4 text-[#FCA5A5]" />
                     <span>View Google Sheets Apps Script Setup</span>
                   </span>
                   <span className="text-[11px] underline">
@@ -346,7 +346,7 @@ export const ContactPage: React.FC = () => {
             {/* Right Column: Complete Contact Form */}
             <div className="lg:col-span-7 bg-[#1C222C] p-4 sm:p-9 rounded-2xl border border-white/10">
               <div className="mb-6">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-[#0870D5]/20 text-[#82C1FF] mb-2 border border-[#0870D5]/30">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-[#DC2626]/20 text-[#FCA5A5] mb-2 border border-[#DC2626]/30">
                   <Sparkles className="w-3.5 h-3.5 text-amber-300" />
                   Direct Project Inquiry
                 </div>
@@ -427,7 +427,7 @@ export const ContactPage: React.FC = () => {
                           ? 'border-rose-500 focus:border-rose-400 focus:ring-1 focus:ring-rose-400'
                           : touched.name && !errors.name
                           ? 'border-emerald-500/60 focus:border-emerald-400'
-                          : 'border-white/15 focus:border-[#64B4FF] focus:ring-1 focus:ring-[#64B4FF]'
+                          : 'border-white/15 focus:border-[#F87171] focus:ring-1 focus:ring-[#F87171]'
                       }`}
                     />
                     {touched.name && errors.name && (
@@ -457,7 +457,7 @@ export const ContactPage: React.FC = () => {
                           ? 'border-rose-500 focus:border-rose-400 focus:ring-1 focus:ring-rose-400'
                           : touched.email && !errors.email
                           ? 'border-emerald-500/60 focus:border-emerald-400'
-                          : 'border-white/15 focus:border-[#64B4FF] focus:ring-1 focus:ring-[#64B4FF]'
+                          : 'border-white/15 focus:border-[#F87171] focus:ring-1 focus:ring-[#F87171]'
                       }`}
                     />
                     {touched.email && errors.email && (
@@ -491,7 +491,7 @@ export const ContactPage: React.FC = () => {
                           ? 'border-rose-500 focus:border-rose-400 focus:ring-1 focus:ring-rose-400'
                           : touched.mobile && !errors.mobile
                           ? 'border-emerald-500/60 focus:border-emerald-400'
-                          : 'border-white/15 focus:border-[#64B4FF] focus:ring-1 focus:ring-[#64B4FF]'
+                          : 'border-white/15 focus:border-[#F87171] focus:ring-1 focus:ring-[#F87171]'
                       }`}
                     />
                     {touched.mobile && errors.mobile && (
@@ -518,7 +518,7 @@ export const ContactPage: React.FC = () => {
                       className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-white/5 border text-white placeholder-white/40 text-base sm:text-sm focus:outline-none transition-all ${
                         touched.websiteUrl && errors.websiteUrl
                           ? 'border-rose-500 focus:border-rose-400'
-                          : 'border-white/15 focus:border-[#64B4FF]'
+                          : 'border-white/15 focus:border-[#F87171]'
                       }`}
                     />
                     {touched.websiteUrl && errors.websiteUrl && (
@@ -545,7 +545,7 @@ export const ContactPage: React.FC = () => {
                       className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#262C36] border text-white text-base sm:text-sm focus:outline-none transition-all cursor-pointer ${
                         touched.service && errors.service
                           ? 'border-rose-500 focus:border-rose-400'
-                          : 'border-white/15 focus:border-[#64B4FF]'
+                          : 'border-white/15 focus:border-[#F87171]'
                       }`}
                     >
                       {serviceOptions.map((opt) => (
@@ -566,7 +566,7 @@ export const ContactPage: React.FC = () => {
                       name="budget"
                       value={formData.budget}
                       onChange={handleChange}
-                      className="w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#262C36] border border-white/15 text-white text-base sm:text-sm focus:outline-none focus:border-[#64B4FF] cursor-pointer"
+                      className="w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#262C36] border border-white/15 text-white text-base sm:text-sm focus:outline-none focus:border-[#F87171] cursor-pointer"
                     >
                       <option value="" className="bg-[#262C36] text-white">
                         Select budget range (optional)
@@ -603,7 +603,7 @@ export const ContactPage: React.FC = () => {
                         ? 'border-rose-500 focus:border-rose-400 focus:ring-1 focus:ring-rose-400'
                         : touched.message && !errors.message
                         ? 'border-emerald-500/60 focus:border-emerald-400'
-                        : 'border-white/15 focus:border-[#64B4FF] focus:ring-1 focus:ring-[#64B4FF]'
+                        : 'border-white/15 focus:border-[#F87171] focus:ring-1 focus:ring-[#F87171]'
                     }`}
                   />
                   {touched.message && errors.message && (
@@ -619,7 +619,7 @@ export const ContactPage: React.FC = () => {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full sm:w-auto px-7 py-3 rounded-xl font-bold text-sm text-white bg-[#0870D5] hover:bg-[#005FBD] disabled:opacity-60 transition-all shadow-md shadow-[#0870D5]/25 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
+                    className="w-full sm:w-auto px-7 py-3 rounded-xl font-bold text-sm text-white bg-[#DC2626] hover:bg-[#B91C1C] disabled:opacity-60 transition-all shadow-md shadow-[#DC2626]/25 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
                   >
                     {isSubmitting ? (
                       <span className="flex items-center gap-2">
@@ -658,10 +658,10 @@ export const ContactPage: React.FC = () => {
           {/* Expandable Google Sheets Setup Guide Box */}
           {showSheetsGuide && (
             <div className="mt-10 pt-8 border-t border-white/10 animate-in fade-in duration-300">
-              <div className="bg-[#171F2B] rounded-2xl p-6 sm:p-8 border border-[#0870D5]/40 space-y-4">
+              <div className="bg-[#171F2B] rounded-2xl p-6 sm:p-8 border border-[#DC2626]/40 space-y-4">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                   <div>
-                    <span className="text-xs font-bold uppercase tracking-widest text-[#82C1FF] block mb-1">
+                    <span className="text-xs font-bold uppercase tracking-widest text-[#FCA5A5] block mb-1">
                       Integration Technical Reference
                     </span>
                     <h3 className="text-lg font-bold font-['Space_Grotesk'] text-white">
@@ -672,7 +672,7 @@ export const ContactPage: React.FC = () => {
                   <button
                     type="button"
                     onClick={handleCopyScript}
-                    className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#0870D5] hover:bg-[#005FBD] text-white text-xs font-bold transition-all self-start sm:self-auto cursor-pointer"
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#DC2626] hover:bg-[#B91C1C] text-white text-xs font-bold transition-all self-start sm:self-auto cursor-pointer"
                   >
                     {copiedScript ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
                     <span>{copiedScript ? 'Code Copied!' : 'Copy Script Code'}</span>
@@ -706,7 +706,7 @@ export const ContactPage: React.FC = () => {
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-12 sm:mb-16">
         <div className="bg-white rounded-3xl p-5 sm:p-10 border border-[rgba(16,21,29,0.12)] shadow-sm">
           <div className="text-center max-w-xl mx-auto mb-6 sm:mb-8">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#0870D5] block mb-2">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#DC2626] block mb-2">
               Stay Connected
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -724,18 +724,18 @@ export const ContactPage: React.FC = () => {
                 href={social.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group p-3.5 sm:p-4 rounded-2xl bg-[#F6F8FB] hover:bg-[#EAF4FF] border border-gray-100 hover:border-[#0870D5]/30 transition-all flex flex-col items-center text-center space-y-2 shadow-xs hover:shadow-md"
+                className="group p-3.5 sm:p-4 rounded-2xl bg-[#F6F8FB] hover:bg-[#FEF2F2] border border-gray-100 hover:border-[#DC2626]/30 transition-all flex flex-col items-center text-center space-y-2 shadow-xs hover:shadow-md"
               >
-                <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-[#0870D5] shadow-xs group-hover:scale-110 transition-transform">
-                  <Share2 className="w-5 h-5 text-[#0870D5]" />
+                <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-[#DC2626] shadow-xs group-hover:scale-110 transition-transform">
+                  <Share2 className="w-5 h-5 text-[#DC2626]" />
                 </div>
                 <div>
-                  <div className="text-xs font-bold text-[#10151D] group-hover:text-[#0870D5] transition-colors">
+                  <div className="text-xs font-bold text-[#10151D] group-hover:text-[#DC2626] transition-colors">
                     {social.name}
                   </div>
                   <div className="text-[10px] text-[#687383]">{social.handle}</div>
                 </div>
-                <span className="text-[10px] font-semibold text-[#0870D5] inline-flex items-center gap-0.5 opacity-80 group-hover:opacity-100">
+                <span className="text-[10px] font-semibold text-[#DC2626] inline-flex items-center gap-0.5 opacity-80 group-hover:opacity-100">
                   Connect ↗
                 </span>
               </a>
@@ -749,8 +749,8 @@ export const ContactPage: React.FC = () => {
         <div className="bg-white rounded-3xl p-5 sm:p-10 border border-[rgba(16,21,29,0.12)] shadow-sm overflow-hidden">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5 sm:mb-6">
             <div>
-              <div className="inline-flex items-center gap-2 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-1">
-                <MapPin className="w-4 h-4 text-[#0870D5]" />
+              <div className="inline-flex items-center gap-2 text-[#DC2626] text-xs font-bold tracking-[2px] uppercase mb-1">
+                <MapPin className="w-4 h-4 text-[#DC2626]" />
                 Studio Base & Operational Hub
               </div>
               <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-[#10151D]">
@@ -766,7 +766,7 @@ export const ContactPage: React.FC = () => {
                 href={SITE_CONFIG.location.directMapUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto min-h-[42px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-gray-200 hover:border-[#0870D5] text-[#10151D] hover:text-[#0870D5] text-xs font-bold transition-all"
+                className="w-full sm:w-auto min-h-[42px] inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl border border-gray-200 hover:border-[#DC2626] text-[#10151D] hover:text-[#DC2626] text-xs font-bold transition-all"
               >
                 <span>Open in Google Maps</span>
                 <ExternalLink className="w-3.5 h-3.5" />

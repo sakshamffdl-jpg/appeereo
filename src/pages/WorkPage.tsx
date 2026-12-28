@@ -29,7 +29,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
       {/* Top Breadcrumb */}
       <div className="container mx-auto px-4 sm:px-5 max-w-[1180px] pt-4 sm:pt-6 mb-5 sm:mb-8">
         <div className="flex items-center gap-2 text-xs font-semibold text-white/60">
-          <Link to="/" className="hover:text-[#6AB4FF] transition-colors">
+          <Link to="/" className="hover:text-[#F87171] transition-colors">
             Home
           </Link>
           <span>/</span>
@@ -39,13 +39,13 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
 
       {/* Header */}
       <section className="container mx-auto px-4 sm:px-5 max-w-3xl mb-10 sm:mb-16 text-center">
-        <div className="inline-flex items-center gap-2 text-[#82C1FF] text-xs font-bold tracking-[2px] uppercase mb-3 sm:mb-4">
+        <div className="inline-flex items-center gap-2 text-[#FCA5A5] text-xs font-bold tracking-[2px] uppercase mb-3 sm:mb-4">
           <span className="w-4 h-[2px] bg-current inline-block" />
           Proven Outcomes
         </div>
         <h1 className="text-3xl sm:text-6xl font-bold font-['Space_Grotesk'] leading-[1.06] tracking-tight">
           Where Big Ideas Meet <br className="hidden sm:inline" />
-          <span className="text-[#6AB4FF]">Measurable Scale.</span>
+          <span className="text-[#F87171]">Measurable Scale.</span>
         </h1>
         <p className="text-white/70 text-sm sm:text-lg mt-4 sm:mt-5 leading-relaxed">
           Explore in-depth case studies of how we combine brand positioning, search dominance, paid
@@ -54,7 +54,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
 
         {/* Sample Concept & Demonstration Disclosure Notice */}
         <div className="mt-5 sm:mt-6 mx-auto max-w-2xl px-3.5 sm:px-4 py-3 rounded-2xl bg-white/5 border border-white/10 text-xs text-white/70 flex items-start sm:items-center justify-center gap-2 text-left sm:text-center">
-          <Sparkles className="w-4 h-4 text-[#82C1FF] shrink-0 mt-0.5 sm:mt-0" />
+          <Sparkles className="w-4 h-4 text-[#FCA5A5] shrink-0 mt-0.5 sm:mt-0" />
           <span>
             <strong>Agency Portfolio Showcase:</strong> All featured projects represent sample demonstration concepts and creative design frameworks developed by Appeereo Marketing.
           </span>
@@ -67,7 +67,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
             onClick={() => setActiveCategory('all')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center justify-center ${
               activeCategory === 'all'
-                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
+                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
                 : 'bg-white/10 text-white/70 hover:bg-white/20 hover:text-white'
             }`}
           >
@@ -78,7 +78,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
             onClick={() => setActiveCategory('branding')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center justify-center ${
               activeCategory === 'branding'
-                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
+                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
                 : 'bg-white/10 text-white/70 hover:bg-white/20 hover:text-white'
             }`}
           >
@@ -89,7 +89,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
             onClick={() => setActiveCategory('growth')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center justify-center ${
               activeCategory === 'growth'
-                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
+                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
                 : 'bg-white/10 text-white/70 hover:bg-white/20 hover:text-white'
             }`}
           >
@@ -100,7 +100,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
             onClick={() => setActiveCategory('web')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer flex items-center justify-center ${
               activeCategory === 'web'
-                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
+                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
                 : 'bg-white/10 text-white/70 hover:bg-white/20 hover:text-white'
             }`}
           >
@@ -133,7 +133,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
                     <span className="px-2.5 sm:px-3 py-1 rounded-md text-[10px] sm:text-[11px] font-bold uppercase tracking-wider bg-black/70 text-white backdrop-blur-md border border-white/15">
                       {project.client}
                     </span>
-                    <span className="px-2.5 sm:px-3 py-1 rounded-md text-[10px] sm:text-[11px] font-bold bg-[#0870D5]/80 text-white backdrop-blur-md border border-white/20">
+                    <span className="px-2.5 sm:px-3 py-1 rounded-md text-[10px] sm:text-[11px] font-bold bg-[#DC2626]/80 text-white backdrop-blur-md border border-white/20">
                       Sample Concept
                     </span>
                     <span className="px-2.5 sm:px-3 py-1 rounded-md text-[10px] sm:text-[11px] font-semibold bg-white/10 text-white/90 backdrop-blur-md">
@@ -142,7 +142,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
                   </div>
 
                   {/* Impact Metric Floating Badge */}
-                  <div className="absolute bottom-3 left-3 right-3 sm:bottom-5 sm:left-5 sm:right-5 p-3 sm:p-4 rounded-xl bg-[#0870D5]/90 backdrop-blur-md border border-white/20 flex items-center justify-between gap-2">
+                  <div className="absolute bottom-3 left-3 right-3 sm:bottom-5 sm:left-5 sm:right-5 p-3 sm:p-4 rounded-xl bg-[#DC2626]/90 backdrop-blur-md border border-white/20 flex items-center justify-between gap-2">
                     <div>
                       <div className="text-[11px] sm:text-xs text-white/80 font-medium">Quantified Lift</div>
                       <div className="text-2xl sm:text-3xl font-black font-['Space_Grotesk'] text-white tabular-nums">
@@ -176,7 +176,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
                   <h2 className="text-3xl sm:text-4xl font-bold font-['Space_Grotesk'] text-white">
                     {project.title}
                   </h2>
-                  <p className="text-base text-[#82C1FF] font-medium mt-1">{project.tagline}</p>
+                  <p className="text-base text-[#FCA5A5] font-medium mt-1">{project.tagline}</p>
                 </div>
 
                 {/* Problem Statement */}
@@ -191,7 +191,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
 
                 {/* The Solution */}
                 <div className="space-y-1.5 p-4 rounded-xl bg-white/5 border border-white/10">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#6AB4FF]">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#F87171]">
                     The Appeereo Intervention
                   </span>
                   <p className="text-xs sm:text-sm text-white/75 leading-relaxed">
@@ -216,10 +216,10 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
 
                 {/* Client Quote */}
                 {project.clientQuote && (
-                  <div className="p-4 rounded-xl bg-white/5 border-l-2 border-[#0870D5] text-xs italic text-white/80 space-y-2">
+                  <div className="p-4 rounded-xl bg-white/5 border-l-2 border-[#DC2626] text-xs italic text-white/80 space-y-2">
                     <p>"{project.clientQuote.text}"</p>
                     <div className="text-[11px] font-bold not-italic text-white">
-                      — {project.clientQuote.author}, <span className="text-[#82C1FF] font-normal">{project.clientQuote.role}</span>
+                      — {project.clientQuote.author}, <span className="text-[#FCA5A5] font-normal">{project.clientQuote.role}</span>
                     </div>
                   </div>
                 )}
@@ -229,7 +229,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
                   <button
                     type="button"
                     onClick={() => onOpenEnquiry(`Case Study: ${project.title}`)}
-                    className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-bold text-xs sm:text-sm text-white bg-[#0870D5] hover:bg-[#005FBD] transition-all cursor-pointer shadow-md shadow-[#0870D5]/25"
+                    className="w-full sm:w-auto min-h-[44px] inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full font-bold text-xs sm:text-sm text-white bg-[#DC2626] hover:bg-[#B91C1C] transition-all cursor-pointer shadow-md shadow-[#DC2626]/25"
                   >
                     <span>Discuss Similar Strategy</span>
                     <ArrowUpRight className="w-4 h-4" />
@@ -247,12 +247,12 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
         <div className="rounded-3xl bg-[#171F2B] border border-white/15 p-4 sm:p-12 shadow-2xl">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 sm:gap-6 mb-8 sm:mb-12">
             <div>
-              <div className="inline-flex items-center gap-2 text-[#82C1FF] text-xs font-bold tracking-[2px] uppercase mb-3">
-                <Quote className="w-4 h-4 text-[#82C1FF]" />
+              <div className="inline-flex items-center gap-2 text-[#FCA5A5] text-xs font-bold tracking-[2px] uppercase mb-3">
+                <Quote className="w-4 h-4 text-[#FCA5A5]" />
                 Client Testimonials & Feedback
               </div>
               <h3 className="text-2xl sm:text-5xl font-bold font-['Space_Grotesk'] text-white">
-                Client Reviews On <span className="text-[#80C4FF]">Our Execution.</span>
+                Client Reviews On <span className="text-[#FCA5A5]">Our Execution.</span>
               </h3>
               <p className="text-white/70 text-sm mt-2 max-w-xl">
                 Unfiltered feedback from founders, chief commercial officers, and marketing directors
@@ -277,7 +277,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
             {ALL_REVIEWS.map((review) => (
               <div
                 key={review.id}
-                className="rounded-2xl bg-white/5 border border-white/10 p-5 sm:p-6 flex flex-col justify-between hover:border-[#278CFF]/50 transition-all space-y-4 group"
+                className="rounded-2xl bg-white/5 border border-white/10 p-5 sm:p-6 flex flex-col justify-between hover:border-[#EF4444]/50 transition-all space-y-4 group"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
@@ -292,7 +292,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
                     </span>
                   </div>
 
-                  <h4 className="text-base font-bold font-['Space_Grotesk'] text-white group-hover:text-[#82C1FF] transition-colors leading-snug">
+                  <h4 className="text-base font-bold font-['Space_Grotesk'] text-white group-hover:text-[#FCA5A5] transition-colors leading-snug">
                     "{review.reviewTitle}"
                   </h4>
 
@@ -313,12 +313,12 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
                         {review.clientName}
                       </div>
                       <div className="text-[11px] text-white/60 truncate">
-                        {review.clientRole}, <span className="text-[#82C1FF]">{review.companyName}</span>
+                        {review.clientRole}, <span className="text-[#FCA5A5]">{review.companyName}</span>
                       </div>
                     </div>
                   </div>
 
-                  <span className="text-[10px] font-bold text-[#82C1FF] bg-[#0870D5]/20 px-2 py-1 rounded-md border border-[#0870D5]/30 shrink-0">
+                  <span className="text-[10px] font-bold text-[#FCA5A5] bg-[#DC2626]/20 px-2 py-1 rounded-md border border-[#DC2626]/30 shrink-0">
                     {review.outcomeMetric}
                   </span>
                 </div>
@@ -330,7 +330,7 @@ export const WorkPage: React.FC<WorkPageProps> = ({ onOpenEnquiry }) => {
 
       {/* Private Deck CTA */}
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px]">
-        <div className="rounded-3xl bg-gradient-to-r from-[#0870D5] to-[#0A4B8F] text-white p-5 sm:p-12 text-center space-y-5 shadow-2xl">
+        <div className="rounded-3xl bg-gradient-to-r from-[#DC2626] to-[#0A4B8F] text-white p-5 sm:p-12 text-center space-y-5 shadow-2xl">
           <h3 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk']">
             Need An Industry-Specific Confidential Deck?
           </h3>

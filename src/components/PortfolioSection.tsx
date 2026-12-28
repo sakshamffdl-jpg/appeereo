@@ -27,7 +27,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
             </div>
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight max-w-2xl">
               Big energy. <br className="hidden sm:inline" />
-              <span className="text-[#80C4FF]">Bigger possibilities.</span>
+              <span className="text-[#FCA5A5]">Bigger possibilities.</span>
             </h2>
           </div>
           <div className="space-y-3 max-w-sm">
@@ -37,7 +37,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
             </p>
             <Link
               to="/work"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#82C1FF] hover:underline"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FCA5A5] hover:underline"
             >
               <span>View Full Case Studies Page</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -52,7 +52,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
             onClick={() => setActiveFilter('all')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
               activeFilter === 'all'
-                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
+                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
                 : 'bg-white/5 text-white/70 hover:bg-white/10 hover:text-white'
             }`}
           >
@@ -63,7 +63,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
             onClick={() => setActiveFilter('branding')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
               activeFilter === 'branding'
-                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
+                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
                 : 'bg-white/5 text-white/70 hover:bg-white/10 hover:text-white'
             }`}
           >
@@ -74,7 +74,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
             onClick={() => setActiveFilter('growth')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
               activeFilter === 'growth'
-                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
+                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
                 : 'bg-white/5 text-white/70 hover:bg-white/10 hover:text-white'
             }`}
           >
@@ -85,7 +85,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
             onClick={() => setActiveFilter('web')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
               activeFilter === 'web'
-                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
+                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
                 : 'bg-white/5 text-white/70 hover:bg-white/10 hover:text-white'
             }`}
           >
@@ -98,7 +98,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
           {filteredProjects.map((project) => (
             <article
               key={project.id}
-              className="group relative rounded-3xl overflow-hidden border border-white/15 bg-gradient-to-br from-[#1C2430] to-[#12161E] hover:border-[#278CFF]/50 transition-all duration-300 flex flex-col justify-between"
+              className="group relative rounded-3xl overflow-hidden border border-white/15 bg-gradient-to-br from-[#1C2430] to-[#12161E] hover:border-[#EF4444]/50 transition-all duration-300 flex flex-col justify-between"
             >
               {/* Project Image Banner */}
               <div className="relative h-64 sm:h-72 w-full overflow-hidden bg-slate-900">
@@ -115,13 +115,13 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
                   <span className="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-black/60 text-white backdrop-blur-md border border-white/15">
                     {project.client}
                   </span>
-                  <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#0870D5]/80 text-white backdrop-blur-md border border-white/20">
+                  <span className="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#DC2626]/80 text-white backdrop-blur-md border border-white/20">
                     Sample Concept
                   </span>
                 </div>
 
                 {/* Key Metric Badge */}
-                <div className="absolute top-4 right-4 text-right bg-[#0870D5]/90 backdrop-blur-md px-3.5 py-1.5 rounded-xl border border-white/20 shadow-lg">
+                <div className="absolute top-4 right-4 text-right bg-[#DC2626]/90 backdrop-blur-md px-3.5 py-1.5 rounded-xl border border-white/20 shadow-lg">
                   <div className="text-lg font-black font-['Space_Grotesk'] text-white leading-none">
                     {project.metric}
                   </div>
@@ -139,10 +139,10 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
               {/* Card Body */}
               <div className="p-5 sm:p-7 space-y-4">
                 <div>
-                  <h3 className="text-xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#6AB4FF] transition-colors">
+                  <h3 className="text-xl sm:text-3xl font-bold font-['Space_Grotesk'] text-white group-hover:text-[#F87171] transition-colors">
                     {project.title}
                   </h3>
-                  <p className="text-[#80C4FF] text-xs sm:text-sm font-medium mt-1">
+                  <p className="text-[#FCA5A5] text-xs sm:text-sm font-medium mt-1">
                     {project.tagline}
                   </p>
                 </div>
@@ -162,7 +162,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
                 <div className="pt-4 border-t border-white/10 flex items-center justify-between">
                   <Link
                     to="/work"
-                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#82C1FF] hover:text-white transition-colors"
+                    className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#FCA5A5] hover:text-white transition-colors"
                   >
                     <span>Read In-Depth Case Study</span>
                     <ArrowUpRight className="w-4 h-4" />
@@ -185,12 +185,12 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
         <div className="mt-20 pt-16 border-t border-white/10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div>
-              <div className="inline-flex items-center gap-2.5 text-[#82C1FF] text-xs font-bold tracking-[2px] uppercase mb-3">
+              <div className="inline-flex items-center gap-2.5 text-[#FCA5A5] text-xs font-bold tracking-[2px] uppercase mb-3">
                 <span className="w-6 h-[2px] bg-current inline-block" />
                 Verified Company Reviews
               </div>
               <h3 className="text-2xl sm:text-4xl font-bold font-['Space_Grotesk'] text-white">
-                What Leaders Say About <span className="text-[#80C4FF]">Our Execution.</span>
+                What Leaders Say About <span className="text-[#FCA5A5]">Our Execution.</span>
               </h3>
             </div>
             <div className="flex items-center gap-3 bg-white/5 border border-white/10 px-4 py-2.5 rounded-2xl shrink-0 self-start sm:self-auto">
@@ -210,7 +210,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
             {ALL_REVIEWS.slice(0, 3).map((review) => (
               <div
                 key={review.id}
-                className="rounded-2xl bg-white/5 border border-white/10 p-5 sm:p-6 flex flex-col justify-between hover:border-[#278CFF]/40 transition-all space-y-4"
+                className="rounded-2xl bg-white/5 border border-white/10 p-5 sm:p-6 flex flex-col justify-between hover:border-[#EF4444]/40 transition-all space-y-4"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
@@ -246,12 +246,12 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
                         {review.clientName}
                       </div>
                       <div className="text-[11px] text-white/60">
-                        {review.clientRole}, <span className="text-[#82C1FF]">{review.companyName}</span>
+                        {review.clientRole}, <span className="text-[#FCA5A5]">{review.companyName}</span>
                       </div>
                     </div>
                   </div>
 
-                  <span className="text-[10px] font-bold text-[#82C1FF] bg-[#0870D5]/20 px-2 py-1 rounded-md border border-[#0870D5]/30">
+                  <span className="text-[10px] font-bold text-[#FCA5A5] bg-[#DC2626]/20 px-2 py-1 rounded-md border border-[#DC2626]/30">
                     {review.outcomeMetric}
                   </span>
                 </div>
@@ -276,7 +276,7 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onOpenEnquir
             <button
               type="button"
               onClick={onOpenEnquiry}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[44px] px-8 py-3.5 rounded-full font-bold text-white bg-[#0870D5] hover:bg-[#005FBD] transition-all shadow-xl shadow-[#0870D5]/25 cursor-pointer text-xs sm:text-sm active:scale-[0.99]"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[44px] px-8 py-3.5 rounded-full font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] transition-all shadow-xl shadow-[#DC2626]/25 cursor-pointer text-xs sm:text-sm active:scale-[0.99]"
             >
               Request Private Deck ↗
             </button>

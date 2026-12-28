@@ -212,14 +212,14 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
             {/* Left Column: Direct Communication Hub */}
             <div className="lg:col-span-5 flex flex-col space-y-6 sm:space-y-8">
               <div className="space-y-4">
-                <div className="inline-flex items-center gap-2.5 text-[#82C1FF] text-xs font-bold tracking-[2px] uppercase">
+                <div className="inline-flex items-center gap-2.5 text-[#FCA5A5] text-xs font-bold tracking-[2px] uppercase">
                   <span className="w-6 h-[2px] bg-current inline-block" />
                   Your next move starts here
                 </div>
 
                 <h2 className="text-3xl sm:text-5xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight">
                   Got a big idea? <br />
-                  Let's <span className="text-[#82C1FF]">make it happen.</span>
+                  Let's <span className="text-[#FCA5A5]">make it happen.</span>
                 </h2>
 
                 <p className="text-white/70 text-sm sm:text-base leading-relaxed">
@@ -256,7 +256,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                     className="p-3.5 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all flex items-center justify-between gap-2 group"
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      <div className="w-10 h-10 rounded-xl bg-[#0870D5] flex items-center justify-center text-white shrink-0 shadow-sm">
+                      <div className="w-10 h-10 rounded-xl bg-[#DC2626] flex items-center justify-center text-white shrink-0 shadow-sm">
                         <Phone className="w-5 h-5" />
                       </div>
                       <div className="min-w-0">
@@ -273,7 +273,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                     className="p-3.5 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-all flex items-center justify-between gap-2 group"
                   >
                     <div className="flex items-center gap-3 min-w-0">
-                      <div className="w-10 h-10 rounded-xl bg-[#278CFF] flex items-center justify-center text-white shrink-0 shadow-sm">
+                      <div className="w-10 h-10 rounded-xl bg-[#EF4444] flex items-center justify-center text-white shrink-0 shadow-sm">
                         <Mail className="w-5 h-5" />
                       </div>
                       <div className="min-w-0">
@@ -324,7 +324,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                         href={social.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-[#0870D5] border border-white/10 text-xs font-medium text-white/80 hover:text-white transition-colors"
+                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-[#DC2626] border border-white/10 text-xs font-medium text-white/80 hover:text-white transition-colors"
                       >
                         <span>{social.name}</span>
                         <ArrowUpRight className="w-3 h-3" />
@@ -334,7 +334,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                 </div>
 
                 <div className="flex items-center gap-2.5 text-xs text-white/80">
-                  <Clock className="w-4 h-4 text-[#82C1FF] shrink-0" />
+                  <Clock className="w-4 h-4 text-[#FCA5A5] shrink-0" />
                   <span>Guaranteed response within 2 hours during business hours.</span>
                 </div>
               </div>
@@ -416,7 +416,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                           ? 'border-rose-500 focus:border-rose-400 focus:ring-1 focus:ring-rose-400'
                           : touched.name && !errors.name
                           ? 'border-emerald-500/60 focus:border-emerald-400'
-                          : 'border-white/15 focus:border-[#64B4FF] focus:ring-1 focus:ring-[#64B4FF]'
+                          : 'border-white/15 focus:border-[#F87171] focus:ring-1 focus:ring-[#F87171]'
                       }`}
                     />
                     {touched.name && errors.name && (
@@ -446,7 +446,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                           ? 'border-rose-500 focus:border-rose-400 focus:ring-1 focus:ring-rose-400'
                           : touched.email && !errors.email
                           ? 'border-emerald-500/60 focus:border-emerald-400'
-                          : 'border-white/15 focus:border-[#64B4FF] focus:ring-1 focus:ring-[#64B4FF]'
+                          : 'border-white/15 focus:border-[#F87171] focus:ring-1 focus:ring-[#F87171]'
                       }`}
                     />
                     {touched.email && errors.email && (
@@ -481,7 +481,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                           ? 'border-rose-500 focus:border-rose-400 focus:ring-1 focus:ring-rose-400'
                           : touched.mobile && !errors.mobile
                           ? 'border-emerald-500/60 focus:border-emerald-400'
-                          : 'border-white/15 focus:border-[#64B4FF] focus:ring-1 focus:ring-[#64B4FF]'
+                          : 'border-white/15 focus:border-[#F87171] focus:ring-1 focus:ring-[#F87171]'
                       }`}
                     />
                     {touched.mobile && errors.mobile && (
@@ -505,7 +505,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                       onChange={handleChange}
                       onBlur={() => handleBlur('websiteUrl')}
                       placeholder="https://yourbrand.com"
-                      className="w-full min-h-[44px] px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-white/40 text-base sm:text-sm focus:outline-none focus:border-[#64B4FF] transition-all"
+                      className="w-full min-h-[44px] px-4 py-3 rounded-xl bg-white/5 border border-white/15 text-white placeholder-white/40 text-base sm:text-sm focus:outline-none focus:border-[#F87171] transition-all"
                     />
                     {touched.websiteUrl && errors.websiteUrl && (
                       <p className="text-xs text-rose-400 mt-1.5 flex items-center gap-1 font-medium">
@@ -532,7 +532,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                       className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#262C36] border text-white text-base sm:text-sm focus:outline-none transition-all cursor-pointer ${
                         touched.service && errors.service
                           ? 'border-rose-500 focus:border-rose-400'
-                          : 'border-white/15 focus:border-[#64B4FF]'
+                          : 'border-white/15 focus:border-[#F87171]'
                       }`}
                     >
                       <option value="" className="bg-[#262C36] text-white">
@@ -562,7 +562,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                       name="budget"
                       value={formData.budget}
                       onChange={handleChange}
-                      className="w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#262C36] border border-white/15 text-white text-base sm:text-sm focus:outline-none focus:border-[#64B4FF] cursor-pointer"
+                      className="w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#262C36] border border-white/15 text-white text-base sm:text-sm focus:outline-none focus:border-[#F87171] cursor-pointer"
                     >
                       <option value="" className="bg-[#262C36] text-white">
                         Select budget scale (optional)
@@ -599,7 +599,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                         ? 'border-rose-500 focus:border-rose-400 focus:ring-1 focus:ring-rose-400'
                         : touched.message && !errors.message
                         ? 'border-emerald-500/60 focus:border-emerald-400'
-                        : 'border-white/15 focus:border-[#64B4FF] focus:ring-1 focus:ring-[#64B4FF]'
+                        : 'border-white/15 focus:border-[#F87171] focus:ring-1 focus:ring-[#F87171]'
                     }`}
                   />
                   {touched.message && errors.message && (
@@ -615,7 +615,7 @@ export const LandingContactSection: React.FC<ContactSectionProps> = ({ preselect
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full sm:w-auto px-7 py-3 rounded-xl font-bold text-sm text-white bg-[#0870D5] hover:bg-[#005FBD] disabled:opacity-60 transition-all shadow-md shadow-[#0870D5]/25 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
+                    className="w-full sm:w-auto px-7 py-3 rounded-xl font-bold text-sm text-white bg-[#DC2626] hover:bg-[#B91C1C] disabled:opacity-60 transition-all shadow-md shadow-[#DC2626]/25 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
                   >
                     {isSubmitting ? (
                       <span className="flex items-center gap-2">

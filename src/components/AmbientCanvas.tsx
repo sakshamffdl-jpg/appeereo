@@ -89,13 +89,13 @@ export const AmbientCanvas: React.FC = () => {
         if (p.glow) {
           ctx.beginPath();
           ctx.arc(p.x, p.y, p.radius * 3, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(39, 140, 255, 0.10)';
+          ctx.fillStyle = 'rgba(239, 68, 68, 0.10)';
           ctx.fill();
         }
 
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(39, 140, 255, 0.42)';
+        ctx.fillStyle = 'rgba(239, 68, 68, 0.42)';
         ctx.fill();
 
         for (let j = i + 1; j < particles.length; j++) {
@@ -109,7 +109,7 @@ export const AmbientCanvas: React.FC = () => {
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(q.x, q.y);
-            ctx.strokeStyle = `rgba(39, 140, 255, ${alpha.toFixed(3)})`;
+            ctx.strokeStyle = `rgba(239, 68, 68, ${alpha.toFixed(3)})`;
             ctx.lineWidth = 0.85;
             ctx.stroke();
           }
@@ -124,7 +124,7 @@ export const AmbientCanvas: React.FC = () => {
             ctx.beginPath();
             ctx.moveTo(p.x, p.y);
             ctx.lineTo(pointer.x, pointer.y);
-            ctx.strokeStyle = `rgba(130, 193, 255, ${alpha.toFixed(3)})`;
+            ctx.strokeStyle = `rgba(252, 165, 165, ${alpha.toFixed(3)})`;
             ctx.lineWidth = 1;
             ctx.stroke();
           }
@@ -156,8 +156,8 @@ export const AmbientCanvas: React.FC = () => {
       aria-hidden="true"
     >
       {/* Floating Ambient Gradient Orbs (smooth GPU transform without expensive filter blur) */}
-      <div className="hidden sm:block absolute -top-24 -left-24 w-[520px] h-[520px] rounded-full bg-[radial-gradient(circle,rgba(39,140,255,0.16),transparent_68%)] animate-bg-orb-1" />
-      <div className="hidden sm:block absolute -bottom-28 -right-24 w-[560px] h-[560px] rounded-full bg-[radial-gradient(circle,rgba(8,112,213,0.15),transparent_68%)] animate-bg-orb-2" />
+      <div className="hidden sm:block absolute -top-24 -left-24 w-[520px] h-[520px] rounded-full bg-[radial-gradient(circle,rgba(239, 68, 68,0.16),transparent_68%)] animate-bg-orb-1" />
+      <div className="hidden sm:block absolute -bottom-28 -right-24 w-[560px] h-[560px] rounded-full bg-[radial-gradient(circle,rgba(220, 38, 38,0.15),transparent_68%)] animate-bg-orb-2" />
 
       {/* Interactive Constellation Particle Network */}
       <canvas

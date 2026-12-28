@@ -101,7 +101,7 @@ function doPost(e) {
       ]);
       sheet.getRange(1, 1, 1, 9)
         .setFontWeight("bold")
-        .setBackground("#0870D5")
+        .setBackground("#DC2626")
         .setFontColor("#FFFFFF");
       sheet.setFrozenRows(1);
     }

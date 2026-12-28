@@ -43,12 +43,12 @@ export const ProcessSection: React.FC = () => {
         {/* Section Heading */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-10 sm:mb-16">
           <div>
-            <div className="inline-flex items-center gap-2.5 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-3">
+            <div className="inline-flex items-center gap-2.5 text-[#DC2626] text-xs font-bold tracking-[2px] uppercase mb-3">
               <span className="w-6 h-[2px] bg-current inline-block" />
               HOW WE WORK
             </div>
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold font-['Space_Grotesk'] text-[#10151D] leading-[1.08] tracking-tight max-w-2xl">
-              From inspiration <span className="text-[#0870D5]">to action.</span>
+              From inspiration <span className="text-[#DC2626]">to action.</span>
             </h2>
           </div>
           <p className="text-[#687383] text-sm sm:text-base leading-relaxed max-w-md">
@@ -64,19 +64,19 @@ export const ProcessSection: React.FC = () => {
             return (
               <div
                 key={idx}
-                className="pt-6 border-t-2 border-[rgba(16,21,29,0.12)] hover:border-[#0870D5] transition-colors duration-300 group flex flex-col justify-between"
+                className="pt-6 border-t-2 border-[rgba(16,21,29,0.12)] hover:border-[#DC2626] transition-colors duration-300 group flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-center justify-between mb-6">
-                    <span className="text-[#0870D5] font-['Space_Grotesk'] text-2xl font-bold group-hover:scale-110 transition-transform">
+                    <span className="text-[#DC2626] font-['Space_Grotesk'] text-2xl font-bold group-hover:scale-110 transition-transform">
                       {step.number}
                     </span>
-                    <div className="w-10 h-10 rounded-xl bg-[#EAF4FF] group-hover:bg-[#0870D5] flex items-center justify-center transition-colors">
-                      <Icon className="w-5 h-5 text-[#0870D5] group-hover:text-white transition-colors" />
+                    <div className="w-10 h-10 rounded-xl bg-[#FEF2F2] group-hover:bg-[#DC2626] flex items-center justify-center transition-colors">
+                      <Icon className="w-5 h-5 text-[#DC2626] group-hover:text-white transition-colors" />
                     </div>
                   </div>
 
-                  <h3 className="text-xl font-bold font-['Space_Grotesk'] text-[#10151D] mb-3 group-hover:text-[#0870D5] transition-colors">
+                  <h3 className="text-xl font-bold font-['Space_Grotesk'] text-[#10151D] mb-3 group-hover:text-[#DC2626] transition-colors">
                     {step.title}
                   </h3>
 
@@ -86,7 +86,7 @@ export const ProcessSection: React.FC = () => {
                 </div>
 
                 <div className="pt-3 border-t border-gray-100">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#0870D5] bg-[#EAF4FF] px-2.5 py-1 rounded-md inline-block">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#DC2626] bg-[#FEF2F2] px-2.5 py-1 rounded-md inline-block">
                     Output: {step.output}
                   </span>
                 </div>
