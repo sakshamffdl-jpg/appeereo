@@ -54,7 +54,7 @@ export const FloatingInstagram: React.FC = () => {
                   <span className="text-sm font-bold font-['Space_Grotesk'] text-white truncate">
                     {instagramHandle}
                   </span>
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#EF4444] shrink-0" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#278CFF] shrink-0" />
                 </div>
                 <div className="text-[11px] text-white/65 truncate">
                   Appeereo Marketing · Growth Agency

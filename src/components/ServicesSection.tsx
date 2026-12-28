@@ -38,17 +38,17 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
   const renderIcon = (name: string) => {
     switch (name) {
       case 'Search':
-        return <Search className="w-5 h-5 text-[#DC2626]" />;
+        return <Search className="w-5 h-5 text-[#0870D5]" />;
       case 'Share2':
-        return <Share2 className="w-5 h-5 text-[#DC2626]" />;
+        return <Share2 className="w-5 h-5 text-[#0870D5]" />;
       case 'Palette':
-        return <Palette className="w-5 h-5 text-[#DC2626]" />;
+        return <Palette className="w-5 h-5 text-[#0870D5]" />;
       case 'Target':
-        return <Target className="w-5 h-5 text-[#DC2626]" />;
+        return <Target className="w-5 h-5 text-[#0870D5]" />;
       case 'Code2':
-        return <Code2 className="w-5 h-5 text-[#DC2626]" />;
+        return <Code2 className="w-5 h-5 text-[#0870D5]" />;
       default:
-        return <Zap className="w-5 h-5 text-[#DC2626]" />;
+        return <Zap className="w-5 h-5 text-[#0870D5]" />;
     }
   };
 
@@ -63,12 +63,12 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
         {/* Section Heading */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-8 sm:mb-12">
           <div>
-            <div className="inline-flex items-center gap-2.5 text-[#DC2626] text-xs font-bold tracking-[2px] uppercase mb-3">
+            <div className="inline-flex items-center gap-2.5 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-3">
               <span className="w-6 h-[2px] bg-current inline-block" />
               WHAT WE DO
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold font-['Space_Grotesk'] text-[#10151D] leading-[1.08] tracking-tight max-w-2xl">
-              Good ideas require <span className="text-[#DC2626]">excellent delivery.</span>
+              Good ideas require <span className="text-[#0870D5]">excellent delivery.</span>
             </h2>
           </div>
           <div className="space-y-3 max-w-md">
@@ -80,7 +80,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
             </p>
             <Link
               to="/services"
-              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#DC2626] hover:underline"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0870D5] hover:underline"
             >
               <span>View All Services Page</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -98,7 +98,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
             onClick={() => setSelectedCategory('all')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
               selectedCategory === 'all'
-                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
+                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
                 : 'bg-white text-[#687383] hover:text-[#10151D] border border-gray-200 hover:border-gray-300'
             }`}
           >
@@ -109,7 +109,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
             onClick={() => setSelectedCategory('search')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
               selectedCategory === 'search'
-                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
+                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
                 : 'bg-white text-[#687383] hover:text-[#10151D] border border-gray-200 hover:border-gray-300'
             }`}
           >
@@ -120,7 +120,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
             onClick={() => setSelectedCategory('creative')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
               selectedCategory === 'creative'
-                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
+                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
                 : 'bg-white text-[#687383] hover:text-[#10151D] border border-gray-200 hover:border-gray-300'
             }`}
           >
@@ -131,7 +131,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
             onClick={() => setSelectedCategory('web')}
             className={`shrink-0 whitespace-nowrap min-h-[44px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center ${
               selectedCategory === 'web'
-                ? 'bg-[#DC2626] text-white shadow-md shadow-[#DC2626]/20'
+                ? 'bg-[#0870D5] text-white shadow-md shadow-[#0870D5]/20'
                 : 'bg-white text-[#687383] hover:text-[#10151D] border border-gray-200 hover:border-gray-300'
             }`}
           >
@@ -144,7 +144,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
           {filteredServices.map((service) => (
             <article
               key={service.id}
-              className="group bg-white rounded-2xl border border-[rgba(16,21,29,0.12)] overflow-hidden flex flex-col justify-between hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#3B161E]/10 hover:border-[#DC2626]/40 transition-all duration-300"
+              className="group bg-white rounded-2xl border border-[rgba(16,21,29,0.12)] overflow-hidden flex flex-col justify-between hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#1c304b]/10 hover:border-[#0870D5]/40 transition-all duration-300"
             >
               <div>
                 {/* Visual Imagery */}
@@ -163,12 +163,12 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                   </span>
 
                   {/* Service Number */}
-                  <span className="absolute top-3.5 right-3.5 text-xs font-bold text-white/95 bg-[#DC2626]/90 px-2.5 py-1 rounded-md font-mono">
+                  <span className="absolute top-3.5 right-3.5 text-xs font-bold text-white/95 bg-[#0870D5]/90 px-2.5 py-1 rounded-md font-mono">
                     {service.number}
                   </span>
 
                   {/* Impact Metric Floating Tag */}
-                  <div className="absolute bottom-3 left-3.5 flex items-center gap-1.5 text-xs font-semibold text-white bg-[#DC2626] px-2.5 py-1 rounded-lg shadow-md">
+                  <div className="absolute bottom-3 left-3.5 flex items-center gap-1.5 text-xs font-semibold text-white bg-[#0870D5] px-2.5 py-1 rounded-lg shadow-md">
                     <Sparkles className="w-3.5 h-3.5 text-amber-300" />
                     <span>{service.metrics} {service.metricsLabel}</span>
                   </div>
@@ -177,7 +177,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                 {/* Content Box */}
                 <div className="p-5 sm:p-6">
                   {/* Icon Header */}
-                  <div className="w-12 h-12 rounded-xl bg-[#FEF2F2] flex items-center justify-center mb-4 group-hover:bg-[#DC2626] group-hover:text-white transition-colors duration-200">
+                  <div className="w-12 h-12 rounded-xl bg-[#EAF4FF] flex items-center justify-center mb-4 group-hover:bg-[#0870D5] group-hover:text-white transition-colors duration-200">
                     <div className="group-hover:brightness-0 group-hover:invert transition-all">
                       {renderIcon(service.iconName)}
                     </div>
@@ -186,7 +186,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                   <h3 className="text-xl sm:text-2xl font-bold font-['Space_Grotesk'] text-[#10151D] mb-2.5">
                     <Link
                       to={`/services/${service.slug}`}
-                      className="hover:text-[#DC2626] transition-colors"
+                      className="hover:text-[#0870D5] transition-colors"
                     >
                       {service.title}
                     </Link>
@@ -204,7 +204,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                     <ul className="space-y-2">
                       {service.features.slice(0, 3).map((feature, idx) => (
                         <li key={idx} className="flex items-center gap-2 text-xs text-[#262C36] font-medium">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-[#DC2626] shrink-0" />
+                          <CheckCircle2 className="w-3.5 h-3.5 text-[#0870D5] shrink-0" />
                           <span>{feature}</span>
                         </li>
                       ))}
@@ -218,7 +218,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                 <div className="grid grid-cols-2 gap-2">
                   <Link
                     to={`/services/${service.slug}`}
-                    className="inline-flex items-center justify-center gap-1 min-h-[38px] py-2 px-2.5 rounded-lg text-[11px] sm:text-xs font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] transition-all group/btn active:scale-[0.99] whitespace-nowrap"
+                    className="inline-flex items-center justify-center gap-1 min-h-[38px] py-2 px-2.5 rounded-lg text-[11px] sm:text-xs font-bold text-white bg-[#0870D5] hover:bg-[#005FBD] transition-all group/btn active:scale-[0.99] whitespace-nowrap"
                   >
                     <span>Explore Scope</span>
                     <ArrowRight className="w-3 h-3 shrink-0 group-hover/btn:translate-x-0.5 transition-transform" />
@@ -227,7 +227,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
                   <button
                     type="button"
                     onClick={() => onSelectService(service.title)}
-                    className="inline-flex items-center justify-center gap-1 min-h-[38px] py-2 px-2.5 rounded-lg text-[11px] sm:text-xs font-bold text-[#DC2626] bg-[#FEF2F2] hover:bg-[#DC2626] hover:text-white transition-all cursor-pointer active:scale-[0.99] whitespace-nowrap"
+                    className="inline-flex items-center justify-center gap-1 min-h-[38px] py-2 px-2.5 rounded-lg text-[11px] sm:text-xs font-bold text-[#0870D5] bg-[#EAF4FF] hover:bg-[#0870D5] hover:text-white transition-all cursor-pointer active:scale-[0.99] whitespace-nowrap"
                   >
                     <span>Get Quote</span>
                     <ArrowUpRight className="w-3 h-3 shrink-0" />
@@ -251,14 +251,14 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
           <div className="flex flex-row items-center justify-center md:justify-end gap-2 shrink-0">
             <Link
               to="/services"
-              className="inline-flex items-center justify-center min-h-[38px] px-3.5 sm:px-4 py-2 rounded-full border border-gray-300 hover:border-[#DC2626] text-[11px] sm:text-xs font-bold text-[#10151D] transition-colors whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center min-h-[38px] px-3.5 sm:px-4 py-2 rounded-full border border-gray-300 hover:border-[#0870D5] text-[11px] sm:text-xs font-bold text-[#10151D] transition-colors whitespace-nowrap shrink-0"
             >
               View All Services
             </Link>
             <button
               type="button"
               onClick={() => onSelectService('Custom Growth Strategy')}
-              className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3.5 sm:px-5 py-2 rounded-full bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-[11px] sm:text-xs transition-all duration-200 shadow-md shadow-[#DC2626]/25 cursor-pointer whitespace-nowrap shrink-0"
+              className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3.5 sm:px-5 py-2 rounded-full bg-[#0870D5] hover:bg-[#005FBD] text-white font-bold text-[11px] sm:text-xs transition-all duration-200 shadow-md shadow-[#0870D5]/25 cursor-pointer whitespace-nowrap shrink-0"
             >
               <span>Request Strategy</span>
               <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />

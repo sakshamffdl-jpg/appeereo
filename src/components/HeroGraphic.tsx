@@ -204,7 +204,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
           className="absolute inset-0 rounded-full pointer-events-none transition-opacity duration-300"
           style={{
             opacity: tilt.active ? 0.9 : 0.45,
-            background: `radial-gradient(circle at ${tilt.spotX}% ${tilt.spotY}%, rgba(248, 113, 113, 0.28), rgba(220, 38, 38, 0.08) 45%, transparent 72%)`,
+            background: `radial-gradient(circle at ${tilt.spotX}% ${tilt.spotY}%, rgba(56, 165, 255, 0.28), rgba(8, 112, 213, 0.08) 45%, transparent 72%)`,
           }}
         />
 
@@ -227,7 +227,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
               style={{
                 transform: `rotate(${activeDiscipline.angleDeg + 90}deg)`,
                 background:
-                  'conic-gradient(from -24deg, rgba(248, 113, 113, 0.75) 0deg, rgba(248, 113, 113, 0.2) 38deg, transparent 58deg, transparent 360deg)',
+                  'conic-gradient(from -24deg, rgba(106, 180, 255, 0.75) 0deg, rgba(106, 180, 255, 0.2) 38deg, transparent 58deg, transparent 360deg)',
                 WebkitMask:
                   'radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 1.5px))',
                 mask: 'radial-gradient(farthest-side, transparent calc(100% - 2.5px), #000 calc(100% - 1.5px))',
@@ -242,8 +242,8 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
             }`}
             aria-hidden="true"
           >
-            <span className="absolute top-[12%] left-[14%] w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#F87171] shadow-[0_0_16px_#EF4444]" />
-            <span className="absolute bottom-[12%] right-[14%] w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#FCA5A5] shadow-[0_0_16px_#EF4444]" />
+            <span className="absolute top-[12%] left-[14%] w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#56AFFF] shadow-[0_0_16px_#278CFF]" />
+            <span className="absolute bottom-[12%] right-[14%] w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-[#82C1FF] shadow-[0_0_16px_#278CFF]" />
           </div>
 
           {/* Inner Dashed Orbit Ring */}
@@ -267,10 +267,10 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
               top: `${topPct}%`,
               transform: 'translate(-50%, -50%) translateZ(40px)',
             };
-            const nodeClass = `absolute z-40 min-w-[40px] min-h-[40px] px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-full flex items-center justify-center gap-1 sm:gap-1.5 text-[10px] sm:text-xs font-bold transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FCA5A5] ${
+            const nodeClass = `absolute z-40 min-w-[40px] min-h-[40px] px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-full flex items-center justify-center gap-1 sm:gap-1.5 text-[10px] sm:text-xs font-bold transition-all duration-200 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#82C1FF] ${
               isSelected
-                ? 'bg-[#DC2626] text-white border border-[#FCA5A5] shadow-[0_0_24px_rgba(239, 68, 68,0.65)] scale-105 sm:scale-110'
-                : 'bg-[#131B26]/95 text-white/85 border border-white/20 hover:bg-[#2D161C] hover:text-white hover:border-[#F87171]/60'
+                ? 'bg-[#0870D5] text-white border border-[#82C1FF] shadow-[0_0_24px_rgba(39,140,255,0.65)] scale-105 sm:scale-110'
+                : 'bg-[#131B26]/95 text-white/85 border border-white/20 hover:bg-[#1B283A] hover:text-white hover:border-[#6AB4FF]/60'
             }`;
 
             if (singlePageMode) {
@@ -323,14 +323,14 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
             type="button"
             onClick={handleOrbClick}
             aria-label={`Appeereo Interactive Growth Hub. Currently showing ${activeDiscipline.title}. Click to cycle disciplines.`}
-            className="group relative z-10 w-[40%] aspect-square rounded-[40%_60%_55%_45%] border border-white/35 bg-gradient-to-br from-[#EF4444] via-[#DC2626] to-[#991B1B] shadow-[inset_0_0_30px_rgba(255,255,255,0.25),0_25px_70px_rgba(0,0,0,0.45)] flex flex-col items-center justify-center animate-morph p-3 sm:p-5 cursor-pointer hover:scale-[1.04] active:scale-[0.97] transition-transform focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FCA5A5]"
+            className="group relative z-10 w-[40%] aspect-square rounded-[40%_60%_55%_45%] border border-white/35 bg-gradient-to-br from-[#1885ED] via-[#0B6CD0] to-[#064891] shadow-[inset_0_0_30px_rgba(255,255,255,0.25),0_25px_70px_rgba(0,0,0,0.45)] flex flex-col items-center justify-center animate-morph p-3 sm:p-5 cursor-pointer hover:scale-[1.04] active:scale-[0.97] transition-transform focus:outline-none focus-visible:ring-2 focus-visible:ring-[#82C1FF]"
             style={{ transform: 'translateZ(36px)' }}
           >
             {/* Pulse Ripple on Discipline Change */}
             <span
               key={pulseKey}
               aria-hidden="true"
-              className="absolute inset-0 rounded-full border-2 border-[#FCA5A5]/60 animate-orb-ripple pointer-events-none"
+              className="absolute inset-0 rounded-full border-2 border-[#82C1FF]/60 animate-orb-ripple pointer-events-none"
             />
 
             <img
@@ -348,7 +348,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
             className="hidden sm:flex absolute -top-4 -right-4 lg:-right-6 z-30 items-center gap-3 p-3.5 rounded-2xl bg-[#131A25]/92 border border-white/20 backdrop-blur-md shadow-2xl animate-float-card-top max-w-[215px]"
             style={{ transform: 'translateZ(24px)' }}
           >
-            <div className="w-9 h-9 rounded-xl bg-[#DC2626] flex items-center justify-center text-white shrink-0 shadow-sm">
+            <div className="w-9 h-9 rounded-xl bg-[#0870D5] flex items-center justify-center text-white shrink-0 shadow-sm">
               <ActiveIcon className="w-4 h-4" />
             </div>
             <div className="min-w-0">
@@ -364,7 +364,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
                 <button
                   type="button"
                   onClick={jumpToServiceSection}
-                  className="inline-flex items-center gap-1 text-[11px] font-bold text-[#FCA5A5] hover:text-white mt-1 transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1 text-[11px] font-bold text-[#82C1FF] hover:text-white mt-1 transition-colors cursor-pointer"
                 >
                   <span>Explore service</span>
                   <ArrowUpRight className="w-3 h-3" />
@@ -372,7 +372,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
               ) : (
                 <Link
                   to={`/services/${activeDiscipline.slug}`}
-                  className="inline-flex items-center gap-1 text-[11px] font-bold text-[#FCA5A5] hover:text-white mt-1 transition-colors"
+                  className="inline-flex items-center gap-1 text-[11px] font-bold text-[#82C1FF] hover:text-white mt-1 transition-colors"
                 >
                   <span>Open scope</span>
                   <ArrowUpRight className="w-3 h-3" />
@@ -390,7 +390,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
               type="button"
               onClick={() => setIsAutoCycling((v) => !v)}
               aria-label={isAutoCycling ? 'Pause orbital rotation' : 'Resume orbital rotation'}
-              className="w-9 h-9 rounded-xl bg-[#EF4444]/20 border border-[#EF4444]/40 hover:bg-[#EF4444] flex items-center justify-center text-[#FCA5A5] hover:text-white shrink-0 transition-colors cursor-pointer"
+              className="w-9 h-9 rounded-xl bg-[#278CFF]/20 border border-[#278CFF]/40 hover:bg-[#278CFF] flex items-center justify-center text-[#82C1FF] hover:text-white shrink-0 transition-colors cursor-pointer"
               title={isAutoCycling ? 'Pause auto-cycle' : 'Resume auto-cycle'}
             >
               {isAutoCycling ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
@@ -402,7 +402,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
               <button
                 type="button"
                 onClick={jumpToServiceSection}
-                className="inline-flex items-center gap-1 text-[11px] text-[#FCA5A5] hover:text-white font-semibold mt-0.5 cursor-pointer transition-colors"
+                className="inline-flex items-center gap-1 text-[11px] text-[#82C1FF] hover:text-white font-semibold mt-0.5 cursor-pointer transition-colors"
               >
                 <span>Filter {activeDiscipline.shortLabel} in services</span>
                 <ArrowUpRight className="w-3 h-3" />
@@ -416,7 +416,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
       <div className="grid grid-cols-1 gap-2.5 mt-4 sm:hidden">
         <div className="flex items-center justify-between gap-2.5 p-3 rounded-xl bg-[#131A25]/95 border border-white/15 shadow-lg">
           <div className="flex items-center gap-2.5 min-w-0">
-            <div className="w-9 h-9 rounded-lg bg-[#DC2626] flex items-center justify-center text-white shrink-0">
+            <div className="w-9 h-9 rounded-lg bg-[#0870D5] flex items-center justify-center text-white shrink-0">
               <ActiveIcon className="w-4 h-4" />
             </div>
             <div className="min-w-0">
@@ -432,7 +432,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
             <button
               type="button"
               onClick={jumpToServiceSection}
-              className="shrink-0 w-9 h-9 rounded-lg bg-white/10 hover:bg-[#DC2626] flex items-center justify-center text-[#FCA5A5] hover:text-white transition-colors cursor-pointer"
+              className="shrink-0 w-9 h-9 rounded-lg bg-white/10 hover:bg-[#0870D5] flex items-center justify-center text-[#82C1FF] hover:text-white transition-colors cursor-pointer"
               aria-label={`View ${activeDiscipline.title} details`}
             >
               <ArrowUpRight className="w-4 h-4" />
@@ -440,7 +440,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
           ) : (
             <Link
               to={`/services/${activeDiscipline.slug}`}
-              className="shrink-0 w-9 h-9 rounded-lg bg-white/10 hover:bg-[#DC2626] flex items-center justify-center text-[#FCA5A5] hover:text-white transition-colors"
+              className="shrink-0 w-9 h-9 rounded-lg bg-white/10 hover:bg-[#0870D5] flex items-center justify-center text-[#82C1FF] hover:text-white transition-colors"
               aria-label={`View ${activeDiscipline.title} details`}
             >
               <ArrowUpRight className="w-4 h-4" />
@@ -454,7 +454,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
             onClick={() => setIsAutoCycling((v) => !v)}
             className="flex items-center gap-2 text-left min-w-0 cursor-pointer"
           >
-            <span className="w-9 h-9 rounded-lg bg-[#EF4444]/20 border border-[#EF4444]/35 flex items-center justify-center text-[#FCA5A5] shrink-0">
+            <span className="w-9 h-9 rounded-lg bg-[#278CFF]/20 border border-[#278CFF]/35 flex items-center justify-center text-[#82C1FF] shrink-0">
               {isAutoCycling ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
             </span>
             <span className="min-w-0">
@@ -469,7 +469,7 @@ export const HeroGraphic: React.FC<HeroGraphicProps> = ({
           <button
             type="button"
             onClick={jumpToServiceSection}
-            className="shrink-0 px-2.5 py-2 rounded-lg bg-[#DC2626] text-white text-[11px] font-bold whitespace-nowrap cursor-pointer"
+            className="shrink-0 px-2.5 py-2 rounded-lg bg-[#0870D5] text-white text-[11px] font-bold whitespace-nowrap cursor-pointer"
           >
             Explore
           </button>

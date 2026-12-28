@@ -9,7 +9,7 @@ export const PrivacyPolicyPage: React.FC = () => {
       {/* Breadcrumb */}
       <div className="container mx-auto px-4 sm:px-5 max-w-[960px] pt-4 sm:pt-6 mb-5 sm:mb-8">
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-[#687383]">
-          <Link to="/" className="hover:text-[#DC2626] transition-colors">
+          <Link to="/" className="hover:text-[#0870D5] transition-colors">
             Home
           </Link>
           <span aria-hidden="true">/</span>
@@ -21,18 +21,18 @@ export const PrivacyPolicyPage: React.FC = () => {
       <section className="container mx-auto px-4 sm:px-5 max-w-[960px] mb-8 sm:mb-10">
         <div className="rounded-3xl bg-[#10151D] text-white p-6 sm:p-12 border border-white/10 shadow-2xl relative overflow-hidden">
           <div
-            className="absolute top-0 right-0 w-72 h-72 bg-[#DC2626]/20 rounded-full blur-3xl pointer-events-none"
+            className="absolute top-0 right-0 w-72 h-72 bg-[#0870D5]/20 rounded-full blur-3xl pointer-events-none"
             aria-hidden="true"
           />
           <div className="relative z-10 space-y-4">
-            <div className="inline-flex items-center gap-2 text-[#FCA5A5] text-xs font-bold tracking-[2px] uppercase">
+            <div className="inline-flex items-center gap-2 text-[#82C1FF] text-xs font-bold tracking-[2px] uppercase">
               <ShieldCheck className="w-4 h-4" />
               <span>Legal &amp; Data Protection</span>
             </div>
             <h1 className="text-3xl sm:text-5xl font-bold font-['Space_Grotesk'] tracking-tight text-white">
               Privacy Policy
             </h1>
-            <p className="text-xs sm:text-sm text-[#FCA5A5] font-semibold">
+            <p className="text-xs sm:text-sm text-[#82C1FF] font-semibold">
               Last Updated: 24 December 2026
             </p>
             <p className="text-sm sm:text-base text-white/80 leading-relaxed max-w-3xl">
@@ -41,7 +41,7 @@ export const PrivacyPolicyPage: React.FC = () => {
                 href="https://appeereo.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#FCA5A5] hover:underline font-medium"
+                className="text-[#82C1FF] hover:underline font-medium"
               >
                 https://appeereo.com
               </a>
@@ -365,27 +365,27 @@ export const PrivacyPolicyPage: React.FC = () => {
                   href="https://appeereo.com"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-2 hover:text-[#DC2626] transition-colors"
+                  className="flex items-center gap-2 hover:text-[#0870D5] transition-colors"
                 >
-                  <Globe className="w-4 h-4 text-[#DC2626] shrink-0" />
+                  <Globe className="w-4 h-4 text-[#0870D5] shrink-0" />
                   <span>Website: https://appeereo.com</span>
                 </a>
                 <a
                   href={`mailto:${SITE_CONFIG.email.address}`}
-                  className="flex items-center gap-2 hover:text-[#DC2626] transition-colors"
+                  className="flex items-center gap-2 hover:text-[#0870D5] transition-colors"
                 >
-                  <Mail className="w-4 h-4 text-[#DC2626] shrink-0" />
+                  <Mail className="w-4 h-4 text-[#0870D5] shrink-0" />
                   <span>Email: {SITE_CONFIG.email.display}</span>
                 </a>
                 <a
                   href={`tel:${SITE_CONFIG.phone.tel}`}
-                  className="flex items-center gap-2 hover:text-[#DC2626] transition-colors"
+                  className="flex items-center gap-2 hover:text-[#0870D5] transition-colors"
                 >
-                  <Phone className="w-4 h-4 text-[#DC2626] shrink-0" />
+                  <Phone className="w-4 h-4 text-[#0870D5] shrink-0" />
                   <span>Phone: {SITE_CONFIG.phone.display}</span>
                 </a>
                 <div className="flex items-start gap-2">
-                  <MapPin className="w-4 h-4 text-[#DC2626] shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#0870D5] shrink-0 mt-0.5" />
                   <span>
                     Address: {SITE_CONFIG.location.addressLine1}, {SITE_CONFIG.location.addressLine2}
                   </span>
@@ -402,7 +402,7 @@ export const PrivacyPolicyPage: React.FC = () => {
               <span>© 2026 Appeereo Marketing. All Rights Reserved.</span>
               <Link
                 to="/"
-                className="inline-flex items-center gap-1.5 font-bold text-[#DC2626] hover:underline"
+                className="inline-flex items-center gap-1.5 font-bold text-[#0870D5] hover:underline"
               >
                 <ArrowLeft className="w-3.5 h-3.5" />
                 <span>Back to Home</span>

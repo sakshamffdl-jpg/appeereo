@@ -59,7 +59,7 @@ export const InsightsPage: React.FC = () => {
       {/* Top Breadcrumb */}
       <div className="container mx-auto px-4 sm:px-5 max-w-[1180px] pt-4 sm:pt-6 mb-5 sm:mb-8">
         <div className="flex items-center gap-2 text-xs font-semibold text-[#687383]">
-          <Link to="/" className="hover:text-[#DC2626] transition-colors">
+          <Link to="/" className="hover:text-[#0870D5] transition-colors">
             Home
           </Link>
           <span>/</span>
@@ -69,13 +69,13 @@ export const InsightsPage: React.FC = () => {
 
       {/* Header */}
       <section className="container mx-auto px-4 sm:px-5 max-w-3xl mb-10 sm:mb-16 text-center">
-        <div className="inline-flex items-center gap-2 text-[#DC2626] text-xs font-bold tracking-[2px] uppercase mb-3 sm:mb-4">
+        <div className="inline-flex items-center gap-2 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase mb-3 sm:mb-4">
           <BookOpen className="w-4 h-4" />
           Field Notes & Playbooks
         </div>
         <h1 className="text-3xl sm:text-6xl font-bold font-['Space_Grotesk'] text-[#10151D] tracking-tight leading-[1.06]">
           Marketing Intelligence for <br className="hidden sm:inline" />
-          <span className="text-[#DC2626]">Modern Operators.</span>
+          <span className="text-[#0870D5]">Modern Operators.</span>
         </h1>
         <p className="text-[#687383] text-sm sm:text-lg mt-4 sm:mt-5 leading-relaxed">
           Tactical playbooks, technical breakdowns, and strategic essays directly from our growth
@@ -88,7 +88,7 @@ export const InsightsPage: React.FC = () => {
         <section className="container mx-auto px-4 sm:px-5 max-w-[1180px] mb-12 sm:mb-16">
           <div
             onClick={() => setSelectedArticle(featured)}
-            className="group rounded-3xl bg-white border border-[rgba(16,21,29,0.12)] overflow-hidden shadow-md hover:shadow-2xl hover:border-[#DC2626]/50 transition-all cursor-pointer"
+            className="group rounded-3xl bg-white border border-[rgba(16,21,29,0.12)] overflow-hidden shadow-md hover:shadow-2xl hover:border-[#0870D5]/50 transition-all cursor-pointer"
           >
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 lg:gap-8 items-center">
               <div className="lg:col-span-7 h-52 sm:h-96 w-full overflow-hidden bg-slate-900 relative">
@@ -98,14 +98,14 @@ export const InsightsPage: React.FC = () => {
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
                 />
-                <span className="absolute top-3.5 left-3.5 sm:top-4 sm:left-4 px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-[#DC2626] text-white shadow-md">
+                <span className="absolute top-3.5 left-3.5 sm:top-4 sm:left-4 px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold uppercase tracking-wider bg-[#0870D5] text-white shadow-md">
                   Featured Masterclass
                 </span>
               </div>
 
               <div className="lg:col-span-5 p-5 sm:p-8 lg:pr-10 space-y-4">
                 <div className="flex items-center gap-3 text-xs text-[#687383]">
-                  <span className="font-bold text-[#DC2626] uppercase tracking-wider">
+                  <span className="font-bold text-[#0870D5] uppercase tracking-wider">
                     {featured.category}
                   </span>
                   <span>•</span>
@@ -115,7 +115,7 @@ export const InsightsPage: React.FC = () => {
                   </span>
                 </div>
 
-                <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-[#10151D] group-hover:text-[#DC2626] transition-colors leading-tight">
+                <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] text-[#10151D] group-hover:text-[#0870D5] transition-colors leading-tight">
                   {featured.title}
                 </h2>
 
@@ -127,7 +127,7 @@ export const InsightsPage: React.FC = () => {
                     <span className="text-[#687383]">{featured.authorRole}</span>
                   </div>
 
-                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#DC2626]">
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#0870D5]">
                     Read Full Playbook
                     <ArrowUpRight className="w-4 h-4" />
                   </span>
@@ -149,7 +149,7 @@ export const InsightsPage: React.FC = () => {
             <article
               key={article.id}
               onClick={() => setSelectedArticle(article)}
-              className="group bg-white rounded-3xl border border-[rgba(16,21,29,0.12)] overflow-hidden shadow-sm hover:shadow-xl hover:border-[#DC2626]/50 transition-all flex flex-col justify-between cursor-pointer"
+              className="group bg-white rounded-3xl border border-[rgba(16,21,29,0.12)] overflow-hidden shadow-sm hover:shadow-xl hover:border-[#0870D5]/50 transition-all flex flex-col justify-between cursor-pointer"
             >
               <div>
                 <div className="relative h-44 sm:h-48 w-full overflow-hidden bg-slate-900">
@@ -173,7 +173,7 @@ export const InsightsPage: React.FC = () => {
                     <span>{article.readTime}</span>
                   </div>
 
-                  <h4 className="text-lg font-bold font-['Space_Grotesk'] text-[#10151D] group-hover:text-[#DC2626] transition-colors leading-snug">
+                  <h4 className="text-lg font-bold font-['Space_Grotesk'] text-[#10151D] group-hover:text-[#0870D5] transition-colors leading-snug">
                     {article.title}
                   </h4>
 
@@ -183,7 +183,7 @@ export const InsightsPage: React.FC = () => {
                 </div>
               </div>
 
-              <div className="p-5 sm:p-6 pt-0 border-t border-gray-50 flex items-center justify-between text-xs font-bold text-[#DC2626]">
+              <div className="p-5 sm:p-6 pt-0 border-t border-gray-50 flex items-center justify-between text-xs font-bold text-[#0870D5]">
                 <span>Read Playbook</span>
                 <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </div>
@@ -196,7 +196,7 @@ export const InsightsPage: React.FC = () => {
       <section className="container mx-auto px-4 sm:px-5 max-w-[1180px]">
         <div className="rounded-3xl bg-[#10151D] text-white p-5 sm:p-12 border border-white/10 shadow-2xl">
           <div className="max-w-2xl mx-auto text-center space-y-5">
-            <div className="inline-flex items-center gap-2 text-[#FCA5A5] text-xs font-bold tracking-[2px] uppercase">
+            <div className="inline-flex items-center gap-2 text-[#82C1FF] text-xs font-bold tracking-[2px] uppercase">
               <Sparkles className="w-4 h-4" />
               Weekly Growth Briefing
             </div>
@@ -231,13 +231,13 @@ export const InsightsPage: React.FC = () => {
                     placeholder="Enter your work email address"
                     required
                     className={`flex-1 px-5 py-3 rounded-xl bg-white/10 border text-base sm:text-sm text-white placeholder-white/50 focus:outline-none transition-all ${
-                      newsletterError ? 'border-rose-400 focus:border-rose-400' : 'border-white/20 focus:border-[#F87171]'
+                      newsletterError ? 'border-rose-400 focus:border-rose-400' : 'border-white/20 focus:border-[#64B4FF]'
                     }`}
                   />
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="px-6 py-3 rounded-xl bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-sm transition-all shadow-md shadow-[#DC2626]/25 cursor-pointer shrink-0 active:scale-[0.99]"
+                    className="px-6 py-3 rounded-xl bg-[#0870D5] hover:bg-[#005FBD] text-white font-bold text-sm transition-all shadow-md shadow-[#0870D5]/25 cursor-pointer shrink-0 active:scale-[0.99]"
                   >
                     {isSubmitting ? 'Joining...' : 'Subscribe Free ↗'}
                   </button>
@@ -269,13 +269,13 @@ export const InsightsPage: React.FC = () => {
               type="button"
               onClick={() => setSelectedArticle(null)}
               aria-label="Close article reader"
-              className="absolute top-3.5 right-3.5 sm:top-5 sm:right-5 w-10 h-10 rounded-full bg-gray-100 hover:bg-[#DC2626] hover:text-white flex items-center justify-center text-gray-500 transition-colors cursor-pointer"
+              className="absolute top-3.5 right-3.5 sm:top-5 sm:right-5 w-10 h-10 rounded-full bg-gray-100 hover:bg-[#0870D5] hover:text-white flex items-center justify-center text-gray-500 transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
 
             <div className="space-y-4 mb-6">
-              <span className="px-3 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-[#FEF2F2] text-[#DC2626]">
+              <span className="px-3 py-1 rounded-md text-[11px] font-bold uppercase tracking-wider bg-[#EAF4FF] text-[#0870D5]">
                 {selectedArticle.category}
               </span>
 
@@ -316,7 +316,7 @@ export const InsightsPage: React.FC = () => {
               <Link
                 to="/contact"
                 onClick={() => setSelectedArticle(null)}
-                className="w-full sm:w-auto text-center px-6 py-3 min-h-[44px] rounded-full bg-[#DC2626] text-white text-xs sm:text-sm font-bold hover:bg-[#B91C1C] transition-all flex items-center justify-center gap-1.5 active:scale-[0.99]"
+                className="w-full sm:w-auto text-center px-6 py-3 min-h-[44px] rounded-full bg-[#0870D5] text-white text-xs sm:text-sm font-bold hover:bg-[#005FBD] transition-all flex items-center justify-center gap-1.5 active:scale-[0.99]"
               >
                 <span>Discuss Applying This Strategy</span>
                 <ArrowUpRight className="w-4 h-4" />

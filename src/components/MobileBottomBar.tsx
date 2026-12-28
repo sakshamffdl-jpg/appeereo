@@ -19,7 +19,7 @@ export const MobileBottomBar: React.FC<MobileBottomBarProps> = ({ onOpenEnquiry 
         className="w-10 h-10 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center shrink-0 border border-white/10 active:scale-95 transition-transform"
         aria-label="Call Appeereo Marketing"
       >
-        <Phone className="w-4 h-4 text-[#FCA5A5]" />
+        <Phone className="w-4 h-4 text-[#82C1FF]" />
       </a>
 
       {/* 1-Tap Contact Us */}
@@ -28,7 +28,7 @@ export const MobileBottomBar: React.FC<MobileBottomBarProps> = ({ onOpenEnquiry 
         className="flex-1 min-h-[40px] px-3 py-2 rounded-xl bg-white/10 border border-white/15 text-white font-bold text-xs flex items-center justify-center gap-1.5 active:scale-[0.98] transition-transform whitespace-nowrap"
         aria-label="Go to Contact Page"
       >
-        <Send className="w-3.5 h-3.5 text-[#FCA5A5] shrink-0" />
+        <Send className="w-3.5 h-3.5 text-[#82C1FF] shrink-0" />
         <span className="truncate">Contact</span>
       </Link>
 
@@ -36,7 +36,7 @@ export const MobileBottomBar: React.FC<MobileBottomBarProps> = ({ onOpenEnquiry 
       <button
         type="button"
         onClick={onOpenEnquiry}
-        className="flex-1 min-h-[40px] px-3 py-2 rounded-xl bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-md shadow-[#DC2626]/30 active:scale-[0.98] transition-transform cursor-pointer whitespace-nowrap"
+        className="flex-1 min-h-[40px] px-3 py-2 rounded-xl bg-[#0870D5] hover:bg-[#005FBD] text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-md shadow-[#0870D5]/30 active:scale-[0.98] transition-transform cursor-pointer whitespace-nowrap"
         aria-label="Request Free Growth Audit"
       >
         <span className="truncate">Free Audit</span>

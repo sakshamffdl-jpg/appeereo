@@ -52,18 +52,18 @@ export const IntroSplash: React.FC = () => {
       aria-hidden="true"
     >
       {/* Background radial glow */}
-      <div className="absolute w-[320px] sm:w-[400px] h-[320px] sm:h-[400px] rounded-full bg-[#DC2626]/25 blur-3xl pointer-events-none animate-pulse" />
+      <div className="absolute w-[320px] sm:w-[400px] h-[320px] sm:h-[400px] rounded-full bg-[#0870D5]/25 blur-3xl pointer-events-none animate-pulse" />
 
       {/* Center Logo & Brand Block */}
       <div className="relative z-10 flex flex-col items-center text-center space-y-4">
         {/* Pulsing ring behind logo */}
         <div className="relative flex items-center justify-center">
-          <div className="absolute w-28 h-28 rounded-full border border-[#EF4444]/40 animate-ping opacity-30" />
+          <div className="absolute w-28 h-28 rounded-full border border-[#278CFF]/40 animate-ping opacity-30" />
           <div className="w-20 h-20 rounded-2xl flex items-center justify-center p-2 shadow-2xl relative z-10">
             <img
               src="/assets/aistudio/logo-white-transparent.png"
               alt="Appeereo"
-              className="w-16 h-16 object-contain drop-shadow-[0_0_20px_rgba(239, 68, 68,0.7)] animate-in zoom-in-75 duration-300"
+              className="w-16 h-16 object-contain drop-shadow-[0_0_20px_rgba(39,140,255,0.7)] animate-in zoom-in-75 duration-300"
             />
           </div>
         </div>
@@ -73,7 +73,7 @@ export const IntroSplash: React.FC = () => {
           <div className="text-2xl sm:text-3xl font-extrabold font-['Space_Grotesk'] text-white tracking-tight">
             appeereo
           </div>
-          <p className="text-[10px] tracking-[4px] text-[#FCA5A5] font-bold font-['DM_Sans'] uppercase">
+          <p className="text-[10px] tracking-[4px] text-[#82C1FF] font-bold font-['DM_Sans'] uppercase">
             MARKETING
           </p>
         </div>
@@ -81,7 +81,7 @@ export const IntroSplash: React.FC = () => {
         {/* 0.5s Fast Progress Line */}
         <div className="w-36 h-1 bg-white/10 rounded-full overflow-hidden mt-3 relative">
           <div
-            className="h-full bg-gradient-to-r from-[#DC2626] to-[#EF4444] rounded-full"
+            className="h-full bg-gradient-to-r from-[#0870D5] to-[#278CFF] rounded-full"
             style={{
               animation: 'introBar 0.5s ease-out forwards',
             }}

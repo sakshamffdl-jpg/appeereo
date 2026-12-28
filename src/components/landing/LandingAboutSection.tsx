@@ -37,7 +37,7 @@ export const LandingAboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry
   return (
     <section
       id="about"
-      className="relative py-14 sm:py-20 lg:py-24 bg-[#DC2626] text-white overflow-hidden scroll-mt-20"
+      className="relative py-14 sm:py-20 lg:py-24 bg-[#0870D5] text-white overflow-hidden scroll-mt-20"
     >
       {/* Background Watermark A */}
       <span
@@ -53,12 +53,12 @@ export const LandingAboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry
           {/* Header & Official Introduction */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-end pb-8 border-b border-[rgba(16,21,29,0.08)]">
             <div className="lg:col-span-7 space-y-3.5">
-              <div className="inline-flex items-center gap-2.5 text-[#DC2626] text-xs font-bold tracking-[2px] uppercase">
+              <div className="inline-flex items-center gap-2.5 text-[#0870D5] text-xs font-bold tracking-[2px] uppercase">
                 <span className="w-6 h-[2px] bg-current inline-block" />
                 About Appeereo
               </div>
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight text-[#10151D]">
-                We don't do <span className="text-[#DC2626]">forgettable.</span> We do meaningful.
+                We don't do <span className="text-[#0870D5]">forgettable.</span> We do meaningful.
               </h2>
             </div>
 
@@ -71,7 +71,7 @@ export const LandingAboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry
               <button
                 type="button"
                 onClick={onOpenEnquiry}
-                className="inline-flex items-center justify-center gap-1.5 min-h-[40px] px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 cursor-pointer active:scale-[0.99]"
+                className="inline-flex items-center justify-center gap-1.5 min-h-[40px] px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-white bg-[#0870D5] hover:bg-[#005FBD] hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 cursor-pointer active:scale-[0.99]"
               >
                 <span>Let's work together</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -86,14 +86,14 @@ export const LandingAboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry
               return (
                 <article
                   key={pillar.title}
-                  className="rounded-2xl bg-[#F6F8FB] border border-[rgba(16,21,29,0.08)] p-5 sm:p-6 shadow-xs hover:shadow-lg hover:-translate-y-1 hover:border-[#DC2626]/30 transition-all duration-200 flex flex-col justify-between space-y-4"
+                  className="rounded-2xl bg-[#F6F8FB] border border-[rgba(16,21,29,0.08)] p-5 sm:p-6 shadow-xs hover:shadow-lg hover:-translate-y-1 hover:border-[#0870D5]/30 transition-all duration-200 flex flex-col justify-between space-y-4"
                 >
                   <div className="space-y-3">
                     <div className="flex items-center justify-between">
-                      <div className="w-11 h-11 rounded-xl bg-[#FEF2F2] text-[#DC2626] flex items-center justify-center">
+                      <div className="w-11 h-11 rounded-xl bg-[#EAF4FF] text-[#0870D5] flex items-center justify-center">
                         <Icon className="w-5 h-5" />
                       </div>
-                      <span className="text-[10px] font-bold uppercase tracking-widest text-[#DC2626]/80">
+                      <span className="text-[10px] font-bold uppercase tracking-widest text-[#0870D5]/80">
                         {pillar.eyebrow}
                       </span>
                     </div>
@@ -122,7 +122,7 @@ export const LandingAboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry
               <div className="text-2xl sm:text-3xl lg:text-5xl font-extrabold font-['Space_Grotesk'] tracking-tight text-white tabular-nums">
                 {item.number}
               </div>
-              <div className="text-[11px] sm:text-xs lg:text-sm font-bold text-[#FECACA] uppercase tracking-wider">
+              <div className="text-[11px] sm:text-xs lg:text-sm font-bold text-[#C5E4FF] uppercase tracking-wider">
                 {item.label}
               </div>
               <div className="text-[10px] sm:text-xs text-white/75 leading-snug">

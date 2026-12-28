@@ -26,7 +26,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquiry, onSelectCategory }) =
     <>
       <section
         id="home"
-        className="relative min-h-[auto] lg:min-h-[740px] pt-20 sm:pt-28 md:pt-32 lg:pt-36 pb-10 sm:pb-16 lg:pb-20 text-white overflow-hidden flex items-center bg-[radial-gradient(circle_at_80%_40%,rgba(220, 38, 38,0.5),transparent_35%),linear-gradient(120deg,#171C25,#262C36_55%,#3B1219)]"
+        className="relative min-h-[auto] lg:min-h-[740px] pt-20 sm:pt-28 md:pt-32 lg:pt-36 pb-10 sm:pb-16 lg:pb-20 text-white overflow-hidden flex items-center bg-[radial-gradient(circle_at_80%_40%,rgba(8,112,213,0.5),transparent_35%),linear-gradient(120deg,#171C25,#262C36_55%,#172B43)]"
       >
         {/* Background Decorative Rings */}
         <div
@@ -38,14 +38,14 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquiry, onSelectCategory }) =
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-10 md:gap-12 lg:gap-8 items-center">
             {/* Left Content */}
             <div className="lg:col-span-6 xl:col-span-7 space-y-4 sm:space-y-6 text-center lg:text-left">
-              <div className="inline-flex items-center gap-2 sm:gap-2.5 text-[#FCA5A5] text-[11px] sm:text-xs font-bold tracking-[2px] uppercase">
+              <div className="inline-flex items-center gap-2 sm:gap-2.5 text-[#82C1FF] text-[11px] sm:text-xs font-bold tracking-[2px] uppercase">
                 <span className="w-5 sm:w-6 h-[2px] bg-current inline-block" />
                 Creative Minds. Measurable Growth.
               </div>
 
               <h1 className="text-[32px] sm:text-5xl lg:text-[54px] xl:text-7xl font-bold font-['Space_Grotesk'] leading-[1.08] sm:leading-[1.02] tracking-tight text-white text-balance">
                 Digital marketing <br className="hidden sm:inline" />
-                <span className="text-[#F87171]">done right.</span>
+                <span className="text-[#6AB4FF]">done right.</span>
               </h1>
 
               <p className="text-white/80 text-sm sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal">
@@ -58,7 +58,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquiry, onSelectCategory }) =
                 <button
                   type="button"
                   onClick={onOpenEnquiry}
-                  className="inline-flex items-center justify-center gap-1 sm:gap-1.5 min-h-[40px] px-2.5 sm:px-5 py-2.5 sm:py-3 rounded-xl font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] active:scale-[0.99] transition-all shadow-md shadow-[#DC2626]/25 cursor-pointer text-[11px] sm:text-sm whitespace-nowrap shrink-0"
+                  className="inline-flex items-center justify-center gap-1 sm:gap-1.5 min-h-[40px] px-2.5 sm:px-5 py-2.5 sm:py-3 rounded-xl font-bold text-white bg-[#0870D5] hover:bg-[#005FBD] active:scale-[0.99] transition-all shadow-md shadow-[#0870D5]/25 cursor-pointer text-[11px] sm:text-sm whitespace-nowrap shrink-0"
                 >
                   <span>Grow with Appeereo</span>
                   <ArrowUpRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
@@ -67,7 +67,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquiry, onSelectCategory }) =
                 <a
                   href="#services"
                   onClick={scrollToServices}
-                  className="inline-flex items-center justify-center gap-1 sm:gap-1.5 min-h-[40px] px-2.5 sm:px-5 py-2.5 sm:py-3 rounded-xl font-bold text-white border border-white/35 hover:bg-white hover:text-[#DC2626] active:scale-[0.99] transition-all text-[11px] sm:text-sm whitespace-nowrap shrink-0"
+                  className="inline-flex items-center justify-center gap-1 sm:gap-1.5 min-h-[40px] px-2.5 sm:px-5 py-2.5 sm:py-3 rounded-xl font-bold text-white border border-white/35 hover:bg-white hover:text-[#0870D5] active:scale-[0.99] transition-all text-[11px] sm:text-sm whitespace-nowrap shrink-0"
                 >
                   <span>Explore our services</span>
                   <ArrowDown className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
@@ -95,15 +95,15 @@ export const Hero: React.FC<HeroProps> = ({ onOpenEnquiry, onSelectCategory }) =
           </p>
 
           <div className="flex flex-wrap items-center justify-center md:justify-end lg:justify-between gap-x-5 gap-y-2 sm:gap-5 lg:gap-8 text-[#8B94A1] font-bold font-['Space_Grotesk'] text-xs sm:text-sm tracking-wider uppercase flex-1">
-            <span className="hover:text-[#DC2626] transition-colors cursor-default whitespace-nowrap">STRATEGY</span>
-            <span className="hidden sm:inline text-[#DC2626]/30" aria-hidden="true">•</span>
-            <span className="hover:text-[#DC2626] transition-colors cursor-default whitespace-nowrap">SEO</span>
-            <span className="hidden sm:inline text-[#DC2626]/30" aria-hidden="true">•</span>
-            <span className="hover:text-[#DC2626] transition-colors cursor-default whitespace-nowrap">SOCIAL</span>
-            <span className="hidden sm:inline text-[#DC2626]/30" aria-hidden="true">•</span>
-            <span className="hover:text-[#DC2626] transition-colors cursor-default whitespace-nowrap">CREATIVE</span>
-            <span className="hidden sm:inline text-[#DC2626]/30" aria-hidden="true">•</span>
-            <span className="hover:text-[#DC2626] transition-colors cursor-default whitespace-nowrap">GROWTH</span>
+            <span className="hover:text-[#0870D5] transition-colors cursor-default whitespace-nowrap">STRATEGY</span>
+            <span className="hidden sm:inline text-[#0870D5]/30" aria-hidden="true">•</span>
+            <span className="hover:text-[#0870D5] transition-colors cursor-default whitespace-nowrap">SEO</span>
+            <span className="hidden sm:inline text-[#0870D5]/30" aria-hidden="true">•</span>
+            <span className="hover:text-[#0870D5] transition-colors cursor-default whitespace-nowrap">SOCIAL</span>
+            <span className="hidden sm:inline text-[#0870D5]/30" aria-hidden="true">•</span>
+            <span className="hover:text-[#0870D5] transition-colors cursor-default whitespace-nowrap">CREATIVE</span>
+            <span className="hidden sm:inline text-[#0870D5]/30" aria-hidden="true">•</span>
+            <span className="hover:text-[#0870D5] transition-colors cursor-default whitespace-nowrap">GROWTH</span>
           </div>
         </div>
       </section>

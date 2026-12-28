@@ -64,7 +64,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
     { name: 'Contact', path: '/contact' },
   ];
 
-  const renderServiceIcon = (name: string, className = 'w-4 h-4 text-[#DC2626]') => {
+  const renderServiceIcon = (name: string, className = 'w-4 h-4 text-[#0870D5]') => {
     switch (name) {
       case 'Search':
         return <Search className={className} />;
@@ -106,7 +106,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
             <img
               src="/assets/aistudio/logo-white-transparent.png"
               alt="Appeereo Marketing Logo"
-              className="h-8 w-8 sm:h-9 sm:w-9 object-contain group-hover:scale-105 transition-transform shrink-0 drop-shadow-[0_2px_10px_rgba(239, 68, 68,0.4)]"
+              className="h-8 w-8 sm:h-9 sm:w-9 object-contain group-hover:scale-105 transition-transform shrink-0 drop-shadow-[0_2px_10px_rgba(39,140,255,0.4)]"
             />
             <span className="flex flex-col leading-none">
               <span className="tracking-tight text-lg sm:text-xl font-bold font-['Space_Grotesk'] text-white">
@@ -148,7 +148,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                     {/* Desktop Mega Menu Dropdown */}
                     {servicesDropdown && (
                       <div className="absolute top-full left-0 w-80 bg-[#171F2B] border border-white/15 rounded-2xl p-4 shadow-2xl backdrop-blur-xl animate-in fade-in slide-in-from-top-2 duration-150">
-                        <div className="text-[10px] font-bold uppercase tracking-widest text-[#FCA5A5] mb-2 px-2">
+                        <div className="text-[10px] font-bold uppercase tracking-widest text-[#82C1FF] mb-2 px-2">
                           Service Practice Areas
                         </div>
                         <div className="space-y-1">
@@ -158,11 +158,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                               to={`/services/${s.slug}`}
                               className="flex items-center gap-3 p-2.5 rounded-xl hover:bg-white/10 transition-colors group/item"
                             >
-                              <div className="w-7 h-7 rounded-lg bg-white/10 flex items-center justify-center shrink-0 group-hover/item:bg-[#DC2626] transition-colors">
+                              <div className="w-7 h-7 rounded-lg bg-white/10 flex items-center justify-center shrink-0 group-hover/item:bg-[#0870D5] transition-colors">
                                 {renderServiceIcon(s.iconName)}
                               </div>
                               <div>
-                                <div className="text-xs font-bold text-white group-hover/item:text-[#FCA5A5] transition-colors">
+                                <div className="text-xs font-bold text-white group-hover/item:text-[#82C1FF] transition-colors">
                                   {s.title}
                                 </div>
                                 <div className="text-[10px] text-white/50">{s.metrics} lift</div>
@@ -175,7 +175,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                           <Link
                             to="/services"
                             onClick={() => setServicesDropdown(false)}
-                            className="text-xs font-bold text-[#FCA5A5] hover:underline inline-flex items-center gap-1"
+                            className="text-xs font-bold text-[#82C1FF] hover:underline inline-flex items-center gap-1"
                           >
                             <span>View All Services</span>
                             <ArrowUpRight className="w-3 h-3" />
@@ -193,7 +193,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                   to={link.path}
                   className={`transition-colors py-1 relative whitespace-nowrap shrink-0 ${
                     isActive
-                      ? 'text-white font-semibold after:content-[""] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#EF4444]'
+                      ? 'text-white font-semibold after:content-[""] after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-[#278CFF]'
                       : 'text-white/75 hover:text-white'
                   }`}
                 >
@@ -207,7 +207,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
           <div className="flex items-center gap-2.5 shrink-0">
             <Link
               to="/contact"
-              className="hidden sm:inline-flex items-center gap-1.5 px-4 lg:px-5 py-2 lg:py-2.5 rounded-full text-xs lg:text-sm font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] hover:-translate-y-0.5 transition-all shadow-md shadow-[#DC2626]/25 whitespace-nowrap shrink-0"
+              className="hidden sm:inline-flex items-center gap-1.5 px-4 lg:px-5 py-2 lg:py-2.5 rounded-full text-xs lg:text-sm font-bold text-white bg-[#0870D5] hover:bg-[#005FBD] hover:-translate-y-0.5 transition-all shadow-md shadow-[#0870D5]/25 whitespace-nowrap shrink-0"
             >
               <span>Let's talk</span>
               <ArrowUpRight className="w-4 h-4" />
@@ -248,7 +248,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                   className="h-7 w-7 object-contain"
                 />
                 <span className="text-base font-bold font-['Space_Grotesk'] text-white">
-                  appeereo <span className="text-[#FCA5A5] text-xs uppercase tracking-wider">Nav</span>
+                  appeereo <span className="text-[#82C1FF] text-xs uppercase tracking-wider">Nav</span>
                 </span>
               </div>
               <button
@@ -278,7 +278,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                           onClick={() => setMobileOpen(false)}
                           className={`flex-1 py-2.5 px-3.5 rounded-xl text-sm font-bold transition-all ${
                             isActive
-                              ? 'bg-[#DC2626] text-white shadow-md'
+                              ? 'bg-[#0870D5] text-white shadow-md'
                               : 'text-white/90 hover:bg-white/5'
                           }`}
                         >
@@ -292,7 +292,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                         >
                           <ChevronDown
                             className={`w-4 h-4 transition-transform ${
-                              mobileServicesOpen ? 'rotate-180 text-[#FCA5A5]' : ''
+                              mobileServicesOpen ? 'rotate-180 text-[#82C1FF]' : ''
                             }`}
                           />
                         </button>
@@ -308,8 +308,8 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                               onClick={() => setMobileOpen(false)}
                               className="flex items-center gap-2.5 p-2 rounded-xl hover:bg-white/10 text-xs font-semibold text-white/85"
                             >
-                              <div className="w-6 h-6 rounded-lg bg-[#DC2626]/20 flex items-center justify-center shrink-0">
-                                {renderServiceIcon(s.iconName, 'w-3 h-3 text-[#FCA5A5]')}
+                              <div className="w-6 h-6 rounded-lg bg-[#0870D5]/20 flex items-center justify-center shrink-0">
+                                {renderServiceIcon(s.iconName, 'w-3 h-3 text-[#82C1FF]')}
                               </div>
                               <span className="truncate">{s.title}</span>
                             </Link>
@@ -327,7 +327,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                     onClick={() => setMobileOpen(false)}
                     className={`block py-2.5 px-3.5 rounded-xl text-sm font-bold transition-all ${
                       isActive
-                        ? 'bg-[#DC2626] text-white shadow-md'
+                        ? 'bg-[#0870D5] text-white shadow-md'
                         : 'text-white/90 hover:bg-white/5'
                     }`}
                   >
@@ -342,7 +342,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
               <Link
                 to="/contact"
                 onClick={() => setMobileOpen(false)}
-                className="w-full py-3.5 px-4 rounded-2xl bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-[#DC2626]/30 active:scale-[0.99] transition-transform"
+                className="w-full py-3.5 px-4 rounded-2xl bg-[#0870D5] hover:bg-[#005FBD] text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-[#0870D5]/30 active:scale-[0.99] transition-transform"
               >
                 <span>Book Free Growth Audit</span>
                 <ArrowUpRight className="w-4 h-4" />
@@ -353,7 +353,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenEnquiry }) => {
                   href="tel:+918107190955"
                   className="py-2.5 px-3 rounded-xl bg-white/5 border border-white/10 text-white/80 text-xs font-semibold flex items-center justify-center gap-1.5"
                 >
-                  <Phone className="w-3.5 h-3.5 text-[#FCA5A5]" />
+                  <Phone className="w-3.5 h-3.5 text-[#82C1FF]" />
                   <span>Call Us</span>
                 </a>
                 <button

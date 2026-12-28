@@ -43,7 +43,7 @@ export const LandingReviewsSection: React.FC = () => {
     >
       {/* Subtle ambient accent */}
       <div
-        className="hidden sm:block absolute -top-28 right-0 w-80 h-80 bg-[#DC2626]/15 rounded-full blur-3xl pointer-events-none"
+        className="hidden sm:block absolute -top-28 right-0 w-80 h-80 bg-[#0870D5]/15 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
       />
 
@@ -51,12 +51,12 @@ export const LandingReviewsSection: React.FC = () => {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-10">
           <div>
-            <div className="inline-flex items-center gap-2 text-[#FCA5A5] text-xs font-bold tracking-[2px] uppercase mb-2.5">
-              <Quote className="w-3.5 h-3.5 text-[#FCA5A5]" />
+            <div className="inline-flex items-center gap-2 text-[#82C1FF] text-xs font-bold tracking-[2px] uppercase mb-2.5">
+              <Quote className="w-3.5 h-3.5 text-[#82C1FF]" />
               Reviews &amp; Testimonials
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight text-white">
-              What clients say about <span className="text-[#FCA5A5]">working with us.</span>
+              What clients say about <span className="text-[#80C4FF]">working with us.</span>
             </h2>
           </div>
 
@@ -71,7 +71,7 @@ export const LandingReviewsSection: React.FC = () => {
               <button
                 type="button"
                 onClick={handlePrev}
-                className="w-10 h-10 rounded-full bg-white/5 hover:bg-[#DC2626] border border-white/15 flex items-center justify-center text-white transition-colors cursor-pointer"
+                className="w-10 h-10 rounded-full bg-white/5 hover:bg-[#0870D5] border border-white/15 flex items-center justify-center text-white transition-colors cursor-pointer"
                 aria-label="Previous testimonial"
               >
                 <ChevronLeft className="w-4 h-4" />
@@ -79,7 +79,7 @@ export const LandingReviewsSection: React.FC = () => {
               <button
                 type="button"
                 onClick={handleNext}
-                className="w-10 h-10 rounded-full bg-white/5 hover:bg-[#DC2626] border border-white/15 flex items-center justify-center text-white transition-colors cursor-pointer"
+                className="w-10 h-10 rounded-full bg-white/5 hover:bg-[#0870D5] border border-white/15 flex items-center justify-center text-white transition-colors cursor-pointer"
                 aria-label="Next testimonial"
               >
                 <ChevronRight className="w-4 h-4" />
@@ -93,7 +93,7 @@ export const LandingReviewsSection: React.FC = () => {
           {visibleSlides.map((review, idx) => (
             <article
               key={`${review.id}-${activeIndex}-${idx}`}
-              className={`rounded-2xl bg-[#171F2B] border border-white/10 p-5 sm:p-6 flex flex-col justify-between hover:border-[#EF4444]/50 transition-all duration-300 space-y-4 ${
+              className={`rounded-2xl bg-[#171F2B] border border-white/10 p-5 sm:p-6 flex flex-col justify-between hover:border-[#278CFF]/50 transition-all duration-300 space-y-4 ${
                 idx > 0 ? 'hidden md:flex' : 'flex'
               }`}
             >
@@ -117,7 +117,7 @@ export const LandingReviewsSection: React.FC = () => {
               <div className="pt-4 border-t border-white/10 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3 min-w-0">
                   <div
-                    className="w-10 h-10 rounded-full bg-[#DC2626]/25 border border-[#FCA5A5]/30 flex items-center justify-center text-xs font-bold text-[#FCA5A5] shrink-0"
+                    className="w-10 h-10 rounded-full bg-[#0870D5]/25 border border-[#82C1FF]/30 flex items-center justify-center text-xs font-bold text-[#82C1FF] shrink-0"
                     aria-hidden="true"
                   >
                     {review.initials || <User className="w-4 h-4" />}
@@ -132,7 +132,7 @@ export const LandingReviewsSection: React.FC = () => {
                   </div>
                 </div>
 
-                <span className="text-[10px] font-semibold text-[#FCA5A5] bg-[#DC2626]/20 px-2.5 py-1 rounded-md border border-[#DC2626]/30 shrink-0">
+                <span className="text-[10px] font-semibold text-[#82C1FF] bg-[#0870D5]/20 px-2.5 py-1 rounded-md border border-[#0870D5]/30 shrink-0">
                   {review.serviceTag}
                 </span>
               </div>
@@ -144,7 +144,7 @@ export const LandingReviewsSection: React.FC = () => {
         <div className="mt-7 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-white/55">
             Sample review cards shown as placeholders — easily replace in{' '}
-            <code className="text-[#FCA5A5]">src/data/siteData.ts</code> once verified client reviews are added.
+            <code className="text-[#82C1FF]">src/data/siteData.ts</code> once verified client reviews are added.
           </p>
 
           <div className="flex items-center gap-2" role="tablist" aria-label="Testimonial slides">
@@ -154,7 +154,7 @@ export const LandingReviewsSection: React.FC = () => {
                 type="button"
                 onClick={() => setActiveIndex(idx)}
                 className={`h-2 rounded-full transition-all cursor-pointer ${
-                  activeIndex === idx ? 'w-7 bg-[#EF4444]' : 'w-2 bg-white/25 hover:bg-white/45'
+                  activeIndex === idx ? 'w-7 bg-[#278CFF]' : 'w-2 bg-white/25 hover:bg-white/45'
                 }`}
                 aria-label={`Show testimonial ${idx + 1}`}
                 aria-selected={activeIndex === idx}

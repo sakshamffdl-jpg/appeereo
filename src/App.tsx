@@ -102,7 +102,7 @@ const AppContent: React.FC = () => {
       {/* Top Scroll Progress Line (moves forward on scroll down, backward on scroll up) */}
       <ScrollProgressBar />
 
-      <div className="relative min-h-screen overflow-x-clip bg-[#F6F8FB] text-[#10151D] font-['DM_Sans'] antialiased selection:bg-[#DC2626] selection:text-white flex flex-col justify-between">
+      <div className="relative min-h-screen overflow-x-clip bg-[#F6F8FB] text-[#10151D] font-['DM_Sans'] antialiased selection:bg-[#0870D5] selection:text-white flex flex-col justify-between">
         {/* Interactive Ambient Particle Network */}
         <AmbientCanvas />
 

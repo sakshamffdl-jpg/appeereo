@@ -14,7 +14,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
   ];
 
   return (
-    <section id="about" className="relative py-14 sm:py-20 lg:py-24 bg-[#DC2626] text-white overflow-hidden">
+    <section id="about" className="relative py-14 sm:py-20 lg:py-24 bg-[#0870D5] text-white overflow-hidden">
       {/* Background Watermark A */}
       <span
         className="hidden sm:block absolute -right-10 -bottom-28 text-[340px] sm:text-[440px] font-extrabold font-['Space_Grotesk'] text-white/5 pointer-events-none select-none leading-none"
@@ -28,13 +28,13 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center">
           {/* Left: Copy & Mission */}
           <div className="lg:col-span-6 space-y-6">
-            <div className="inline-flex items-center gap-2.5 text-[#FECACA] text-xs font-bold tracking-[2px] uppercase">
+            <div className="inline-flex items-center gap-2.5 text-[#C5E4FF] text-xs font-bold tracking-[2px] uppercase">
               <span className="w-6 h-[2px] bg-current inline-block" />
               THE APPEEREO WAY
             </div>
 
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-bold font-['Space_Grotesk'] leading-[1.08] tracking-tight">
-              We don’t do <span className="text-[#FECACA]">‘forgotten’</span> –{' '}
+              We don’t do <span className="text-[#B9E0FF]">‘forgotten’</span> –{' '}
               <br className="hidden sm:inline" />
               we do ‘effective’.
             </h2>
@@ -60,7 +60,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
                 className="inline-flex items-center justify-center gap-1.5 min-h-[40px] px-5 py-2.5 rounded-full text-sm font-bold text-[#10151D] bg-white hover:bg-[#F6F8FB] hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200 cursor-pointer active:scale-[0.99]"
               >
                 Let's make something better
-                <ArrowUpRight className="w-3.5 h-3.5 text-[#DC2626]" />
+                <ArrowUpRight className="w-3.5 h-3.5 text-[#0870D5]" />
               </button>
             </div>
           </div>
@@ -80,7 +80,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
                 <img
                   src="/assets/aistudio/logo-white-transparent.png"
                   alt="Appeereo Official Monogram"
-                  className="w-9 sm:w-12 h-9 sm:h-12 object-contain shrink-0 drop-shadow-[0_4px_12px_rgba(239, 68, 68,0.4)]"
+                  className="w-9 sm:w-12 h-9 sm:h-12 object-contain shrink-0 drop-shadow-[0_4px_12px_rgba(39,140,255,0.4)]"
                 />
                 <div>
                   <h4 className="text-xs sm:text-sm font-bold text-white font-['Space_Grotesk']">
@@ -116,7 +116,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onOpenEnquiry }) => 
                 <div className="text-2xl sm:text-3xl lg:text-5xl font-extrabold font-['Space_Grotesk'] tracking-tight text-white tabular-nums">
                   {item.number}
                 </div>
-                <div className="text-[11px] sm:text-xs lg:text-sm font-bold text-[#FECACA] uppercase tracking-wider">
+                <div className="text-[11px] sm:text-xs lg:text-sm font-bold text-[#C5E4FF] uppercase tracking-wider">
                   {item.label}
                 </div>
                 <div className="text-[10px] sm:text-xs text-white/75 leading-snug">

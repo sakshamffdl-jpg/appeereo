@@ -180,14 +180,14 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
       aria-modal="true"
     >
       <div
-        className="relative w-full max-w-lg max-h-[90dvh] overflow-y-auto bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-9 shadow-2xl text-[#10151D] border border-red-100"
+        className="relative w-full max-w-lg max-h-[90dvh] overflow-y-auto bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-9 shadow-2xl text-[#10151D] border border-blue-100"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
         <button
           type="button"
           onClick={onClose}
-          className="absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-gray-100 hover:bg-[#DC2626] hover:text-white flex items-center justify-center text-gray-500 transition-colors cursor-pointer"
+          className="absolute top-3.5 right-3.5 w-10 h-10 rounded-full bg-gray-100 hover:bg-[#0870D5] hover:text-white flex items-center justify-center text-gray-500 transition-colors cursor-pointer"
           aria-label="Close enquiry form"
         >
           <X className="w-5 h-5" />
@@ -202,7 +202,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
               className="h-10 w-10 object-contain shrink-0"
             />
             <div>
-              <div className="inline-flex items-center gap-2 text-[#DC2626] text-[11px] font-bold tracking-[2px] uppercase">
+              <div className="inline-flex items-center gap-2 text-[#0870D5] text-[11px] font-bold tracking-[2px] uppercase">
                 <span className="w-3 h-[2px] bg-current inline-block" />
                 Appeereo Marketing
               </div>
@@ -210,7 +210,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
             </div>
           </div>
           <h2 className="text-2xl sm:text-3xl font-bold font-['Space_Grotesk'] tracking-tight text-[#10151D]">
-            Tell us about your <span className="text-[#DC2626]">big idea.</span>
+            Tell us about your <span className="text-[#0870D5]">big idea.</span>
           </h2>
           <p className="text-xs sm:text-sm text-[#687383] mt-1.5 leading-relaxed">
             Share a few details and let's explore how Appeereo Marketing can help your brand grow.
@@ -223,13 +223,13 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
             className={`mb-5 p-3.5 rounded-xl text-xs flex items-center gap-2.5 border ${
               isSuccess
                 ? 'bg-emerald-50 border-emerald-200 text-emerald-800'
-                : 'bg-red-50 border-red-200 text-red-800'
+                : 'bg-blue-50 border-blue-200 text-blue-800'
             }`}
           >
             {isSuccess ? (
               <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
             ) : (
-              <AlertCircle className="w-4 h-4 text-red-600 shrink-0" />
+              <AlertCircle className="w-4 h-4 text-blue-600 shrink-0" />
             )}
             <span>{statusMessage}</span>
           </div>
@@ -252,12 +252,12 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
               placeholder="e.g. Alex Morgan"
               required
               autoComplete="name"
-              className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#FFFBFB] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all ${
+              className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#F9FBFD] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all ${
                 touched.name && errors.name
                   ? 'border-rose-400 focus:border-rose-500 focus:ring-2 focus:ring-rose-500/15'
                   : touched.name && !errors.name
                   ? 'border-emerald-400 focus:border-emerald-500'
-                  : 'border-[#D9E0E8] focus:border-[#DC2626] focus:ring-2 focus:ring-[#DC2626]/15'
+                  : 'border-[#D9E0E8] focus:border-[#0870D5] focus:ring-2 focus:ring-[#0870D5]/15'
               }`}
             />
             {touched.name && errors.name && (
@@ -279,12 +279,12 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
               placeholder="alex@company.com"
               required
               autoComplete="email"
-              className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#FFFBFB] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all ${
+              className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#F9FBFD] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all ${
                 touched.email && errors.email
                   ? 'border-rose-400 focus:border-rose-500 focus:ring-2 focus:ring-rose-500/15'
                   : touched.email && !errors.email
                   ? 'border-emerald-400 focus:border-emerald-500'
-                  : 'border-[#D9E0E8] focus:border-[#DC2626] focus:ring-2 focus:ring-[#DC2626]/15'
+                  : 'border-[#D9E0E8] focus:border-[#0870D5] focus:ring-2 focus:ring-[#0870D5]/15'
               }`}
             />
             {touched.email && errors.email && (
@@ -312,12 +312,12 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
               placeholder="+91 98765 43210"
               required
               autoComplete="tel"
-              className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#FFFBFB] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all ${
+              className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#F9FBFD] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all ${
                 touched.mobile && errors.mobile
                   ? 'border-rose-400 focus:border-rose-500 focus:ring-2 focus:ring-rose-500/15'
                   : touched.mobile && !errors.mobile
                   ? 'border-emerald-400 focus:border-emerald-500'
-                  : 'border-[#D9E0E8] focus:border-[#DC2626] focus:ring-2 focus:ring-[#DC2626]/15'
+                  : 'border-[#D9E0E8] focus:border-[#0870D5] focus:ring-2 focus:ring-[#0870D5]/15'
               }`}
             />
             {touched.mobile && errors.mobile && (
@@ -338,10 +338,10 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
               onChange={handleChange}
               onBlur={() => handleBlur('service')}
               required
-              className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#FFFBFB] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all cursor-pointer ${
+              className={`w-full min-h-[44px] px-4 py-3 rounded-xl bg-[#F9FBFD] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all cursor-pointer ${
                 touched.service && errors.service
                   ? 'border-rose-400 focus:border-rose-500'
-                  : 'border-[#D9E0E8] focus:border-[#DC2626]'
+                  : 'border-[#D9E0E8] focus:border-[#0870D5]'
               }`}
             >
               <option value="" disabled>
@@ -378,12 +378,12 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
               rows={3}
               placeholder="Give us a brief overview of your project, current obstacles, or target outcomes..."
               required
-              className={`w-full px-4 py-3 rounded-xl bg-[#FFFBFB] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all resize-y ${
+              className={`w-full px-4 py-3 rounded-xl bg-[#F9FBFD] border text-base sm:text-sm text-[#10151D] focus:outline-none transition-all resize-y ${
                 touched.message && errors.message
                   ? 'border-rose-400 focus:border-rose-500 focus:ring-2 focus:ring-rose-500/15'
                   : touched.message && !errors.message
                   ? 'border-emerald-400 focus:border-emerald-500'
-                  : 'border-[#D9E0E8] focus:border-[#DC2626] focus:ring-2 focus:ring-[#DC2626]/15'
+                  : 'border-[#D9E0E8] focus:border-[#0870D5] focus:ring-2 focus:ring-[#0870D5]/15'
               }`}
             />
             {touched.message && errors.message && (
@@ -398,7 +398,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full sm:w-auto px-7 py-3 rounded-xl font-bold text-sm text-white bg-[#DC2626] hover:bg-[#B91C1C] disabled:opacity-60 transition-all shadow-md shadow-[#DC2626]/25 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
+              className="w-full sm:w-auto px-7 py-3 rounded-xl font-bold text-sm text-white bg-[#0870D5] hover:bg-[#005FBD] disabled:opacity-60 transition-all shadow-md shadow-[#0870D5]/25 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
             >
               {isSubmitting ? (
                 <span>Saving to Database...</span>

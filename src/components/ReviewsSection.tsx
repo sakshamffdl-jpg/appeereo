@@ -9,7 +9,7 @@ const ReviewCard: React.FC<{ review: CompanyReview; className?: string }> = ({
   className = '',
 }) => (
   <article
-    className={`rounded-xl bg-[#171F2B] border border-white/10 p-4 sm:p-5 flex flex-col justify-between hover:border-[#EF4444]/50 transition-all duration-200 space-y-3 group ${className}`}
+    className={`rounded-xl bg-[#171F2B] border border-white/10 p-4 sm:p-5 flex flex-col justify-between hover:border-[#278CFF]/50 transition-all duration-200 space-y-3 group ${className}`}
   >
     <div className="space-y-2">
       <div className="flex items-center justify-between gap-2">
@@ -24,7 +24,7 @@ const ReviewCard: React.FC<{ review: CompanyReview; className?: string }> = ({
         </span>
       </div>
 
-      <h3 className="text-sm sm:text-[15px] font-bold font-['Space_Grotesk'] text-white group-hover:text-[#FCA5A5] transition-colors leading-snug">
+      <h3 className="text-sm sm:text-[15px] font-bold font-['Space_Grotesk'] text-white group-hover:text-[#82C1FF] transition-colors leading-snug">
         "{review.reviewTitle}"
       </h3>
 
@@ -51,7 +51,7 @@ const ReviewCard: React.FC<{ review: CompanyReview; className?: string }> = ({
         </div>
       </div>
 
-      <span className="text-[10px] font-bold text-[#FCA5A5] bg-[#DC2626]/20 px-2 py-0.5 rounded-md border border-[#DC2626]/30 tabular-nums shrink-0">
+      <span className="text-[10px] font-bold text-[#82C1FF] bg-[#0870D5]/20 px-2 py-0.5 rounded-md border border-[#0870D5]/30 tabular-nums shrink-0">
         {review.outcomeMetric}
       </span>
     </div>
@@ -69,7 +69,7 @@ export const ReviewsSection: React.FC = () => {
     >
       {/* Subtle ambient accent */}
       <div
-        className="hidden sm:block absolute -top-28 right-0 w-80 h-80 bg-[#DC2626]/15 rounded-full blur-3xl pointer-events-none"
+        className="hidden sm:block absolute -top-28 right-0 w-80 h-80 bg-[#0870D5]/15 rounded-full blur-3xl pointer-events-none"
         aria-hidden="true"
       />
 
@@ -77,12 +77,12 @@ export const ReviewsSection: React.FC = () => {
         {/* Compact Executive Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7 sm:mb-9">
           <div>
-            <div className="inline-flex items-center gap-2 text-[#FCA5A5] text-[11px] font-bold tracking-[2px] uppercase mb-2">
-              <Quote className="w-3.5 h-3.5 text-[#FCA5A5]" />
+            <div className="inline-flex items-center gap-2 text-[#82C1FF] text-[11px] font-bold tracking-[2px] uppercase mb-2">
+              <Quote className="w-3.5 h-3.5 text-[#82C1FF]" />
               CLIENT TESTIMONIALS
             </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold font-['Space_Grotesk'] leading-[1.1] tracking-tight text-white">
-              What clients say about <span className="text-[#FCA5A5]">Our Work.</span>
+              What clients say about <span className="text-[#80C4FF]">Our Work.</span>
             </h2>
           </div>
 
@@ -107,12 +107,12 @@ export const ReviewsSection: React.FC = () => {
               >
                 {isPaused ? (
                   <>
-                    <Play className="w-3 h-3 text-[#FCA5A5]" />
+                    <Play className="w-3 h-3 text-[#82C1FF]" />
                     <span>Resume</span>
                   </>
                 ) : (
                   <>
-                    <Pause className="w-3 h-3 text-[#FCA5A5]" />
+                    <Pause className="w-3 h-3 text-[#82C1FF]" />
                     <span>Pause</span>
                   </>
                 )}
@@ -121,7 +121,7 @@ export const ReviewsSection: React.FC = () => {
 
             <Link
               to="/work"
-              className="inline-flex items-center gap-1 text-xs font-bold text-[#FCA5A5] hover:text-white transition-colors whitespace-nowrap"
+              className="inline-flex items-center gap-1 text-xs font-bold text-[#82C1FF] hover:text-white transition-colors whitespace-nowrap"
             >
               <span>Case Studies</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
@@ -184,11 +184,11 @@ export const ReviewsSection: React.FC = () => {
                     key={`ticker-${review.id}`}
                     className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs shrink-0"
                   >
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#EF4444]" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#278CFF]" />
                     <span className="font-semibold text-white">{review.companyName}</span>
                     <span className="text-white/40">•</span>
                     <span className="text-white/70">{review.serviceUsed}</span>
-                    <span className="text-[11px] font-bold text-[#FCA5A5] tabular-nums">
+                    <span className="text-[11px] font-bold text-[#82C1FF] tabular-nums">
                       {review.outcomeMetric}
                     </span>
                   </div>
@@ -200,11 +200,11 @@ export const ReviewsSection: React.FC = () => {
                     key={`ticker-${review.id}-dup`}
                     className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 text-xs shrink-0"
                   >
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#EF4444]" />
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#278CFF]" />
                     <span className="font-semibold text-white">{review.companyName}</span>
                     <span className="text-white/40">•</span>
                     <span className="text-white/70">{review.serviceUsed}</span>
-                    <span className="text-[11px] font-bold text-[#FCA5A5] tabular-nums">
+                    <span className="text-[11px] font-bold text-[#82C1FF] tabular-nums">
                       {review.outcomeMetric}
                     </span>
                   </div>
@@ -232,7 +232,7 @@ export const ReviewsSection: React.FC = () => {
             onClick={() => setShowGrid((prev) => !prev)}
             className="inline-flex items-center justify-center gap-1.5 min-h-[38px] px-4 py-1.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-xs font-semibold text-white/85 hover:text-white transition-all cursor-pointer whitespace-nowrap"
           >
-            <LayoutGrid className="w-3.5 h-3.5 text-[#FCA5A5]" />
+            <LayoutGrid className="w-3.5 h-3.5 text-[#82C1FF]" />
             <span>{showGrid ? 'Back to Marquee View' : `View All ${ALL_REVIEWS.length} Reviews in Grid`}</span>
           </button>
         </div>

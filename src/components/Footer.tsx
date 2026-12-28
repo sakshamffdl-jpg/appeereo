@@ -49,7 +49,7 @@ export const Footer: React.FC = () => {
                 href="mailto:sakshamffdl@gmail.com"
                 className="flex items-center gap-2 hover:text-white transition-colors"
               >
-                <Mail className="w-4 h-4 text-[#FCA5A5]" />
+                <Mail className="w-4 h-4 text-[#82C1FF]" />
                 <span>sakshamffdl@gmail.com</span>
               </a>
             </div>
@@ -57,7 +57,7 @@ export const Footer: React.FC = () => {
 
           {/* Navigation Links */}
           <div className="lg:col-span-3 space-y-3">
-            <div className="text-xs font-bold uppercase tracking-widest text-[#FCA5A5]">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#82C1FF]">
               Pages
             </div>
             <ul className="space-y-2.5">
@@ -106,7 +106,7 @@ export const Footer: React.FC = () => {
 
           {/* Dedicated Services Links */}
           <div className="lg:col-span-3 space-y-3">
-            <div className="text-xs font-bold uppercase tracking-widest text-[#FCA5A5]">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#82C1FF]">
               Service Disciplines
             </div>
             <ul className="space-y-2.5">
@@ -126,7 +126,7 @@ export const Footer: React.FC = () => {
 
           {/* Quick Lead Pitch */}
           <div className="lg:col-span-2 space-y-3">
-            <div className="text-xs font-bold uppercase tracking-widest text-[#FCA5A5]">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#82C1FF]">
               Growth Audit
             </div>
             <p className="text-xs text-white/60 leading-relaxed">
@@ -134,7 +134,7 @@ export const Footer: React.FC = () => {
             </p>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] transition-all shadow-md"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-bold text-white bg-[#0870D5] hover:bg-[#005FBD] transition-all shadow-md"
             >
               <span>Book Audit</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
